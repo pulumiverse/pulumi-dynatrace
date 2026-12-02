@@ -93,6 +93,10 @@ export class Provider extends pulumi.ProviderResource {
      * The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `clientId`, `clientSecret`, `automationClientId`, `automationClientSecret`, `automationTokenUrl`, and `automationEnvUrl` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
      */
     declare public readonly platformToken: pulumi.Output<string | undefined>;
+    /**
+     * The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+     */
+    declare public readonly wifAudience: pulumi.Output<string | undefined>;
 
     /**
      * Create a Provider resource with the given unique name, arguments, and options.
@@ -122,6 +126,7 @@ export class Provider extends pulumi.ProviderResource {
             resourceInputs["iamEndpointUrl"] = args?.iamEndpointUrl ? pulumi.secret(args.iamEndpointUrl) : undefined;
             resourceInputs["iamTokenUrl"] = args?.iamTokenUrl ? pulumi.secret(args.iamTokenUrl) : undefined;
             resourceInputs["platformToken"] = args?.platformToken ? pulumi.secret(args.platformToken) : undefined;
+            resourceInputs["wifAudience"] = args?.wifAudience;
         }
         opts = pulumi.mergeOptions(utilities.resourceOptsDefaults(), opts);
         const secretOpts = { additionalSecretOutputs: ["accountId", "automationClientId", "automationClientSecret", "clientId", "clientSecret", "dtApiToken", "dtClusterApiToken", "dtClusterUrl", "iamAccountId", "iamClientId", "iamClientSecret", "iamEndpointUrl", "iamTokenUrl", "platformToken"] };
@@ -211,6 +216,10 @@ export interface ProviderArgs {
      * The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `clientId`, `clientSecret`, `automationClientId`, `automationClientSecret`, `automationTokenUrl`, and `automationEnvUrl` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
      */
     platformToken?: pulumi.Input<string | undefined>;
+    /**
+     * The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+     */
+    wifAudience?: pulumi.Input<string | undefined>;
 }
 
 export namespace Provider {

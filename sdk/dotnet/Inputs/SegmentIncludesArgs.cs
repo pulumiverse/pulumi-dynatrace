@@ -17,7 +17,7 @@ namespace Pulumiverse.Dynatrace.Inputs
         private InputList<Inputs.SegmentIncludesItemArgs>? _items;
 
         /// <summary>
-        /// TODO: No documentation available
+        /// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
         /// </summary>
         public InputList<Inputs.SegmentIncludesItemArgs> Items
         {

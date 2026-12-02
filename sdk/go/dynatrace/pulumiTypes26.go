@@ -13,594 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessor struct {
-	// Azure log forwarding processor attributes
-	AzureLogForwarding *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding `pulumi:"azureLogForwarding"`
-	// Bizevent extraction processor attributes
-	Bizevent *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBizevent `pulumi:"bizevent"`
-	// Bucket assignment processor attributes
-	BucketAssignment *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBucketAssignment `pulumi:"bucketAssignment"`
-	// Cost allocation processor attributes
-	CostAllocation *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCostAllocation `pulumi:"costAllocation"`
-	// Counter metric processor attributes
-	CounterMetric *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCounterMetric `pulumi:"counterMetric"`
-	// Data masking processor attributes
-	DataMasking *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDataMasking `pulumi:"dataMasking"`
-	// Davis event extraction processor attributes
-	Davis *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDavis `pulumi:"davis"`
-	// No documentation available
-	Description string `pulumi:"description"`
-	// DQL processor attributes
-	Dql *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDql `pulumi:"dql"`
-	// This setting is enabled (`true`) or disabled (`false`)
-	Enabled bool `pulumi:"enabled"`
-	// Fields add processor attributes
-	FieldsAdd *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsAdd `pulumi:"fieldsAdd"`
-	// Fields remove processor attributes
-	FieldsRemove *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRemove `pulumi:"fieldsRemove"`
-	// Fields rename processor attributes
-	FieldsRename *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRename `pulumi:"fieldsRename"`
-	// Geo lookup processor attributes
-	GeoLookup *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorGeoLookup `pulumi:"geoLookup"`
-	// Histogram metric processor attributes
-	HistogramMetric *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorHistogramMetric `pulumi:"histogramMetric"`
-	// Processor identifier
-	Id string `pulumi:"id"`
-	// Inline lookup processor attributes
-	InlineLookup *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInlineLookup `pulumi:"inlineLookup"`
-	// [See our documentation](https://dt-url.net/bp234rv)
-	Matcher *string `pulumi:"matcher"`
-	// Product allocation processor attributes
-	ProductAllocation *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorProductAllocation `pulumi:"productAllocation"`
-	// Sample data
-	SampleData *string `pulumi:"sampleData"`
-	// Sampling-aware counter metric processor attributes
-	SamplingAwareCounterMetric *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareCounterMetric `pulumi:"samplingAwareCounterMetric"`
-	// Sampling aware histogram metric processor attributes
-	SamplingAwareHistogramMetric *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareHistogramMetric `pulumi:"samplingAwareHistogramMetric"`
-	// Sampling aware value metric processor attributes
-	SamplingAwareValueMetric *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareValueMetric `pulumi:"samplingAwareValueMetric"`
-	// SdlcEvent extraction processor attributes
-	SdlcEvent *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSdlcEvent `pulumi:"sdlcEvent"`
-	// Security context processor attributes
-	SecurityContext *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityContext `pulumi:"securityContext"`
-	// Security event extraction processor attributes
-	SecurityEvent *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityEvent `pulumi:"securityEvent"`
-	// Security problem extraction processor attributes
-	SecurityProblemExtraction *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityProblemExtraction `pulumi:"securityProblemExtraction"`
-	// Smartscape edge extraction processor attributes
-	SmartscapeEdge *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeEdge `pulumi:"smartscapeEdge"`
-	// Smartscape node extraction processor attributes
-	SmartscapeNode *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeNode `pulumi:"smartscapeNode"`
-	// Technology processor attributes
-	Technology *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorTechnology `pulumi:"technology"`
-	// Processor type. Possible values: `azureLogForwarding`, `bizevent`, `bucketAssignment`, `costAllocation`, `counterMetric`, `dataMasking`, `davis`, `dql`, `drop`, `fieldsAdd`, `fieldsRemove`, `fieldsRename`, `geoLookup`, `histogramMetric`, `inlineLookup`, `noStorage`, `productAllocation`, `samplingAwareCounterMetric`, `samplingAwareHistogramMetric`, `samplingAwareValueMetric`, `sdlcEvent`, `securityContext`, `securityEvent`, `securityProblemExtraction`, `smartscapeEdge`, `smartscapeNode`, `technology`, `valueMetric`
-	Type string `pulumi:"type"`
-	// Value metric processor attributes
-	ValueMetric *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorValueMetric `pulumi:"valueMetric"`
-}
-
-// OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInput is an input type that accepts OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs and OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInput` via:
-//
-//	OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs{...}
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutputWithContext(context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs struct {
-	// Azure log forwarding processor attributes
-	AzureLogForwarding OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrInput `pulumi:"azureLogForwarding"`
-	// Bizevent extraction processor attributes
-	Bizevent OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBizeventPtrInput `pulumi:"bizevent"`
-	// Bucket assignment processor attributes
-	BucketAssignment OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBucketAssignmentPtrInput `pulumi:"bucketAssignment"`
-	// Cost allocation processor attributes
-	CostAllocation OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCostAllocationPtrInput `pulumi:"costAllocation"`
-	// Counter metric processor attributes
-	CounterMetric OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCounterMetricPtrInput `pulumi:"counterMetric"`
-	// Data masking processor attributes
-	DataMasking OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDataMaskingPtrInput `pulumi:"dataMasking"`
-	// Davis event extraction processor attributes
-	Davis OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDavisPtrInput `pulumi:"davis"`
-	// No documentation available
-	Description pulumi.StringInput `pulumi:"description"`
-	// DQL processor attributes
-	Dql OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDqlPtrInput `pulumi:"dql"`
-	// This setting is enabled (`true`) or disabled (`false`)
-	Enabled pulumi.BoolInput `pulumi:"enabled"`
-	// Fields add processor attributes
-	FieldsAdd OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsAddPtrInput `pulumi:"fieldsAdd"`
-	// Fields remove processor attributes
-	FieldsRemove OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRemovePtrInput `pulumi:"fieldsRemove"`
-	// Fields rename processor attributes
-	FieldsRename OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRenamePtrInput `pulumi:"fieldsRename"`
-	// Geo lookup processor attributes
-	GeoLookup OpenpipelineV2SpansPipelinesStorageProcessorsProcessorGeoLookupPtrInput `pulumi:"geoLookup"`
-	// Histogram metric processor attributes
-	HistogramMetric OpenpipelineV2SpansPipelinesStorageProcessorsProcessorHistogramMetricPtrInput `pulumi:"histogramMetric"`
-	// Processor identifier
-	Id pulumi.StringInput `pulumi:"id"`
-	// Inline lookup processor attributes
-	InlineLookup OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInlineLookupPtrInput `pulumi:"inlineLookup"`
-	// [See our documentation](https://dt-url.net/bp234rv)
-	Matcher pulumi.StringPtrInput `pulumi:"matcher"`
-	// Product allocation processor attributes
-	ProductAllocation OpenpipelineV2SpansPipelinesStorageProcessorsProcessorProductAllocationPtrInput `pulumi:"productAllocation"`
-	// Sample data
-	SampleData pulumi.StringPtrInput `pulumi:"sampleData"`
-	// Sampling-aware counter metric processor attributes
-	SamplingAwareCounterMetric OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareCounterMetricPtrInput `pulumi:"samplingAwareCounterMetric"`
-	// Sampling aware histogram metric processor attributes
-	SamplingAwareHistogramMetric OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareHistogramMetricPtrInput `pulumi:"samplingAwareHistogramMetric"`
-	// Sampling aware value metric processor attributes
-	SamplingAwareValueMetric OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareValueMetricPtrInput `pulumi:"samplingAwareValueMetric"`
-	// SdlcEvent extraction processor attributes
-	SdlcEvent OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSdlcEventPtrInput `pulumi:"sdlcEvent"`
-	// Security context processor attributes
-	SecurityContext OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityContextPtrInput `pulumi:"securityContext"`
-	// Security event extraction processor attributes
-	SecurityEvent OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityEventPtrInput `pulumi:"securityEvent"`
-	// Security problem extraction processor attributes
-	SecurityProblemExtraction OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityProblemExtractionPtrInput `pulumi:"securityProblemExtraction"`
-	// Smartscape edge extraction processor attributes
-	SmartscapeEdge OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeEdgePtrInput `pulumi:"smartscapeEdge"`
-	// Smartscape node extraction processor attributes
-	SmartscapeNode OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeNodePtrInput `pulumi:"smartscapeNode"`
-	// Technology processor attributes
-	Technology OpenpipelineV2SpansPipelinesStorageProcessorsProcessorTechnologyPtrInput `pulumi:"technology"`
-	// Processor type. Possible values: `azureLogForwarding`, `bizevent`, `bucketAssignment`, `costAllocation`, `counterMetric`, `dataMasking`, `davis`, `dql`, `drop`, `fieldsAdd`, `fieldsRemove`, `fieldsRename`, `geoLookup`, `histogramMetric`, `inlineLookup`, `noStorage`, `productAllocation`, `samplingAwareCounterMetric`, `samplingAwareHistogramMetric`, `samplingAwareValueMetric`, `sdlcEvent`, `securityContext`, `securityEvent`, `securityProblemExtraction`, `smartscapeEdge`, `smartscapeNode`, `technology`, `valueMetric`
-	Type pulumi.StringInput `pulumi:"type"`
-	// Value metric processor attributes
-	ValueMetric OpenpipelineV2SpansPipelinesStorageProcessorsProcessorValueMetricPtrInput `pulumi:"valueMetric"`
-}
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessor)(nil)).Elem()
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput {
-	return i.ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput)
-}
-
-// OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayInput is an input type that accepts OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray and OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayInput` via:
-//
-//	OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray{ OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs{...} }
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutputWithContext(context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray []OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInput
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]OpenpipelineV2SpansPipelinesStorageProcessorsProcessor)(nil)).Elem()
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput {
-	return i.ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput)
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessor)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput {
-	return o
-}
-
-// Azure log forwarding processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) AzureLogForwarding() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding {
-		return v.AzureLogForwarding
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput)
-}
-
-// Bizevent extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Bizevent() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBizeventPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBizevent {
-		return v.Bizevent
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBizeventPtrOutput)
-}
-
-// Bucket assignment processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) BucketAssignment() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBucketAssignmentPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBucketAssignment {
-		return v.BucketAssignment
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorBucketAssignmentPtrOutput)
-}
-
-// Cost allocation processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) CostAllocation() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCostAllocationPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCostAllocation {
-		return v.CostAllocation
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCostAllocationPtrOutput)
-}
-
-// Counter metric processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) CounterMetric() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCounterMetricPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCounterMetric {
-		return v.CounterMetric
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorCounterMetricPtrOutput)
-}
-
-// Data masking processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) DataMasking() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDataMaskingPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDataMasking {
-		return v.DataMasking
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDataMaskingPtrOutput)
-}
-
-// Davis event extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Davis() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDavisPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDavis {
-		return v.Davis
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDavisPtrOutput)
-}
-
-// No documentation available
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Description() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) string { return v.Description }).(pulumi.StringOutput)
-}
-
-// DQL processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Dql() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDqlPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDql {
-		return v.Dql
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorDqlPtrOutput)
-}
-
-// This setting is enabled (`true`) or disabled (`false`)
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Enabled() pulumi.BoolOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) bool { return v.Enabled }).(pulumi.BoolOutput)
-}
-
-// Fields add processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) FieldsAdd() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsAddPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsAdd {
-		return v.FieldsAdd
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsAddPtrOutput)
-}
-
-// Fields remove processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) FieldsRemove() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRemovePtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRemove {
-		return v.FieldsRemove
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRemovePtrOutput)
-}
-
-// Fields rename processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) FieldsRename() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRenamePtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRename {
-		return v.FieldsRename
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorFieldsRenamePtrOutput)
-}
-
-// Geo lookup processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) GeoLookup() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorGeoLookupPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorGeoLookup {
-		return v.GeoLookup
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorGeoLookupPtrOutput)
-}
-
-// Histogram metric processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) HistogramMetric() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorHistogramMetricPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorHistogramMetric {
-		return v.HistogramMetric
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorHistogramMetricPtrOutput)
-}
-
-// Processor identifier
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Id() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) string { return v.Id }).(pulumi.StringOutput)
-}
-
-// Inline lookup processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) InlineLookup() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInlineLookupPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInlineLookup {
-		return v.InlineLookup
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInlineLookupPtrOutput)
-}
-
-// [See our documentation](https://dt-url.net/bp234rv)
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Matcher() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *string { return v.Matcher }).(pulumi.StringPtrOutput)
-}
-
-// Product allocation processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) ProductAllocation() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorProductAllocationPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorProductAllocation {
-		return v.ProductAllocation
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorProductAllocationPtrOutput)
-}
-
-// Sample data
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SampleData() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *string { return v.SampleData }).(pulumi.StringPtrOutput)
-}
-
-// Sampling-aware counter metric processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SamplingAwareCounterMetric() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareCounterMetricPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareCounterMetric {
-		return v.SamplingAwareCounterMetric
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareCounterMetricPtrOutput)
-}
-
-// Sampling aware histogram metric processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SamplingAwareHistogramMetric() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareHistogramMetricPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareHistogramMetric {
-		return v.SamplingAwareHistogramMetric
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareHistogramMetricPtrOutput)
-}
-
-// Sampling aware value metric processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SamplingAwareValueMetric() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareValueMetricPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareValueMetric {
-		return v.SamplingAwareValueMetric
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSamplingAwareValueMetricPtrOutput)
-}
-
-// SdlcEvent extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SdlcEvent() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSdlcEventPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSdlcEvent {
-		return v.SdlcEvent
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSdlcEventPtrOutput)
-}
-
-// Security context processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SecurityContext() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityContextPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityContext {
-		return v.SecurityContext
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityContextPtrOutput)
-}
-
-// Security event extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SecurityEvent() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityEventPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityEvent {
-		return v.SecurityEvent
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityEventPtrOutput)
-}
-
-// Security problem extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SecurityProblemExtraction() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityProblemExtractionPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityProblemExtraction {
-		return v.SecurityProblemExtraction
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSecurityProblemExtractionPtrOutput)
-}
-
-// Smartscape edge extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SmartscapeEdge() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeEdgePtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeEdge {
-		return v.SmartscapeEdge
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeEdgePtrOutput)
-}
-
-// Smartscape node extraction processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) SmartscapeNode() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeNodePtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeNode {
-		return v.SmartscapeNode
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorSmartscapeNodePtrOutput)
-}
-
-// Technology processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Technology() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorTechnologyPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorTechnology {
-		return v.Technology
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorTechnologyPtrOutput)
-}
-
-// Processor type. Possible values: `azureLogForwarding`, `bizevent`, `bucketAssignment`, `costAllocation`, `counterMetric`, `dataMasking`, `davis`, `dql`, `drop`, `fieldsAdd`, `fieldsRemove`, `fieldsRename`, `geoLookup`, `histogramMetric`, `inlineLookup`, `noStorage`, `productAllocation`, `samplingAwareCounterMetric`, `samplingAwareHistogramMetric`, `samplingAwareValueMetric`, `sdlcEvent`, `securityContext`, `securityEvent`, `securityProblemExtraction`, `smartscapeEdge`, `smartscapeNode`, `technology`, `valueMetric`
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) Type() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) string { return v.Type }).(pulumi.StringOutput)
-}
-
-// Value metric processor attributes
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput) ValueMetric() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorValueMetricPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessor) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorValueMetric {
-		return v.ValueMetric
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorValueMetricPtrOutput)
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]OpenpipelineV2SpansPipelinesStorageProcessorsProcessor)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput) Index(i pulumi.IntInput) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) OpenpipelineV2SpansPipelinesStorageProcessorsProcessor {
-		return vs[0].([]OpenpipelineV2SpansPipelinesStorageProcessorsProcessor)[vs[1].(int)]
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput)
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding struct {
-	// Field Extraction
-	FieldExtraction OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtraction `pulumi:"fieldExtraction"`
-	// No documentation available
-	ForwarderConfigId string `pulumi:"forwarderConfigId"`
-}
-
-// OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingInput is an input type that accepts OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs and OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingInput` via:
-//
-//	OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs{...}
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutputWithContext(context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs struct {
-	// Field Extraction
-	FieldExtraction OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionInput `pulumi:"fieldExtraction"`
-	// No documentation available
-	ForwarderConfigId pulumi.StringInput `pulumi:"forwarderConfigId"`
-}
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding)(nil)).Elem()
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput {
-	return i.ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput)
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return i.ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput).ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrInput is an input type that accepts OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs, OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtr and OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrInput` via:
-//
-//	        OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput
-	ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput
-}
-
-type openpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrType OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs
-
-func OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtr(v *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrInput {
-	return (*openpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrType)(v)
-}
-
-func (*openpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding)(nil)).Elem()
-}
-
-func (i *openpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrType) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return i.ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrType) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput)
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return o.ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding {
-		return &v
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput)
-}
-
-// Field Extraction
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) FieldExtraction() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtraction {
-		return v.FieldExtraction
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionOutput)
-}
-
-// No documentation available
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput) ForwarderConfigId() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding) string {
-		return v.ForwarderConfigId
-	}).(pulumi.StringOutput)
-}
-
-type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput) ToOpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutputWithContext(ctx context.Context) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput) Elem() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding) OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding
-		return ret
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput)
-}
-
-// Field Extraction
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput) FieldExtraction() OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding) *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtraction {
-		if v == nil {
-			return nil
-		}
-		return &v.FieldExtraction
-	}).(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionPtrOutput)
-}
-
-// No documentation available
-func (o OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput) ForwarderConfigId() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwarding) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.ForwarderConfigId
-	}).(pulumi.StringPtrOutput)
-}
-
 type OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtraction struct {
 	// Fields
 	Excludes []string `pulumi:"excludes"`
@@ -82318,11 +81730,252 @@ func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameP
 	}).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput)
 }
 
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields struct {
+	Fields []OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField `pulumi:"fields"`
+}
+
+// OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs and OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput values.
+// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsInput` via:
+//
+//	OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs{...}
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs struct {
+	Fields OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayInput `pulumi:"fields"`
+}
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields)(nil)).Elem()
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput {
+	return i.ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput)
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return i.ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput).ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs, OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtr and OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrInput` via:
+//
+//	        OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput
+}
+
+type openpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrType OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs
+
+func OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtr(v *OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrInput {
+	return (*openpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrType)(v)
+}
+
+func (*openpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields)(nil)).Elem()
+}
+
+func (i *openpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrType) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return i.ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrType) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput)
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields)(nil)).Elem()
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return o.ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields) *OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields {
+		return &v
+	}).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput)
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput) Fields() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields) []OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField {
+		return v.Fields
+	}).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput)
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields)(nil)).Elem()
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput) Elem() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput {
+	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields
+		return ret
+	}).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput)
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput) Fields() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFields) []OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField {
+		if v == nil {
+			return nil
+		}
+		return v.Fields
+	}).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput)
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField struct {
+	// Fields's name
+	FromName string `pulumi:"fromName"`
+	// New field's name
+	ToName string `pulumi:"toName"`
+}
+
+// OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs and OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput values.
+// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldInput` via:
+//
+//	OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs{...}
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs struct {
+	// Fields's name
+	FromName pulumi.StringInput `pulumi:"fromName"`
+	// New field's name
+	ToName pulumi.StringInput `pulumi:"toName"`
+}
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return i.ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput)
+}
+
+// OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray and OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput values.
+// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayInput` via:
+//
+//	OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray{ OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs{...} }
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput
+	ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray []OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldInput
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return i.ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput)
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return o
+}
+
+// Fields's name
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput) FromName() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField) string {
+		return v.FromName
+	}).(pulumi.StringOutput)
+}
+
+// New field's name
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput) ToName() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField) string {
+		return v.ToName
+	}).(pulumi.StringOutput)
+}
+
+type OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput() OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) ToOpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) Index(i pulumi.IntInput) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField {
+		return vs[0].([]OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsField)[vs[1].(int)]
+	}).(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionPtrInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionIncludeInput)(nil)).Elem(), OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionIncludeArgs{})
@@ -83319,10 +82972,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRemovePtrInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRemoveArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenamePtrInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameArgs{})
-	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorArrayOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingPtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArray{})
 	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2SpansPipelinesStorageProcessorsProcessorAzureLogForwardingFieldExtractionIncludeOutput{})
@@ -84319,4 +83972,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRemovePtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenamePtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesDavisProcessorsProcessorFieldsRenameFieldsFieldArrayOutput{})
 }

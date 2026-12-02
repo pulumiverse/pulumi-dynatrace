@@ -460,11 +460,6 @@ export type DavisCopilot = import("./davisCopilot").DavisCopilot;
 export const DavisCopilot: typeof import("./davisCopilot").DavisCopilot = null as any;
 utilities.lazyLoad(exports, ["DavisCopilot"], () => require("./davisCopilot"));
 
-export { DbAppFeatureFlagsArgs, DbAppFeatureFlagsState } from "./dbAppFeatureFlags";
-export type DbAppFeatureFlags = import("./dbAppFeatureFlags").DbAppFeatureFlags;
-export const DbAppFeatureFlags: typeof import("./dbAppFeatureFlags").DbAppFeatureFlags = null as any;
-utilities.lazyLoad(exports, ["DbAppFeatureFlags"], () => require("./dbAppFeatureFlags"));
-
 export { DduPoolArgs, DduPoolState } from "./dduPool";
 export type DduPool = import("./dduPool").DduPool;
 export const DduPool: typeof import("./dduPool").DduPool = null as any;
@@ -504,11 +499,6 @@ export { DiscoveryDefaultRulesArgs, DiscoveryDefaultRulesState } from "./discove
 export type DiscoveryDefaultRules = import("./discoveryDefaultRules").DiscoveryDefaultRules;
 export const DiscoveryDefaultRules: typeof import("./discoveryDefaultRules").DiscoveryDefaultRules = null as any;
 utilities.lazyLoad(exports, ["DiscoveryDefaultRules"], () => require("./discoveryDefaultRules"));
-
-export { DiscoveryFeatureFlagsArgs, DiscoveryFeatureFlagsState } from "./discoveryFeatureFlags";
-export type DiscoveryFeatureFlags = import("./discoveryFeatureFlags").DiscoveryFeatureFlags;
-export const DiscoveryFeatureFlags: typeof import("./discoveryFeatureFlags").DiscoveryFeatureFlags = null as any;
-utilities.lazyLoad(exports, ["DiscoveryFeatureFlags"], () => require("./discoveryFeatureFlags"));
 
 export { DiskAnalyticsArgs, DiskAnalyticsState } from "./diskAnalytics";
 export type DiskAnalytics = import("./diskAnalytics").DiskAnalytics;
@@ -1030,6 +1020,16 @@ export const getRequestNaming: typeof import("./getRequestNaming").getRequestNam
 export const getRequestNamingOutput: typeof import("./getRequestNaming").getRequestNamingOutput = null as any;
 utilities.lazyLoad(exports, ["getRequestNaming","getRequestNamingOutput"], () => require("./getRequestNaming"));
 
+export { GetSegmentArgs, GetSegmentResult, GetSegmentOutputArgs } from "./getSegment";
+export const getSegment: typeof import("./getSegment").getSegment = null as any;
+export const getSegmentOutput: typeof import("./getSegment").getSegmentOutput = null as any;
+utilities.lazyLoad(exports, ["getSegment","getSegmentOutput"], () => require("./getSegment"));
+
+export { GetSegmentsArgs, GetSegmentsResult, GetSegmentsOutputArgs } from "./getSegments";
+export const getSegments: typeof import("./getSegments").getSegments = null as any;
+export const getSegmentsOutput: typeof import("./getSegments").getSegmentsOutput = null as any;
+utilities.lazyLoad(exports, ["getSegments","getSegmentsOutput"], () => require("./getSegments"));
+
 export { GetServiceArgs, GetServiceResult, GetServiceOutputArgs } from "./getService";
 export const getService: typeof import("./getService").getService = null as any;
 export const getServiceOutput: typeof import("./getService").getServiceOutput = null as any;
@@ -1079,16 +1079,6 @@ export { GitlabConnectionArgs, GitlabConnectionState } from "./gitlabConnection"
 export type GitlabConnection = import("./gitlabConnection").GitlabConnection;
 export const GitlabConnection: typeof import("./gitlabConnection").GitlabConnection = null as any;
 utilities.lazyLoad(exports, ["GitlabConnection"], () => require("./gitlabConnection"));
-
-export { GrailMetricsAllowallArgs, GrailMetricsAllowallState } from "./grailMetricsAllowall";
-export type GrailMetricsAllowall = import("./grailMetricsAllowall").GrailMetricsAllowall;
-export const GrailMetricsAllowall: typeof import("./grailMetricsAllowall").GrailMetricsAllowall = null as any;
-utilities.lazyLoad(exports, ["GrailMetricsAllowall"], () => require("./grailMetricsAllowall"));
-
-export { GrailMetricsAllowlistArgs, GrailMetricsAllowlistState } from "./grailMetricsAllowlist";
-export type GrailMetricsAllowlist = import("./grailMetricsAllowlist").GrailMetricsAllowlist;
-export const GrailMetricsAllowlist: typeof import("./grailMetricsAllowlist").GrailMetricsAllowlist = null as any;
-utilities.lazyLoad(exports, ["GrailMetricsAllowlist"], () => require("./grailMetricsAllowlist"));
 
 export { GrailSecurityContextArgs, GrailSecurityContextState } from "./grailSecurityContext";
 export type GrailSecurityContext = import("./grailSecurityContext").GrailSecurityContext;
@@ -1239,11 +1229,6 @@ export { ImsBridgesArgs, ImsBridgesState } from "./imsBridges";
 export type ImsBridges = import("./imsBridges").ImsBridges;
 export const ImsBridges: typeof import("./imsBridges").ImsBridges = null as any;
 utilities.lazyLoad(exports, ["ImsBridges"], () => require("./imsBridges"));
-
-export { InfraopsAppFeatureFlagsArgs, InfraopsAppFeatureFlagsState } from "./infraopsAppFeatureFlags";
-export type InfraopsAppFeatureFlags = import("./infraopsAppFeatureFlags").InfraopsAppFeatureFlags;
-export const InfraopsAppFeatureFlags: typeof import("./infraopsAppFeatureFlags").InfraopsAppFeatureFlags = null as any;
-utilities.lazyLoad(exports, ["InfraopsAppFeatureFlags"], () => require("./infraopsAppFeatureFlags"));
 
 export { InfraopsAppSettingsArgs, InfraopsAppSettingsState } from "./infraopsAppSettings";
 export type InfraopsAppSettings = import("./infraopsAppSettings").InfraopsAppSettings;
@@ -2080,11 +2065,6 @@ export type ProblemFields = import("./problemFields").ProblemFields;
 export const ProblemFields: typeof import("./problemFields").ProblemFields = null as any;
 utilities.lazyLoad(exports, ["ProblemFields"], () => require("./problemFields"));
 
-export { ProblemRecordPropagationRulesArgs, ProblemRecordPropagationRulesState } from "./problemRecordPropagationRules";
-export type ProblemRecordPropagationRules = import("./problemRecordPropagationRules").ProblemRecordPropagationRules;
-export const ProblemRecordPropagationRules: typeof import("./problemRecordPropagationRules").ProblemRecordPropagationRules = null as any;
-utilities.lazyLoad(exports, ["ProblemRecordPropagationRules"], () => require("./problemRecordPropagationRules"));
-
 export { ProcessAvailabilityArgs, ProcessAvailabilityState } from "./processAvailability";
 export type ProcessAvailability = import("./processAvailability").ProcessAvailability;
 export const ProcessAvailability: typeof import("./processAvailability").ProcessAvailability = null as any;
@@ -2814,8 +2794,6 @@ const _module = {
                 return new DavisAnomalyDetectors(name, <any>undefined, { urn })
             case "dynatrace:index/davisCopilot:DavisCopilot":
                 return new DavisCopilot(name, <any>undefined, { urn })
-            case "dynatrace:index/dbAppFeatureFlags:DbAppFeatureFlags":
-                return new DbAppFeatureFlags(name, <any>undefined, { urn })
             case "dynatrace:index/dduPool:DduPool":
                 return new DduPool(name, <any>undefined, { urn })
             case "dynatrace:index/declarativeGrouping:DeclarativeGrouping":
@@ -2832,8 +2810,6 @@ const _module = {
                 return new DirectShares(name, <any>undefined, { urn })
             case "dynatrace:index/discoveryDefaultRules:DiscoveryDefaultRules":
                 return new DiscoveryDefaultRules(name, <any>undefined, { urn })
-            case "dynatrace:index/discoveryFeatureFlags:DiscoveryFeatureFlags":
-                return new DiscoveryFeatureFlags(name, <any>undefined, { urn })
             case "dynatrace:index/diskAnalytics:DiskAnalytics":
                 return new DiskAnalytics(name, <any>undefined, { urn })
             case "dynatrace:index/diskAnomalies:DiskAnomalies":
@@ -2892,10 +2868,6 @@ const _module = {
                 return new GithubConnection(name, <any>undefined, { urn })
             case "dynatrace:index/gitlabConnection:GitlabConnection":
                 return new GitlabConnection(name, <any>undefined, { urn })
-            case "dynatrace:index/grailMetricsAllowall:GrailMetricsAllowall":
-                return new GrailMetricsAllowall(name, <any>undefined, { urn })
-            case "dynatrace:index/grailMetricsAllowlist:GrailMetricsAllowlist":
-                return new GrailMetricsAllowlist(name, <any>undefined, { urn })
             case "dynatrace:index/grailSecurityContext:GrailSecurityContext":
                 return new GrailSecurityContext(name, <any>undefined, { urn })
             case "dynatrace:index/histogramMetrics:HistogramMetrics":
@@ -2956,8 +2928,6 @@ const _module = {
                 return new IbmMqFilters(name, <any>undefined, { urn })
             case "dynatrace:index/imsBridges:ImsBridges":
                 return new ImsBridges(name, <any>undefined, { urn })
-            case "dynatrace:index/infraopsAppFeatureFlags:InfraopsAppFeatureFlags":
-                return new InfraopsAppFeatureFlags(name, <any>undefined, { urn })
             case "dynatrace:index/infraopsAppSettings:InfraopsAppSettings":
                 return new InfraopsAppSettings(name, <any>undefined, { urn })
             case "dynatrace:index/ipAddressMasking:IpAddressMasking":
@@ -3292,8 +3262,6 @@ const _module = {
                 return new PolicyBindings(name, <any>undefined, { urn })
             case "dynatrace:index/problemFields:ProblemFields":
                 return new ProblemFields(name, <any>undefined, { urn })
-            case "dynatrace:index/problemRecordPropagationRules:ProblemRecordPropagationRules":
-                return new ProblemRecordPropagationRules(name, <any>undefined, { urn })
             case "dynatrace:index/processAvailability:ProcessAvailability":
                 return new ProcessAvailability(name, <any>undefined, { urn })
             case "dynatrace:index/processGroupDetection:ProcessGroupDetection":
@@ -3602,7 +3570,6 @@ pulumi.runtime.registerResourceModule("dynatrace", "index/databaseAnomalies", _m
 pulumi.runtime.registerResourceModule("dynatrace", "index/databaseAnomaliesV2", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/davisAnomalyDetectors", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/davisCopilot", _module)
-pulumi.runtime.registerResourceModule("dynatrace", "index/dbAppFeatureFlags", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/dduPool", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/declarativeGrouping", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/defaultLaunchpad", _module)
@@ -3611,7 +3578,6 @@ pulumi.runtime.registerResourceModule("dynatrace", "index/devobsDataMasking", _m
 pulumi.runtime.registerResourceModule("dynatrace", "index/devobsGitOnprem", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/directShares", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/discoveryDefaultRules", _module)
-pulumi.runtime.registerResourceModule("dynatrace", "index/discoveryFeatureFlags", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/diskAnalytics", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/diskAnomalies", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/diskAnomaliesV2", _module)
@@ -3641,8 +3607,6 @@ pulumi.runtime.registerResourceModule("dynatrace", "index/genericTypes", _module
 pulumi.runtime.registerResourceModule("dynatrace", "index/geolocation", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/githubConnection", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/gitlabConnection", _module)
-pulumi.runtime.registerResourceModule("dynatrace", "index/grailMetricsAllowall", _module)
-pulumi.runtime.registerResourceModule("dynatrace", "index/grailMetricsAllowlist", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/grailSecurityContext", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/histogramMetrics", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/hostAnomalies", _module)
@@ -3673,7 +3637,6 @@ pulumi.runtime.registerResourceModule("dynatrace", "index/iamServiceUser", _modu
 pulumi.runtime.registerResourceModule("dynatrace", "index/iamUser", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/ibmMqFilters", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/imsBridges", _module)
-pulumi.runtime.registerResourceModule("dynatrace", "index/infraopsAppFeatureFlags", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/infraopsAppSettings", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/ipAddressMasking", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/issueTracking", _module)
@@ -3841,7 +3804,6 @@ pulumi.runtime.registerResourceModule("dynatrace", "index/platformSlo", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/policy", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/policyBindings", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/problemFields", _module)
-pulumi.runtime.registerResourceModule("dynatrace", "index/problemRecordPropagationRules", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/processAvailability", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/processGroupDetection", _module)
 pulumi.runtime.registerResourceModule("dynatrace", "index/processGroupDetectionFlags", _module)

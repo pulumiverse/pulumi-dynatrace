@@ -35,7 +35,7 @@ import * as utilities from "./utilities";
  *     enabled: true,
  *     objectScopes: {
  *         syntheticMonitors: {
- *             disableSyntheticMonitorFilter: "monitor.name == \"my-monitor\"",
+ *             disableSyntheticMonitorFilter: "name == \"my-name\"",
  *             disableSyntheticMonitors: true,
  *         },
  *     },

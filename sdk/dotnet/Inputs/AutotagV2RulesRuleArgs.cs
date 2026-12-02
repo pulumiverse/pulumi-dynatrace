@@ -14,7 +14,7 @@ namespace Pulumiverse.Dynatrace.Inputs
     public sealed class AutotagV2RulesRuleArgs : global::Pulumi.ResourceArgs
     {
         /// <summary>
-        /// no documentation available
+        /// No documentation available
         /// </summary>
         [Input("attributeRule")]
         public Input<Inputs.AutotagV2RulesRuleAttributeRuleArgs>? AttributeRule { get; set; }
@@ -32,19 +32,19 @@ namespace Pulumiverse.Dynatrace.Inputs
         public Input<string>? EntitySelector { get; set; }
 
         /// <summary>
-        /// Possible Values: `ME`, `SELECTOR`
+        /// Rule type. Possible values: `ME`, `SELECTOR`
         /// </summary>
         [Input("type", required: true)]
         public Input<string> Type { get; set; } = null!;
 
         /// <summary>
-        /// Optional tag value
+        /// Type '{' for placeholder suggestions.
         /// </summary>
         [Input("valueFormat")]
         public Input<string>? ValueFormat { get; set; }
 
         /// <summary>
-        /// Possible Values: `Leave text as-is`, `To lower case`, `To upper case`
+        /// Value Normalization. Possible values: `Leave text as-is`, `To lower case`, `To upper case`
         /// </summary>
         [Input("valueNormalization", required: true)]
         public Input<string> ValueNormalization { get; set; } = null!;

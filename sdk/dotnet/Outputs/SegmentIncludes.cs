@@ -15,7 +15,7 @@ namespace Pulumiverse.Dynatrace.Outputs
     public sealed class SegmentIncludes
     {
         /// <summary>
-        /// TODO: No documentation available
+        /// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
         /// </summary>
         public readonly ImmutableArray<Outputs.SegmentIncludesItem> Items;
 

@@ -13,282 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2MetricsDataforwardingOtlpConnection struct {
-	// OTLP connection
-	ConnectionId string `pulumi:"connectionId"`
-}
-
-// OpenpipelineV2MetricsDataforwardingOtlpConnectionInput is an input type that accepts OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs and OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput values.
-// You can construct a concrete instance of `OpenpipelineV2MetricsDataforwardingOtlpConnectionInput` via:
-//
-//	OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs{...}
-type OpenpipelineV2MetricsDataforwardingOtlpConnectionInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput
-	ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutputWithContext(context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput
-}
-
-type OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs struct {
-	// OTLP connection
-	ConnectionId pulumi.StringInput `pulumi:"connectionId"`
-}
-
-func (OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingOtlpConnection)(nil)).Elem()
-}
-
-func (i OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput {
-	return i.ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput)
-}
-
-func (i OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return i.ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput).ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrInput is an input type that accepts OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs, OpenpipelineV2MetricsDataforwardingOtlpConnectionPtr and OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrInput` via:
-//
-//	        OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput
-	ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput
-}
-
-type openpipelineV2MetricsDataforwardingOtlpConnectionPtrType OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs
-
-func OpenpipelineV2MetricsDataforwardingOtlpConnectionPtr(v *OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs) OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrInput {
-	return (*openpipelineV2MetricsDataforwardingOtlpConnectionPtrType)(v)
-}
-
-func (*openpipelineV2MetricsDataforwardingOtlpConnectionPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2MetricsDataforwardingOtlpConnection)(nil)).Elem()
-}
-
-func (i *openpipelineV2MetricsDataforwardingOtlpConnectionPtrType) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return i.ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2MetricsDataforwardingOtlpConnectionPtrType) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput)
-}
-
-type OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingOtlpConnection)(nil)).Elem()
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return o.ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2MetricsDataforwardingOtlpConnection) *OpenpipelineV2MetricsDataforwardingOtlpConnection {
-		return &v
-	}).(OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput)
-}
-
-// OTLP connection
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput) ConnectionId() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2MetricsDataforwardingOtlpConnection) string { return v.ConnectionId }).(pulumi.StringOutput)
-}
-
-type OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2MetricsDataforwardingOtlpConnection)(nil)).Elem()
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput() OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput) ToOpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput) Elem() OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput {
-	return o.ApplyT(func(v *OpenpipelineV2MetricsDataforwardingOtlpConnection) OpenpipelineV2MetricsDataforwardingOtlpConnection {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2MetricsDataforwardingOtlpConnection
-		return ret
-	}).(OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput)
-}
-
-// OTLP connection
-func (o OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput) ConnectionId() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2MetricsDataforwardingOtlpConnection) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.ConnectionId
-	}).(pulumi.StringPtrOutput)
-}
-
-type OpenpipelineV2MetricsDataforwardingProcessing struct {
-	// Processors of stage
-	Processors *OpenpipelineV2MetricsDataforwardingProcessingProcessors `pulumi:"processors"`
-}
-
-// OpenpipelineV2MetricsDataforwardingProcessingInput is an input type that accepts OpenpipelineV2MetricsDataforwardingProcessingArgs and OpenpipelineV2MetricsDataforwardingProcessingOutput values.
-// You can construct a concrete instance of `OpenpipelineV2MetricsDataforwardingProcessingInput` via:
-//
-//	OpenpipelineV2MetricsDataforwardingProcessingArgs{...}
-type OpenpipelineV2MetricsDataforwardingProcessingInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2MetricsDataforwardingProcessingOutput() OpenpipelineV2MetricsDataforwardingProcessingOutput
-	ToOpenpipelineV2MetricsDataforwardingProcessingOutputWithContext(context.Context) OpenpipelineV2MetricsDataforwardingProcessingOutput
-}
-
-type OpenpipelineV2MetricsDataforwardingProcessingArgs struct {
-	// Processors of stage
-	Processors OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrInput `pulumi:"processors"`
-}
-
-func (OpenpipelineV2MetricsDataforwardingProcessingArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessing)(nil)).Elem()
-}
-
-func (i OpenpipelineV2MetricsDataforwardingProcessingArgs) ToOpenpipelineV2MetricsDataforwardingProcessingOutput() OpenpipelineV2MetricsDataforwardingProcessingOutput {
-	return i.ToOpenpipelineV2MetricsDataforwardingProcessingOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2MetricsDataforwardingProcessingArgs) ToOpenpipelineV2MetricsDataforwardingProcessingOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingProcessingOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsDataforwardingProcessingOutput)
-}
-
-func (i OpenpipelineV2MetricsDataforwardingProcessingArgs) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutput() OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return i.ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2MetricsDataforwardingProcessingArgs) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsDataforwardingProcessingOutput).ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2MetricsDataforwardingProcessingPtrInput is an input type that accepts OpenpipelineV2MetricsDataforwardingProcessingArgs, OpenpipelineV2MetricsDataforwardingProcessingPtr and OpenpipelineV2MetricsDataforwardingProcessingPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2MetricsDataforwardingProcessingPtrInput` via:
-//
-//	        OpenpipelineV2MetricsDataforwardingProcessingArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2MetricsDataforwardingProcessingPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutput() OpenpipelineV2MetricsDataforwardingProcessingPtrOutput
-	ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(context.Context) OpenpipelineV2MetricsDataforwardingProcessingPtrOutput
-}
-
-type openpipelineV2MetricsDataforwardingProcessingPtrType OpenpipelineV2MetricsDataforwardingProcessingArgs
-
-func OpenpipelineV2MetricsDataforwardingProcessingPtr(v *OpenpipelineV2MetricsDataforwardingProcessingArgs) OpenpipelineV2MetricsDataforwardingProcessingPtrInput {
-	return (*openpipelineV2MetricsDataforwardingProcessingPtrType)(v)
-}
-
-func (*openpipelineV2MetricsDataforwardingProcessingPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2MetricsDataforwardingProcessing)(nil)).Elem()
-}
-
-func (i *openpipelineV2MetricsDataforwardingProcessingPtrType) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutput() OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return i.ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2MetricsDataforwardingProcessingPtrType) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsDataforwardingProcessingPtrOutput)
-}
-
-type OpenpipelineV2MetricsDataforwardingProcessingOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2MetricsDataforwardingProcessingOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessing)(nil)).Elem()
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingOutput) ToOpenpipelineV2MetricsDataforwardingProcessingOutput() OpenpipelineV2MetricsDataforwardingProcessingOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingOutput) ToOpenpipelineV2MetricsDataforwardingProcessingOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingProcessingOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingOutput) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutput() OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return o.ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingOutput) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2MetricsDataforwardingProcessing) *OpenpipelineV2MetricsDataforwardingProcessing {
-		return &v
-	}).(OpenpipelineV2MetricsDataforwardingProcessingPtrOutput)
-}
-
-// Processors of stage
-func (o OpenpipelineV2MetricsDataforwardingProcessingOutput) Processors() OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2MetricsDataforwardingProcessing) *OpenpipelineV2MetricsDataforwardingProcessingProcessors {
-		return v.Processors
-	}).(OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrOutput)
-}
-
-type OpenpipelineV2MetricsDataforwardingProcessingPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2MetricsDataforwardingProcessingPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2MetricsDataforwardingProcessing)(nil)).Elem()
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingPtrOutput) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutput() OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingPtrOutput) ToOpenpipelineV2MetricsDataforwardingProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsDataforwardingProcessingPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2MetricsDataforwardingProcessingPtrOutput) Elem() OpenpipelineV2MetricsDataforwardingProcessingOutput {
-	return o.ApplyT(func(v *OpenpipelineV2MetricsDataforwardingProcessing) OpenpipelineV2MetricsDataforwardingProcessing {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2MetricsDataforwardingProcessing
-		return ret
-	}).(OpenpipelineV2MetricsDataforwardingProcessingOutput)
-}
-
-// Processors of stage
-func (o OpenpipelineV2MetricsDataforwardingProcessingPtrOutput) Processors() OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2MetricsDataforwardingProcessing) *OpenpipelineV2MetricsDataforwardingProcessingProcessors {
-		if v == nil {
-			return nil
-		}
-		return v.Processors
-	}).(OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrOutput)
-}
-
 type OpenpipelineV2MetricsDataforwardingProcessingProcessors struct {
 	Processors []OpenpipelineV2MetricsDataforwardingProcessingProcessorsProcessor `pulumi:"processors"`
 }
@@ -82197,11 +81921,298 @@ func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsR
 	}).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput)
 }
 
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField struct {
+	// Fields's name
+	FromName string `pulumi:"fromName"`
+	// New field's name
+	ToName string `pulumi:"toName"`
+}
+
+// OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldInput is an input type that accepts OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs and OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput values.
+// You can construct a concrete instance of `OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldInput` via:
+//
+//	OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs{...}
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs struct {
+	// Fields's name
+	FromName pulumi.StringInput `pulumi:"fromName"`
+	// New field's name
+	ToName pulumi.StringInput `pulumi:"toName"`
+}
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return i.ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput)
+}
+
+// OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayInput is an input type that accepts OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray and OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput values.
+// You can construct a concrete instance of `OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayInput` via:
+//
+//	OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray{ OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs{...} }
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray []OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldInput
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return i.ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput)
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return o
+}
+
+// Fields's name
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput) FromName() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField) string {
+		return v.FromName
+	}).(pulumi.StringOutput)
+}
+
+// New field's name
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput) ToName() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField) string {
+		return v.ToName
+	}).(pulumi.StringOutput)
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField)(nil)).Elem()
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput) Index(i pulumi.IntInput) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField {
+		return vs[0].([]OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsField)[vs[1].(int)]
+	}).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput)
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup struct {
+	// Optional prefix for all output geo fields. If specified, output fields will be prefixed as \n\n.geo.\n\n. If omitted, output fields will be geo.\n\n.
+	GeoFieldPrefix *string `pulumi:"geoFieldPrefix"`
+	// The field key that contains the IP address to be resolved to a geo location.
+	IpFieldKey string `pulumi:"ipFieldKey"`
+	// The geo fields to enrich the record with. If empty or not specified, the default fields (city name, country ISO code, country name, location) are used. Possible values: `cityName`, `continentIsoCode`, `continentName`, `countryIsoCode`, `countryName`, `location`, `postalCode`, `regionIsoCode`, `regionName`, `subdivisionIsoCodes`
+	OutputFields []string `pulumi:"outputFields"`
+}
+
+// OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupInput is an input type that accepts OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs and OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput values.
+// You can construct a concrete instance of `OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupInput` via:
+//
+//	OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs{...}
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutputWithContext(context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs struct {
+	// Optional prefix for all output geo fields. If specified, output fields will be prefixed as \n\n.geo.\n\n. If omitted, output fields will be geo.\n\n.
+	GeoFieldPrefix pulumi.StringPtrInput `pulumi:"geoFieldPrefix"`
+	// The field key that contains the IP address to be resolved to a geo location.
+	IpFieldKey pulumi.StringInput `pulumi:"ipFieldKey"`
+	// The geo fields to enrich the record with. If empty or not specified, the default fields (city name, country ISO code, country name, location) are used. Possible values: `cityName`, `continentIsoCode`, `continentName`, `countryIsoCode`, `countryName`, `location`, `postalCode`, `regionIsoCode`, `regionName`, `subdivisionIsoCodes`
+	OutputFields pulumi.StringArrayInput `pulumi:"outputFields"`
+}
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup)(nil)).Elem()
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput {
+	return i.ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput)
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return i.ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput).ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrInput is an input type that accepts OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs, OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtr and OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrInput` via:
+//
+//	        OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput
+	ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput
+}
+
+type openpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrType OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs
+
+func OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtr(v *OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrInput {
+	return (*openpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrType)(v)
+}
+
+func (*openpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup)(nil)).Elem()
+}
+
+func (i *openpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrType) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return i.ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrType) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput)
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup)(nil)).Elem()
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return o.ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) *OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup {
+		return &v
+	}).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput)
+}
+
+// Optional prefix for all output geo fields. If specified, output fields will be prefixed as \n\n.geo.\n\n. If omitted, output fields will be geo.\n\n.
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) GeoFieldPrefix() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) *string {
+		return v.GeoFieldPrefix
+	}).(pulumi.StringPtrOutput)
+}
+
+// The field key that contains the IP address to be resolved to a geo location.
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) IpFieldKey() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) string {
+		return v.IpFieldKey
+	}).(pulumi.StringOutput)
+}
+
+// The geo fields to enrich the record with. If empty or not specified, the default fields (city name, country ISO code, country name, location) are used. Possible values: `cityName`, `continentIsoCode`, `continentName`, `countryIsoCode`, `countryName`, `location`, `postalCode`, `regionIsoCode`, `regionName`, `subdivisionIsoCodes`
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput) OutputFields() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) []string {
+		return v.OutputFields
+	}).(pulumi.StringArrayOutput)
+}
+
+type OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup)(nil)).Elem()
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) ToOpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutputWithContext(ctx context.Context) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) Elem() OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput {
+	return o.ApplyT(func(v *OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup
+		return ret
+	}).(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput)
+}
+
+// Optional prefix for all output geo fields. If specified, output fields will be prefixed as \n\n.geo.\n\n. If omitted, output fields will be geo.\n\n.
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) GeoFieldPrefix() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) *string {
+		if v == nil {
+			return nil
+		}
+		return v.GeoFieldPrefix
+	}).(pulumi.StringPtrOutput)
+}
+
+// The field key that contains the IP address to be resolved to a geo location.
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) IpFieldKey() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.IpFieldKey
+	}).(pulumi.StringPtrOutput)
+}
+
+// The geo fields to enrich the record with. If empty or not specified, the default fields (city name, country ISO code, country name, location) are used. Possible values: `cityName`, `continentIsoCode`, `continentName`, `countryIsoCode`, `countryName`, `location`, `postalCode`, `regionIsoCode`, `regionName`, `subdivisionIsoCodes`
+func (o OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput) OutputFields() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v *OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookup) []string {
+		if v == nil {
+			return nil
+		}
+		return v.OutputFields
+	}).(pulumi.StringArrayOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingOtlpConnectionInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingOtlpConnectionArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessingInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingProcessingArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessingPtrInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingProcessingArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessingProcessorsInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingProcessingProcessorsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingProcessingProcessorsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsDataforwardingProcessingProcessorsProcessorInput)(nil)).Elem(), OpenpipelineV2MetricsDataforwardingProcessingProcessorsProcessorArgs{})
@@ -83198,10 +83209,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenamePtrInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsPtrInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsArgs{})
-	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingOtlpConnectionOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingOtlpConnectionPtrOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingProcessingOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingProcessingPtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrInput)(nil)).Elem(), OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupArgs{})
 	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingProcessingProcessorsOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingProcessingProcessorsPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2MetricsDataforwardingProcessingProcessorsProcessorOutput{})
@@ -84198,4 +84209,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenamePtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorFieldsRenameFieldsFieldArrayOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2MetricsPipelinesMetricExtractionProcessorsProcessorGeoLookupPtrOutput{})
 }

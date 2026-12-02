@@ -13,310 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension struct {
-	// Destination field name
-	ConstantFieldName *string `pulumi:"constantFieldName"`
-	// Constant value to be assigned to field
-	ConstantValue *string `pulumi:"constantValue"`
-	// Default value
-	DefaultValue *string `pulumi:"defaultValue"`
-	// Destination field name
-	DestinationFieldName *string `pulumi:"destinationFieldName"`
-	// Field value extraction type. Possible values: `constant`, `field`
-	ExtractionType *string `pulumi:"extractionType"`
-	// Source field name
-	SourceFieldName *string `pulumi:"sourceFieldName"`
-	// Strategy for field extraction. Possible values: `equals`, `startsWith`
-	Strategy *string `pulumi:"strategy"`
-}
-
-// OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionInput is an input type that accepts OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs and OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput values.
-// You can construct a concrete instance of `OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionInput` via:
-//
-//	OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs{...}
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutputWithContext(context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs struct {
-	// Destination field name
-	ConstantFieldName pulumi.StringPtrInput `pulumi:"constantFieldName"`
-	// Constant value to be assigned to field
-	ConstantValue pulumi.StringPtrInput `pulumi:"constantValue"`
-	// Default value
-	DefaultValue pulumi.StringPtrInput `pulumi:"defaultValue"`
-	// Destination field name
-	DestinationFieldName pulumi.StringPtrInput `pulumi:"destinationFieldName"`
-	// Field value extraction type. Possible values: `constant`, `field`
-	ExtractionType pulumi.StringPtrInput `pulumi:"extractionType"`
-	// Source field name
-	SourceFieldName pulumi.StringPtrInput `pulumi:"sourceFieldName"`
-	// Strategy for field extraction. Possible values: `equals`, `startsWith`
-	Strategy pulumi.StringPtrInput `pulumi:"strategy"`
-}
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension)(nil)).Elem()
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput {
-	return i.ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput)
-}
-
-// OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayInput is an input type that accepts OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray and OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput values.
-// You can construct a concrete instance of `OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayInput` via:
-//
-//	OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray{ OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs{...} }
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutputWithContext(context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray []OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionInput
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension)(nil)).Elem()
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput {
-	return i.ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput)
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension)(nil)).Elem()
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput {
-	return o
-}
-
-// Destination field name
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) ConstantFieldName() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.ConstantFieldName
-	}).(pulumi.StringPtrOutput)
-}
-
-// Constant value to be assigned to field
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) ConstantValue() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.ConstantValue
-	}).(pulumi.StringPtrOutput)
-}
-
-// Default value
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) DefaultValue() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.DefaultValue
-	}).(pulumi.StringPtrOutput)
-}
-
-// Destination field name
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) DestinationFieldName() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.DestinationFieldName
-	}).(pulumi.StringPtrOutput)
-}
-
-// Field value extraction type. Possible values: `constant`, `field`
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) ExtractionType() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.ExtractionType
-	}).(pulumi.StringPtrOutput)
-}
-
-// Source field name
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) SourceFieldName() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.SourceFieldName
-	}).(pulumi.StringPtrOutput)
-}
-
-// Strategy for field extraction. Possible values: `equals`, `startsWith`
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput) Strategy() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension) *string {
-		return v.Strategy
-	}).(pulumi.StringPtrOutput)
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension)(nil)).Elem()
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput) Index(i pulumi.IntInput) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension {
-		return vs[0].([]OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimension)[vs[1].(int)]
-	}).(OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput)
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction struct {
-	// Processors of stage
-	Processors *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessors `pulumi:"processors"`
-}
-
-// OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionInput is an input type that accepts OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs and OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput values.
-// You can construct a concrete instance of `OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionInput` via:
-//
-//	OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs{...}
-type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutputWithContext(context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs struct {
-	// Processors of stage
-	Processors OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrInput `pulumi:"processors"`
-}
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction)(nil)).Elem()
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput {
-	return i.ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput)
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return i.ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput).ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrInput is an input type that accepts OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs, OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtr and OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrInput` via:
-//
-//	        OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput
-	ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput
-}
-
-type openpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrType OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs
-
-func OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtr(v *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrInput {
-	return (*openpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrType)(v)
-}
-
-func (*openpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction)(nil)).Elem()
-}
-
-func (i *openpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrType) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return i.ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrType) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput)
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction)(nil)).Elem()
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return o.ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction) *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction {
-		return &v
-	}).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput)
-}
-
-// Processors of stage
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput) Processors() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction) *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessors {
-		return v.Processors
-	}).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrOutput)
-}
-
-type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction)(nil)).Elem()
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput) ToOpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutputWithContext(ctx context.Context) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput) Elem() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput {
-	return o.ApplyT(func(v *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction) OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction
-		return ret
-	}).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput)
-}
-
-// Processors of stage
-func (o OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput) Processors() OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtraction) *OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessors {
-		if v == nil {
-			return nil
-		}
-		return v.Processors
-	}).(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrOutput)
-}
-
 type OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessors struct {
 	Processors []OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsProcessor `pulumi:"processors"`
 }
@@ -60594,7 +60290,7 @@ func (o RumProviderBreakdownDomainNamePatternListDomainNamePatternArrayOutput) I
 }
 
 type SegmentIncludes struct {
-	// TODO: No documentation available
+	// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
 	Items []SegmentIncludesItem `pulumi:"items"`
 }
 
@@ -60610,7 +60306,7 @@ type SegmentIncludesInput interface {
 }
 
 type SegmentIncludesArgs struct {
-	// TODO: No documentation available
+	// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
 	Items SegmentIncludesItemArrayInput `pulumi:"items"`
 }
 
@@ -60691,7 +60387,7 @@ func (o SegmentIncludesOutput) ToSegmentIncludesPtrOutputWithContext(ctx context
 	}).(SegmentIncludesPtrOutput)
 }
 
-// TODO: No documentation available
+// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
 func (o SegmentIncludesOutput) Items() SegmentIncludesItemArrayOutput {
 	return o.ApplyT(func(v SegmentIncludes) []SegmentIncludesItem { return v.Items }).(SegmentIncludesItemArrayOutput)
 }
@@ -60720,7 +60416,7 @@ func (o SegmentIncludesPtrOutput) Elem() SegmentIncludesOutput {
 	}).(SegmentIncludesOutput)
 }
 
-// TODO: No documentation available
+// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
 func (o SegmentIncludesPtrOutput) Items() SegmentIncludesItemArrayOutput {
 	return o.ApplyT(func(v *SegmentIncludes) []SegmentIncludesItem {
 		if v == nil {
@@ -60731,9 +60427,9 @@ func (o SegmentIncludesPtrOutput) Items() SegmentIncludesItemArrayOutput {
 }
 
 type SegmentIncludesItem struct {
-	// [Experimental] The tables that the entity-filter will be applied to`
+	// [Experimental] The tables that the entity-filter will be applied to
 	ApplyTos []string `pulumi:"applyTos"`
-	// The data object that the filter will be applied to. Use '*all*data_object' to apply it to all dataObjects
+	// The data object that the filter will be applied to. Use '*all*data*object' to apply it to all dataObjects, or '*all_entities' to apply it to all entities
 	DataObject string `pulumi:"dataObject"`
 	// Data will be filtered by this value
 	Filter string `pulumi:"filter"`
@@ -60753,9 +60449,9 @@ type SegmentIncludesItemInput interface {
 }
 
 type SegmentIncludesItemArgs struct {
-	// [Experimental] The tables that the entity-filter will be applied to`
+	// [Experimental] The tables that the entity-filter will be applied to
 	ApplyTos pulumi.StringArrayInput `pulumi:"applyTos"`
-	// The data object that the filter will be applied to. Use '*all*data_object' to apply it to all dataObjects
+	// The data object that the filter will be applied to. Use '*all*data*object' to apply it to all dataObjects, or '*all_entities' to apply it to all entities
 	DataObject pulumi.StringInput `pulumi:"dataObject"`
 	// Data will be filtered by this value
 	Filter pulumi.StringInput `pulumi:"filter"`
@@ -60814,12 +60510,12 @@ func (o SegmentIncludesItemOutput) ToSegmentIncludesItemOutputWithContext(ctx co
 	return o
 }
 
-// [Experimental] The tables that the entity-filter will be applied to`
+// [Experimental] The tables that the entity-filter will be applied to
 func (o SegmentIncludesItemOutput) ApplyTos() pulumi.StringArrayOutput {
 	return o.ApplyT(func(v SegmentIncludesItem) []string { return v.ApplyTos }).(pulumi.StringArrayOutput)
 }
 
-// The data object that the filter will be applied to. Use '*all*data_object' to apply it to all dataObjects
+// The data object that the filter will be applied to. Use '*all*data*object' to apply it to all dataObjects, or '*all_entities' to apply it to all entities
 func (o SegmentIncludesItemOutput) DataObject() pulumi.StringOutput {
 	return o.ApplyT(func(v SegmentIncludesItem) string { return v.DataObject }).(pulumi.StringOutput)
 }
@@ -81573,11 +81269,270 @@ func (o ServiceNamingConditionConditionBitnessComparisionArrayOutput) Index(i pu
 	}).(ServiceNamingConditionConditionBitnessComparisionOutput)
 }
 
+type ServiceNamingConditionConditionCloudType struct {
+	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
+	Negate *bool `pulumi:"negate"`
+	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
+	Operator string `pulumi:"operator"`
+	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
+	Unknowns *string `pulumi:"unknowns"`
+	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
+	Value *string `pulumi:"value"`
+}
+
+// ServiceNamingConditionConditionCloudTypeInput is an input type that accepts ServiceNamingConditionConditionCloudTypeArgs and ServiceNamingConditionConditionCloudTypeOutput values.
+// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeInput` via:
+//
+//	ServiceNamingConditionConditionCloudTypeArgs{...}
+type ServiceNamingConditionConditionCloudTypeInput interface {
+	pulumi.Input
+
+	ToServiceNamingConditionConditionCloudTypeOutput() ServiceNamingConditionConditionCloudTypeOutput
+	ToServiceNamingConditionConditionCloudTypeOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeOutput
+}
+
+type ServiceNamingConditionConditionCloudTypeArgs struct {
+	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
+	Negate pulumi.BoolPtrInput `pulumi:"negate"`
+	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
+	Operator pulumi.StringInput `pulumi:"operator"`
+	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
+	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
+	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
+	Value pulumi.StringPtrInput `pulumi:"value"`
+}
+
+func (ServiceNamingConditionConditionCloudTypeArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*ServiceNamingConditionConditionCloudType)(nil)).Elem()
+}
+
+func (i ServiceNamingConditionConditionCloudTypeArgs) ToServiceNamingConditionConditionCloudTypeOutput() ServiceNamingConditionConditionCloudTypeOutput {
+	return i.ToServiceNamingConditionConditionCloudTypeOutputWithContext(context.Background())
+}
+
+func (i ServiceNamingConditionConditionCloudTypeArgs) ToServiceNamingConditionConditionCloudTypeOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeOutput)
+}
+
+// ServiceNamingConditionConditionCloudTypeArrayInput is an input type that accepts ServiceNamingConditionConditionCloudTypeArray and ServiceNamingConditionConditionCloudTypeArrayOutput values.
+// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeArrayInput` via:
+//
+//	ServiceNamingConditionConditionCloudTypeArray{ ServiceNamingConditionConditionCloudTypeArgs{...} }
+type ServiceNamingConditionConditionCloudTypeArrayInput interface {
+	pulumi.Input
+
+	ToServiceNamingConditionConditionCloudTypeArrayOutput() ServiceNamingConditionConditionCloudTypeArrayOutput
+	ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeArrayOutput
+}
+
+type ServiceNamingConditionConditionCloudTypeArray []ServiceNamingConditionConditionCloudTypeInput
+
+func (ServiceNamingConditionConditionCloudTypeArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudType)(nil)).Elem()
+}
+
+func (i ServiceNamingConditionConditionCloudTypeArray) ToServiceNamingConditionConditionCloudTypeArrayOutput() ServiceNamingConditionConditionCloudTypeArrayOutput {
+	return i.ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(context.Background())
+}
+
+func (i ServiceNamingConditionConditionCloudTypeArray) ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeArrayOutput)
+}
+
+type ServiceNamingConditionConditionCloudTypeOutput struct{ *pulumi.OutputState }
+
+func (ServiceNamingConditionConditionCloudTypeOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*ServiceNamingConditionConditionCloudType)(nil)).Elem()
+}
+
+func (o ServiceNamingConditionConditionCloudTypeOutput) ToServiceNamingConditionConditionCloudTypeOutput() ServiceNamingConditionConditionCloudTypeOutput {
+	return o
+}
+
+func (o ServiceNamingConditionConditionCloudTypeOutput) ToServiceNamingConditionConditionCloudTypeOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeOutput {
+	return o
+}
+
+// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
+func (o ServiceNamingConditionConditionCloudTypeOutput) Negate() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
+}
+
+// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
+func (o ServiceNamingConditionConditionCloudTypeOutput) Operator() pulumi.StringOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) string { return v.Operator }).(pulumi.StringOutput)
+}
+
+// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
+func (o ServiceNamingConditionConditionCloudTypeOutput) Unknowns() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
+}
+
+// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
+func (o ServiceNamingConditionConditionCloudTypeOutput) Value() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) *string { return v.Value }).(pulumi.StringPtrOutput)
+}
+
+type ServiceNamingConditionConditionCloudTypeArrayOutput struct{ *pulumi.OutputState }
+
+func (ServiceNamingConditionConditionCloudTypeArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudType)(nil)).Elem()
+}
+
+func (o ServiceNamingConditionConditionCloudTypeArrayOutput) ToServiceNamingConditionConditionCloudTypeArrayOutput() ServiceNamingConditionConditionCloudTypeArrayOutput {
+	return o
+}
+
+func (o ServiceNamingConditionConditionCloudTypeArrayOutput) ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeArrayOutput {
+	return o
+}
+
+func (o ServiceNamingConditionConditionCloudTypeArrayOutput) Index(i pulumi.IntInput) ServiceNamingConditionConditionCloudTypeOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ServiceNamingConditionConditionCloudType {
+		return vs[0].([]ServiceNamingConditionConditionCloudType)[vs[1].(int)]
+	}).(ServiceNamingConditionConditionCloudTypeOutput)
+}
+
+type ServiceNamingConditionConditionCloudTypeComparison struct {
+	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
+	Negate *bool `pulumi:"negate"`
+	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
+	Operator string `pulumi:"operator"`
+	// if specified, needs to be CLOUD_TYPE
+	//
+	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
+	Type *string `pulumi:"type"`
+	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
+	Unknowns *string `pulumi:"unknowns"`
+	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
+	Value *string `pulumi:"value"`
+}
+
+// ServiceNamingConditionConditionCloudTypeComparisonInput is an input type that accepts ServiceNamingConditionConditionCloudTypeComparisonArgs and ServiceNamingConditionConditionCloudTypeComparisonOutput values.
+// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeComparisonInput` via:
+//
+//	ServiceNamingConditionConditionCloudTypeComparisonArgs{...}
+type ServiceNamingConditionConditionCloudTypeComparisonInput interface {
+	pulumi.Input
+
+	ToServiceNamingConditionConditionCloudTypeComparisonOutput() ServiceNamingConditionConditionCloudTypeComparisonOutput
+	ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeComparisonOutput
+}
+
+type ServiceNamingConditionConditionCloudTypeComparisonArgs struct {
+	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
+	Negate pulumi.BoolPtrInput `pulumi:"negate"`
+	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
+	Operator pulumi.StringInput `pulumi:"operator"`
+	// if specified, needs to be CLOUD_TYPE
+	//
+	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
+	Type pulumi.StringPtrInput `pulumi:"type"`
+	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
+	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
+	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
+	Value pulumi.StringPtrInput `pulumi:"value"`
+}
+
+func (ServiceNamingConditionConditionCloudTypeComparisonArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
+}
+
+func (i ServiceNamingConditionConditionCloudTypeComparisonArgs) ToServiceNamingConditionConditionCloudTypeComparisonOutput() ServiceNamingConditionConditionCloudTypeComparisonOutput {
+	return i.ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(context.Background())
+}
+
+func (i ServiceNamingConditionConditionCloudTypeComparisonArgs) ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeComparisonOutput)
+}
+
+// ServiceNamingConditionConditionCloudTypeComparisonArrayInput is an input type that accepts ServiceNamingConditionConditionCloudTypeComparisonArray and ServiceNamingConditionConditionCloudTypeComparisonArrayOutput values.
+// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeComparisonArrayInput` via:
+//
+//	ServiceNamingConditionConditionCloudTypeComparisonArray{ ServiceNamingConditionConditionCloudTypeComparisonArgs{...} }
+type ServiceNamingConditionConditionCloudTypeComparisonArrayInput interface {
+	pulumi.Input
+
+	ToServiceNamingConditionConditionCloudTypeComparisonArrayOutput() ServiceNamingConditionConditionCloudTypeComparisonArrayOutput
+	ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeComparisonArrayOutput
+}
+
+type ServiceNamingConditionConditionCloudTypeComparisonArray []ServiceNamingConditionConditionCloudTypeComparisonInput
+
+func (ServiceNamingConditionConditionCloudTypeComparisonArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
+}
+
+func (i ServiceNamingConditionConditionCloudTypeComparisonArray) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutput() ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
+	return i.ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(context.Background())
+}
+
+func (i ServiceNamingConditionConditionCloudTypeComparisonArray) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeComparisonArrayOutput)
+}
+
+type ServiceNamingConditionConditionCloudTypeComparisonOutput struct{ *pulumi.OutputState }
+
+func (ServiceNamingConditionConditionCloudTypeComparisonOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
+}
+
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) ToServiceNamingConditionConditionCloudTypeComparisonOutput() ServiceNamingConditionConditionCloudTypeComparisonOutput {
+	return o
+}
+
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonOutput {
+	return o
+}
+
+// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Negate() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
+}
+
+// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Operator() pulumi.StringOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) string { return v.Operator }).(pulumi.StringOutput)
+}
+
+// if specified, needs to be CLOUD_TYPE
+//
+// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Unknowns() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
+}
+
+// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
+func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Value() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *string { return v.Value }).(pulumi.StringPtrOutput)
+}
+
+type ServiceNamingConditionConditionCloudTypeComparisonArrayOutput struct{ *pulumi.OutputState }
+
+func (ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
+}
+
+func (o ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutput() ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
+	return o
+}
+
+func (o ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
+	return o
+}
+
+func (o ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) Index(i pulumi.IntInput) ServiceNamingConditionConditionCloudTypeComparisonOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ServiceNamingConditionConditionCloudTypeComparison {
+		return vs[0].([]ServiceNamingConditionConditionCloudTypeComparison)[vs[1].(int)]
+	}).(ServiceNamingConditionConditionCloudTypeComparisonOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsProcessorInput)(nil)).Elem(), OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsProcessorArgs{})
@@ -82566,10 +82521,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionBitnessArrayInput)(nil)).Elem(), ServiceNamingConditionConditionBitnessArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionBitnessComparisionInput)(nil)).Elem(), ServiceNamingConditionConditionBitnessComparisionArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionBitnessComparisionArrayInput)(nil)).Elem(), ServiceNamingConditionConditionBitnessComparisionArray{})
-	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeEdgeExtractionProcessorsProcessorValueMetricDimensionsDimensionArrayOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionPtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeArrayInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparisonInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeComparisonArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparisonArrayInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeComparisonArray{})
 	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2UsersessionsPipelinesSmartscapeNodeExtractionProcessorsProcessorOutput{})
@@ -83558,4 +83513,8 @@ func init() {
 	pulumi.RegisterOutputType(ServiceNamingConditionConditionBitnessArrayOutput{})
 	pulumi.RegisterOutputType(ServiceNamingConditionConditionBitnessComparisionOutput{})
 	pulumi.RegisterOutputType(ServiceNamingConditionConditionBitnessComparisionArrayOutput{})
+	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeOutput{})
+	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeArrayOutput{})
+	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeComparisonOutput{})
+	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeComparisonArrayOutput{})
 }

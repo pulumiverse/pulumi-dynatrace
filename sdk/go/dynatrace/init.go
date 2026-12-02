@@ -203,8 +203,6 @@ func (m *module) Construct(ctx *pulumi.Context, name, typ, urn string) (r pulumi
 		r = &DavisAnomalyDetectors{}
 	case "dynatrace:index/davisCopilot:DavisCopilot":
 		r = &DavisCopilot{}
-	case "dynatrace:index/dbAppFeatureFlags:DbAppFeatureFlags":
-		r = &DbAppFeatureFlags{}
 	case "dynatrace:index/dduPool:DduPool":
 		r = &DduPool{}
 	case "dynatrace:index/declarativeGrouping:DeclarativeGrouping":
@@ -221,8 +219,6 @@ func (m *module) Construct(ctx *pulumi.Context, name, typ, urn string) (r pulumi
 		r = &DirectShares{}
 	case "dynatrace:index/discoveryDefaultRules:DiscoveryDefaultRules":
 		r = &DiscoveryDefaultRules{}
-	case "dynatrace:index/discoveryFeatureFlags:DiscoveryFeatureFlags":
-		r = &DiscoveryFeatureFlags{}
 	case "dynatrace:index/diskAnalytics:DiskAnalytics":
 		r = &DiskAnalytics{}
 	case "dynatrace:index/diskAnomalies:DiskAnomalies":
@@ -281,10 +277,6 @@ func (m *module) Construct(ctx *pulumi.Context, name, typ, urn string) (r pulumi
 		r = &GithubConnection{}
 	case "dynatrace:index/gitlabConnection:GitlabConnection":
 		r = &GitlabConnection{}
-	case "dynatrace:index/grailMetricsAllowall:GrailMetricsAllowall":
-		r = &GrailMetricsAllowall{}
-	case "dynatrace:index/grailMetricsAllowlist:GrailMetricsAllowlist":
-		r = &GrailMetricsAllowlist{}
 	case "dynatrace:index/grailSecurityContext:GrailSecurityContext":
 		r = &GrailSecurityContext{}
 	case "dynatrace:index/histogramMetrics:HistogramMetrics":
@@ -345,8 +337,6 @@ func (m *module) Construct(ctx *pulumi.Context, name, typ, urn string) (r pulumi
 		r = &IbmMqFilters{}
 	case "dynatrace:index/imsBridges:ImsBridges":
 		r = &ImsBridges{}
-	case "dynatrace:index/infraopsAppFeatureFlags:InfraopsAppFeatureFlags":
-		r = &InfraopsAppFeatureFlags{}
 	case "dynatrace:index/infraopsAppSettings:InfraopsAppSettings":
 		r = &InfraopsAppSettings{}
 	case "dynatrace:index/ipAddressMasking:IpAddressMasking":
@@ -681,8 +671,6 @@ func (m *module) Construct(ctx *pulumi.Context, name, typ, urn string) (r pulumi
 		r = &PolicyBindings{}
 	case "dynatrace:index/problemFields:ProblemFields":
 		r = &ProblemFields{}
-	case "dynatrace:index/problemRecordPropagationRules:ProblemRecordPropagationRules":
-		r = &ProblemRecordPropagationRules{}
 	case "dynatrace:index/processAvailability:ProcessAvailability":
 		r = &ProcessAvailability{}
 	case "dynatrace:index/processGroupDetection:ProcessGroupDetection":
@@ -1383,11 +1371,6 @@ func init() {
 	)
 	pulumi.RegisterResourceModule(
 		"dynatrace",
-		"index/dbAppFeatureFlags",
-		&module{version},
-	)
-	pulumi.RegisterResourceModule(
-		"dynatrace",
 		"index/dduPool",
 		&module{version},
 	)
@@ -1424,11 +1407,6 @@ func init() {
 	pulumi.RegisterResourceModule(
 		"dynatrace",
 		"index/discoveryDefaultRules",
-		&module{version},
-	)
-	pulumi.RegisterResourceModule(
-		"dynatrace",
-		"index/discoveryFeatureFlags",
 		&module{version},
 	)
 	pulumi.RegisterResourceModule(
@@ -1574,16 +1552,6 @@ func init() {
 	pulumi.RegisterResourceModule(
 		"dynatrace",
 		"index/gitlabConnection",
-		&module{version},
-	)
-	pulumi.RegisterResourceModule(
-		"dynatrace",
-		"index/grailMetricsAllowall",
-		&module{version},
-	)
-	pulumi.RegisterResourceModule(
-		"dynatrace",
-		"index/grailMetricsAllowlist",
 		&module{version},
 	)
 	pulumi.RegisterResourceModule(
@@ -1734,11 +1702,6 @@ func init() {
 	pulumi.RegisterResourceModule(
 		"dynatrace",
 		"index/imsBridges",
-		&module{version},
-	)
-	pulumi.RegisterResourceModule(
-		"dynatrace",
-		"index/infraopsAppFeatureFlags",
 		&module{version},
 	)
 	pulumi.RegisterResourceModule(
@@ -2574,11 +2537,6 @@ func init() {
 	pulumi.RegisterResourceModule(
 		"dynatrace",
 		"index/problemFields",
-		&module{version},
-	)
-	pulumi.RegisterResourceModule(
-		"dynatrace",
-		"index/problemRecordPropagationRules",
 		&module{version},
 	)
 	pulumi.RegisterResourceModule(

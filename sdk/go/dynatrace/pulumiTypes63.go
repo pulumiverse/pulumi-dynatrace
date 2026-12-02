@@ -13,201 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd struct {
-	// Fields to Add
-	Fields []GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField `pulumi:"fields"`
-}
-
-// GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddInput is an input type that accepts GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs and GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput values.
-// You can construct a concrete instance of `GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddInput` via:
-//
-//	GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs{...}
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddInput interface {
-	pulumi.Input
-
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutputWithContext(context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs struct {
-	// Fields to Add
-	Fields GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayInput `pulumi:"fields"`
-}
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd)(nil)).Elem()
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput {
-	return i.ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutputWithContext(context.Background())
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput)
-}
-
-// GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayInput is an input type that accepts GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray and GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput values.
-// You can construct a concrete instance of `GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayInput` via:
-//
-//	GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray{ GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs{...} }
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayInput interface {
-	pulumi.Input
-
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutputWithContext(context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray []GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddInput
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd)(nil)).Elem()
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput {
-	return i.ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutputWithContext(context.Background())
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput)
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput struct{ *pulumi.OutputState }
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd)(nil)).Elem()
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput {
-	return o
-}
-
-// Fields to Add
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput) Fields() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput {
-	return o.ApplyT(func(v GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd) []GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField {
-		return v.Fields
-	}).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput)
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput struct{ *pulumi.OutputState }
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd)(nil)).Elem()
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput) Index(i pulumi.IntInput) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd {
-		return vs[0].([]GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAdd)[vs[1].(int)]
-	}).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput)
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField struct {
-	Fields []GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldField `pulumi:"fields"`
-}
-
-// GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldInput is an input type that accepts GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs and GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput values.
-// You can construct a concrete instance of `GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldInput` via:
-//
-//	GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs{...}
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldInput interface {
-	pulumi.Input
-
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutputWithContext(context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs struct {
-	Fields GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArrayInput `pulumi:"fields"`
-}
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField)(nil)).Elem()
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput {
-	return i.ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutputWithContext(context.Background())
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput)
-}
-
-// GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayInput is an input type that accepts GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray and GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput values.
-// You can construct a concrete instance of `GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayInput` via:
-//
-//	GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray{ GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs{...} }
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayInput interface {
-	pulumi.Input
-
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput
-	ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutputWithContext(context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray []GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldInput
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField)(nil)).Elem()
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput {
-	return i.ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutputWithContext(context.Background())
-}
-
-func (i GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput)
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput struct{ *pulumi.OutputState }
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField)(nil)).Elem()
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput) Fields() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArrayOutput {
-	return o.ApplyT(func(v GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField) []GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldField {
-		return v.Fields
-	}).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArrayOutput)
-}
-
-type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput struct{ *pulumi.OutputState }
-
-func (GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField)(nil)).Elem()
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput() GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput) ToGetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput {
-	return o
-}
-
-func (o GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput) Index(i pulumi.IntInput) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField {
-		return vs[0].([]GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddField)[vs[1].(int)]
-	}).(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput)
-}
-
 type GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldField struct {
 	// Fields's name
 	Name string `pulumi:"name"`
@@ -8814,6 +8619,1014 @@ func (o GetRemoteEnvironmentsRemoteEnvironmentArrayOutput) Index(i pulumi.IntInp
 	}).(GetRemoteEnvironmentsRemoteEnvironmentOutput)
 }
 
+type GetSegmentInclude struct {
+	// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
+	Items []GetSegmentIncludeItem `pulumi:"items"`
+}
+
+// GetSegmentIncludeInput is an input type that accepts GetSegmentIncludeArgs and GetSegmentIncludeOutput values.
+// You can construct a concrete instance of `GetSegmentIncludeInput` via:
+//
+//	GetSegmentIncludeArgs{...}
+type GetSegmentIncludeInput interface {
+	pulumi.Input
+
+	ToGetSegmentIncludeOutput() GetSegmentIncludeOutput
+	ToGetSegmentIncludeOutputWithContext(context.Context) GetSegmentIncludeOutput
+}
+
+type GetSegmentIncludeArgs struct {
+	// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
+	Items GetSegmentIncludeItemArrayInput `pulumi:"items"`
+}
+
+func (GetSegmentIncludeArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentInclude)(nil)).Elem()
+}
+
+func (i GetSegmentIncludeArgs) ToGetSegmentIncludeOutput() GetSegmentIncludeOutput {
+	return i.ToGetSegmentIncludeOutputWithContext(context.Background())
+}
+
+func (i GetSegmentIncludeArgs) ToGetSegmentIncludeOutputWithContext(ctx context.Context) GetSegmentIncludeOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentIncludeOutput)
+}
+
+// GetSegmentIncludeArrayInput is an input type that accepts GetSegmentIncludeArray and GetSegmentIncludeArrayOutput values.
+// You can construct a concrete instance of `GetSegmentIncludeArrayInput` via:
+//
+//	GetSegmentIncludeArray{ GetSegmentIncludeArgs{...} }
+type GetSegmentIncludeArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentIncludeArrayOutput() GetSegmentIncludeArrayOutput
+	ToGetSegmentIncludeArrayOutputWithContext(context.Context) GetSegmentIncludeArrayOutput
+}
+
+type GetSegmentIncludeArray []GetSegmentIncludeInput
+
+func (GetSegmentIncludeArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentInclude)(nil)).Elem()
+}
+
+func (i GetSegmentIncludeArray) ToGetSegmentIncludeArrayOutput() GetSegmentIncludeArrayOutput {
+	return i.ToGetSegmentIncludeArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentIncludeArray) ToGetSegmentIncludeArrayOutputWithContext(ctx context.Context) GetSegmentIncludeArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentIncludeArrayOutput)
+}
+
+type GetSegmentIncludeOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentIncludeOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentInclude)(nil)).Elem()
+}
+
+func (o GetSegmentIncludeOutput) ToGetSegmentIncludeOutput() GetSegmentIncludeOutput {
+	return o
+}
+
+func (o GetSegmentIncludeOutput) ToGetSegmentIncludeOutputWithContext(ctx context.Context) GetSegmentIncludeOutput {
+	return o
+}
+
+// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
+func (o GetSegmentIncludeOutput) Items() GetSegmentIncludeItemArrayOutput {
+	return o.ApplyT(func(v GetSegmentInclude) []GetSegmentIncludeItem { return v.Items }).(GetSegmentIncludeItemArrayOutput)
+}
+
+type GetSegmentIncludeArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentIncludeArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentInclude)(nil)).Elem()
+}
+
+func (o GetSegmentIncludeArrayOutput) ToGetSegmentIncludeArrayOutput() GetSegmentIncludeArrayOutput {
+	return o
+}
+
+func (o GetSegmentIncludeArrayOutput) ToGetSegmentIncludeArrayOutputWithContext(ctx context.Context) GetSegmentIncludeArrayOutput {
+	return o
+}
+
+func (o GetSegmentIncludeArrayOutput) Index(i pulumi.IntInput) GetSegmentIncludeOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentInclude {
+		return vs[0].([]GetSegmentInclude)[vs[1].(int)]
+	}).(GetSegmentIncludeOutput)
+}
+
+type GetSegmentIncludeItem struct {
+	// [Experimental] The tables that the entity-filter will be applied to
+	ApplyTos []string `pulumi:"applyTos"`
+	// The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities
+	DataObject string `pulumi:"dataObject"`
+	// Data will be filtered by this value
+	Filter string `pulumi:"filter"`
+	// [Experimental] The relationship of an include which has to be be specified when the data object is an entity view
+	Relationships []GetSegmentIncludeItemRelationship `pulumi:"relationships"`
+}
+
+// GetSegmentIncludeItemInput is an input type that accepts GetSegmentIncludeItemArgs and GetSegmentIncludeItemOutput values.
+// You can construct a concrete instance of `GetSegmentIncludeItemInput` via:
+//
+//	GetSegmentIncludeItemArgs{...}
+type GetSegmentIncludeItemInput interface {
+	pulumi.Input
+
+	ToGetSegmentIncludeItemOutput() GetSegmentIncludeItemOutput
+	ToGetSegmentIncludeItemOutputWithContext(context.Context) GetSegmentIncludeItemOutput
+}
+
+type GetSegmentIncludeItemArgs struct {
+	// [Experimental] The tables that the entity-filter will be applied to
+	ApplyTos pulumi.StringArrayInput `pulumi:"applyTos"`
+	// The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities
+	DataObject pulumi.StringInput `pulumi:"dataObject"`
+	// Data will be filtered by this value
+	Filter pulumi.StringInput `pulumi:"filter"`
+	// [Experimental] The relationship of an include which has to be be specified when the data object is an entity view
+	Relationships GetSegmentIncludeItemRelationshipArrayInput `pulumi:"relationships"`
+}
+
+func (GetSegmentIncludeItemArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentIncludeItem)(nil)).Elem()
+}
+
+func (i GetSegmentIncludeItemArgs) ToGetSegmentIncludeItemOutput() GetSegmentIncludeItemOutput {
+	return i.ToGetSegmentIncludeItemOutputWithContext(context.Background())
+}
+
+func (i GetSegmentIncludeItemArgs) ToGetSegmentIncludeItemOutputWithContext(ctx context.Context) GetSegmentIncludeItemOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentIncludeItemOutput)
+}
+
+// GetSegmentIncludeItemArrayInput is an input type that accepts GetSegmentIncludeItemArray and GetSegmentIncludeItemArrayOutput values.
+// You can construct a concrete instance of `GetSegmentIncludeItemArrayInput` via:
+//
+//	GetSegmentIncludeItemArray{ GetSegmentIncludeItemArgs{...} }
+type GetSegmentIncludeItemArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentIncludeItemArrayOutput() GetSegmentIncludeItemArrayOutput
+	ToGetSegmentIncludeItemArrayOutputWithContext(context.Context) GetSegmentIncludeItemArrayOutput
+}
+
+type GetSegmentIncludeItemArray []GetSegmentIncludeItemInput
+
+func (GetSegmentIncludeItemArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentIncludeItem)(nil)).Elem()
+}
+
+func (i GetSegmentIncludeItemArray) ToGetSegmentIncludeItemArrayOutput() GetSegmentIncludeItemArrayOutput {
+	return i.ToGetSegmentIncludeItemArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentIncludeItemArray) ToGetSegmentIncludeItemArrayOutputWithContext(ctx context.Context) GetSegmentIncludeItemArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentIncludeItemArrayOutput)
+}
+
+type GetSegmentIncludeItemOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentIncludeItemOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentIncludeItem)(nil)).Elem()
+}
+
+func (o GetSegmentIncludeItemOutput) ToGetSegmentIncludeItemOutput() GetSegmentIncludeItemOutput {
+	return o
+}
+
+func (o GetSegmentIncludeItemOutput) ToGetSegmentIncludeItemOutputWithContext(ctx context.Context) GetSegmentIncludeItemOutput {
+	return o
+}
+
+// [Experimental] The tables that the entity-filter will be applied to
+func (o GetSegmentIncludeItemOutput) ApplyTos() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v GetSegmentIncludeItem) []string { return v.ApplyTos }).(pulumi.StringArrayOutput)
+}
+
+// The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities
+func (o GetSegmentIncludeItemOutput) DataObject() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentIncludeItem) string { return v.DataObject }).(pulumi.StringOutput)
+}
+
+// Data will be filtered by this value
+func (o GetSegmentIncludeItemOutput) Filter() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentIncludeItem) string { return v.Filter }).(pulumi.StringOutput)
+}
+
+// [Experimental] The relationship of an include which has to be be specified when the data object is an entity view
+func (o GetSegmentIncludeItemOutput) Relationships() GetSegmentIncludeItemRelationshipArrayOutput {
+	return o.ApplyT(func(v GetSegmentIncludeItem) []GetSegmentIncludeItemRelationship { return v.Relationships }).(GetSegmentIncludeItemRelationshipArrayOutput)
+}
+
+type GetSegmentIncludeItemArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentIncludeItemArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentIncludeItem)(nil)).Elem()
+}
+
+func (o GetSegmentIncludeItemArrayOutput) ToGetSegmentIncludeItemArrayOutput() GetSegmentIncludeItemArrayOutput {
+	return o
+}
+
+func (o GetSegmentIncludeItemArrayOutput) ToGetSegmentIncludeItemArrayOutputWithContext(ctx context.Context) GetSegmentIncludeItemArrayOutput {
+	return o
+}
+
+func (o GetSegmentIncludeItemArrayOutput) Index(i pulumi.IntInput) GetSegmentIncludeItemOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentIncludeItem {
+		return vs[0].([]GetSegmentIncludeItem)[vs[1].(int)]
+	}).(GetSegmentIncludeItemOutput)
+}
+
+type GetSegmentIncludeItemRelationship struct {
+	// Name of the relationship
+	Name string `pulumi:"name"`
+	// Target of the relationship
+	Target string `pulumi:"target"`
+}
+
+// GetSegmentIncludeItemRelationshipInput is an input type that accepts GetSegmentIncludeItemRelationshipArgs and GetSegmentIncludeItemRelationshipOutput values.
+// You can construct a concrete instance of `GetSegmentIncludeItemRelationshipInput` via:
+//
+//	GetSegmentIncludeItemRelationshipArgs{...}
+type GetSegmentIncludeItemRelationshipInput interface {
+	pulumi.Input
+
+	ToGetSegmentIncludeItemRelationshipOutput() GetSegmentIncludeItemRelationshipOutput
+	ToGetSegmentIncludeItemRelationshipOutputWithContext(context.Context) GetSegmentIncludeItemRelationshipOutput
+}
+
+type GetSegmentIncludeItemRelationshipArgs struct {
+	// Name of the relationship
+	Name pulumi.StringInput `pulumi:"name"`
+	// Target of the relationship
+	Target pulumi.StringInput `pulumi:"target"`
+}
+
+func (GetSegmentIncludeItemRelationshipArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentIncludeItemRelationship)(nil)).Elem()
+}
+
+func (i GetSegmentIncludeItemRelationshipArgs) ToGetSegmentIncludeItemRelationshipOutput() GetSegmentIncludeItemRelationshipOutput {
+	return i.ToGetSegmentIncludeItemRelationshipOutputWithContext(context.Background())
+}
+
+func (i GetSegmentIncludeItemRelationshipArgs) ToGetSegmentIncludeItemRelationshipOutputWithContext(ctx context.Context) GetSegmentIncludeItemRelationshipOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentIncludeItemRelationshipOutput)
+}
+
+// GetSegmentIncludeItemRelationshipArrayInput is an input type that accepts GetSegmentIncludeItemRelationshipArray and GetSegmentIncludeItemRelationshipArrayOutput values.
+// You can construct a concrete instance of `GetSegmentIncludeItemRelationshipArrayInput` via:
+//
+//	GetSegmentIncludeItemRelationshipArray{ GetSegmentIncludeItemRelationshipArgs{...} }
+type GetSegmentIncludeItemRelationshipArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentIncludeItemRelationshipArrayOutput() GetSegmentIncludeItemRelationshipArrayOutput
+	ToGetSegmentIncludeItemRelationshipArrayOutputWithContext(context.Context) GetSegmentIncludeItemRelationshipArrayOutput
+}
+
+type GetSegmentIncludeItemRelationshipArray []GetSegmentIncludeItemRelationshipInput
+
+func (GetSegmentIncludeItemRelationshipArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentIncludeItemRelationship)(nil)).Elem()
+}
+
+func (i GetSegmentIncludeItemRelationshipArray) ToGetSegmentIncludeItemRelationshipArrayOutput() GetSegmentIncludeItemRelationshipArrayOutput {
+	return i.ToGetSegmentIncludeItemRelationshipArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentIncludeItemRelationshipArray) ToGetSegmentIncludeItemRelationshipArrayOutputWithContext(ctx context.Context) GetSegmentIncludeItemRelationshipArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentIncludeItemRelationshipArrayOutput)
+}
+
+type GetSegmentIncludeItemRelationshipOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentIncludeItemRelationshipOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentIncludeItemRelationship)(nil)).Elem()
+}
+
+func (o GetSegmentIncludeItemRelationshipOutput) ToGetSegmentIncludeItemRelationshipOutput() GetSegmentIncludeItemRelationshipOutput {
+	return o
+}
+
+func (o GetSegmentIncludeItemRelationshipOutput) ToGetSegmentIncludeItemRelationshipOutputWithContext(ctx context.Context) GetSegmentIncludeItemRelationshipOutput {
+	return o
+}
+
+// Name of the relationship
+func (o GetSegmentIncludeItemRelationshipOutput) Name() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentIncludeItemRelationship) string { return v.Name }).(pulumi.StringOutput)
+}
+
+// Target of the relationship
+func (o GetSegmentIncludeItemRelationshipOutput) Target() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentIncludeItemRelationship) string { return v.Target }).(pulumi.StringOutput)
+}
+
+type GetSegmentIncludeItemRelationshipArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentIncludeItemRelationshipArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentIncludeItemRelationship)(nil)).Elem()
+}
+
+func (o GetSegmentIncludeItemRelationshipArrayOutput) ToGetSegmentIncludeItemRelationshipArrayOutput() GetSegmentIncludeItemRelationshipArrayOutput {
+	return o
+}
+
+func (o GetSegmentIncludeItemRelationshipArrayOutput) ToGetSegmentIncludeItemRelationshipArrayOutputWithContext(ctx context.Context) GetSegmentIncludeItemRelationshipArrayOutput {
+	return o
+}
+
+func (o GetSegmentIncludeItemRelationshipArrayOutput) Index(i pulumi.IntInput) GetSegmentIncludeItemRelationshipOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentIncludeItemRelationship {
+		return vs[0].([]GetSegmentIncludeItemRelationship)[vs[1].(int)]
+	}).(GetSegmentIncludeItemRelationshipOutput)
+}
+
+type GetSegmentVariable struct {
+	// Type of the variable
+	Type string `pulumi:"type"`
+	// Value of the variable
+	Value string `pulumi:"value"`
+}
+
+// GetSegmentVariableInput is an input type that accepts GetSegmentVariableArgs and GetSegmentVariableOutput values.
+// You can construct a concrete instance of `GetSegmentVariableInput` via:
+//
+//	GetSegmentVariableArgs{...}
+type GetSegmentVariableInput interface {
+	pulumi.Input
+
+	ToGetSegmentVariableOutput() GetSegmentVariableOutput
+	ToGetSegmentVariableOutputWithContext(context.Context) GetSegmentVariableOutput
+}
+
+type GetSegmentVariableArgs struct {
+	// Type of the variable
+	Type pulumi.StringInput `pulumi:"type"`
+	// Value of the variable
+	Value pulumi.StringInput `pulumi:"value"`
+}
+
+func (GetSegmentVariableArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentVariable)(nil)).Elem()
+}
+
+func (i GetSegmentVariableArgs) ToGetSegmentVariableOutput() GetSegmentVariableOutput {
+	return i.ToGetSegmentVariableOutputWithContext(context.Background())
+}
+
+func (i GetSegmentVariableArgs) ToGetSegmentVariableOutputWithContext(ctx context.Context) GetSegmentVariableOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentVariableOutput)
+}
+
+// GetSegmentVariableArrayInput is an input type that accepts GetSegmentVariableArray and GetSegmentVariableArrayOutput values.
+// You can construct a concrete instance of `GetSegmentVariableArrayInput` via:
+//
+//	GetSegmentVariableArray{ GetSegmentVariableArgs{...} }
+type GetSegmentVariableArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentVariableArrayOutput() GetSegmentVariableArrayOutput
+	ToGetSegmentVariableArrayOutputWithContext(context.Context) GetSegmentVariableArrayOutput
+}
+
+type GetSegmentVariableArray []GetSegmentVariableInput
+
+func (GetSegmentVariableArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentVariable)(nil)).Elem()
+}
+
+func (i GetSegmentVariableArray) ToGetSegmentVariableArrayOutput() GetSegmentVariableArrayOutput {
+	return i.ToGetSegmentVariableArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentVariableArray) ToGetSegmentVariableArrayOutputWithContext(ctx context.Context) GetSegmentVariableArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentVariableArrayOutput)
+}
+
+type GetSegmentVariableOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentVariableOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentVariable)(nil)).Elem()
+}
+
+func (o GetSegmentVariableOutput) ToGetSegmentVariableOutput() GetSegmentVariableOutput {
+	return o
+}
+
+func (o GetSegmentVariableOutput) ToGetSegmentVariableOutputWithContext(ctx context.Context) GetSegmentVariableOutput {
+	return o
+}
+
+// Type of the variable
+func (o GetSegmentVariableOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentVariable) string { return v.Type }).(pulumi.StringOutput)
+}
+
+// Value of the variable
+func (o GetSegmentVariableOutput) Value() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentVariable) string { return v.Value }).(pulumi.StringOutput)
+}
+
+type GetSegmentVariableArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentVariableArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentVariable)(nil)).Elem()
+}
+
+func (o GetSegmentVariableArrayOutput) ToGetSegmentVariableArrayOutput() GetSegmentVariableArrayOutput {
+	return o
+}
+
+func (o GetSegmentVariableArrayOutput) ToGetSegmentVariableArrayOutputWithContext(ctx context.Context) GetSegmentVariableArrayOutput {
+	return o
+}
+
+func (o GetSegmentVariableArrayOutput) Index(i pulumi.IntInput) GetSegmentVariableOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentVariable {
+		return vs[0].([]GetSegmentVariable)[vs[1].(int)]
+	}).(GetSegmentVariableOutput)
+}
+
+type GetSegmentsItem struct {
+	// Description of the filter-segment
+	Description string `pulumi:"description"`
+	// The unique identifier of the segment.
+	Id string `pulumi:"id"`
+	// List of includes of the filter-segment
+	Includes []GetSegmentsItemInclude `pulumi:"includes"`
+	// Indicates if the filter-segment is publicly accessible within the tenant
+	IsPublic bool `pulumi:"isPublic"`
+	// Name of the filter-segment
+	Name string `pulumi:"name"`
+	// Variables of the filter-segment
+	Variables []GetSegmentsItemVariable `pulumi:"variables"`
+}
+
+// GetSegmentsItemInput is an input type that accepts GetSegmentsItemArgs and GetSegmentsItemOutput values.
+// You can construct a concrete instance of `GetSegmentsItemInput` via:
+//
+//	GetSegmentsItemArgs{...}
+type GetSegmentsItemInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemOutput() GetSegmentsItemOutput
+	ToGetSegmentsItemOutputWithContext(context.Context) GetSegmentsItemOutput
+}
+
+type GetSegmentsItemArgs struct {
+	// Description of the filter-segment
+	Description pulumi.StringInput `pulumi:"description"`
+	// The unique identifier of the segment.
+	Id pulumi.StringInput `pulumi:"id"`
+	// List of includes of the filter-segment
+	Includes GetSegmentsItemIncludeArrayInput `pulumi:"includes"`
+	// Indicates if the filter-segment is publicly accessible within the tenant
+	IsPublic pulumi.BoolInput `pulumi:"isPublic"`
+	// Name of the filter-segment
+	Name pulumi.StringInput `pulumi:"name"`
+	// Variables of the filter-segment
+	Variables GetSegmentsItemVariableArrayInput `pulumi:"variables"`
+}
+
+func (GetSegmentsItemArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItem)(nil)).Elem()
+}
+
+func (i GetSegmentsItemArgs) ToGetSegmentsItemOutput() GetSegmentsItemOutput {
+	return i.ToGetSegmentsItemOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemArgs) ToGetSegmentsItemOutputWithContext(ctx context.Context) GetSegmentsItemOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemOutput)
+}
+
+// GetSegmentsItemArrayInput is an input type that accepts GetSegmentsItemArray and GetSegmentsItemArrayOutput values.
+// You can construct a concrete instance of `GetSegmentsItemArrayInput` via:
+//
+//	GetSegmentsItemArray{ GetSegmentsItemArgs{...} }
+type GetSegmentsItemArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemArrayOutput() GetSegmentsItemArrayOutput
+	ToGetSegmentsItemArrayOutputWithContext(context.Context) GetSegmentsItemArrayOutput
+}
+
+type GetSegmentsItemArray []GetSegmentsItemInput
+
+func (GetSegmentsItemArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItem)(nil)).Elem()
+}
+
+func (i GetSegmentsItemArray) ToGetSegmentsItemArrayOutput() GetSegmentsItemArrayOutput {
+	return i.ToGetSegmentsItemArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemArray) ToGetSegmentsItemArrayOutputWithContext(ctx context.Context) GetSegmentsItemArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemArrayOutput)
+}
+
+type GetSegmentsItemOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItem)(nil)).Elem()
+}
+
+func (o GetSegmentsItemOutput) ToGetSegmentsItemOutput() GetSegmentsItemOutput {
+	return o
+}
+
+func (o GetSegmentsItemOutput) ToGetSegmentsItemOutputWithContext(ctx context.Context) GetSegmentsItemOutput {
+	return o
+}
+
+// Description of the filter-segment
+func (o GetSegmentsItemOutput) Description() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItem) string { return v.Description }).(pulumi.StringOutput)
+}
+
+// The unique identifier of the segment.
+func (o GetSegmentsItemOutput) Id() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItem) string { return v.Id }).(pulumi.StringOutput)
+}
+
+// List of includes of the filter-segment
+func (o GetSegmentsItemOutput) Includes() GetSegmentsItemIncludeArrayOutput {
+	return o.ApplyT(func(v GetSegmentsItem) []GetSegmentsItemInclude { return v.Includes }).(GetSegmentsItemIncludeArrayOutput)
+}
+
+// Indicates if the filter-segment is publicly accessible within the tenant
+func (o GetSegmentsItemOutput) IsPublic() pulumi.BoolOutput {
+	return o.ApplyT(func(v GetSegmentsItem) bool { return v.IsPublic }).(pulumi.BoolOutput)
+}
+
+// Name of the filter-segment
+func (o GetSegmentsItemOutput) Name() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItem) string { return v.Name }).(pulumi.StringOutput)
+}
+
+// Variables of the filter-segment
+func (o GetSegmentsItemOutput) Variables() GetSegmentsItemVariableArrayOutput {
+	return o.ApplyT(func(v GetSegmentsItem) []GetSegmentsItemVariable { return v.Variables }).(GetSegmentsItemVariableArrayOutput)
+}
+
+type GetSegmentsItemArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItem)(nil)).Elem()
+}
+
+func (o GetSegmentsItemArrayOutput) ToGetSegmentsItemArrayOutput() GetSegmentsItemArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemArrayOutput) ToGetSegmentsItemArrayOutputWithContext(ctx context.Context) GetSegmentsItemArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemArrayOutput) Index(i pulumi.IntInput) GetSegmentsItemOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentsItem {
+		return vs[0].([]GetSegmentsItem)[vs[1].(int)]
+	}).(GetSegmentsItemOutput)
+}
+
+type GetSegmentsItemInclude struct {
+	// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
+	Items []GetSegmentsItemIncludeItem `pulumi:"items"`
+}
+
+// GetSegmentsItemIncludeInput is an input type that accepts GetSegmentsItemIncludeArgs and GetSegmentsItemIncludeOutput values.
+// You can construct a concrete instance of `GetSegmentsItemIncludeInput` via:
+//
+//	GetSegmentsItemIncludeArgs{...}
+type GetSegmentsItemIncludeInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemIncludeOutput() GetSegmentsItemIncludeOutput
+	ToGetSegmentsItemIncludeOutputWithContext(context.Context) GetSegmentsItemIncludeOutput
+}
+
+type GetSegmentsItemIncludeArgs struct {
+	// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
+	Items GetSegmentsItemIncludeItemArrayInput `pulumi:"items"`
+}
+
+func (GetSegmentsItemIncludeArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemInclude)(nil)).Elem()
+}
+
+func (i GetSegmentsItemIncludeArgs) ToGetSegmentsItemIncludeOutput() GetSegmentsItemIncludeOutput {
+	return i.ToGetSegmentsItemIncludeOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemIncludeArgs) ToGetSegmentsItemIncludeOutputWithContext(ctx context.Context) GetSegmentsItemIncludeOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemIncludeOutput)
+}
+
+// GetSegmentsItemIncludeArrayInput is an input type that accepts GetSegmentsItemIncludeArray and GetSegmentsItemIncludeArrayOutput values.
+// You can construct a concrete instance of `GetSegmentsItemIncludeArrayInput` via:
+//
+//	GetSegmentsItemIncludeArray{ GetSegmentsItemIncludeArgs{...} }
+type GetSegmentsItemIncludeArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemIncludeArrayOutput() GetSegmentsItemIncludeArrayOutput
+	ToGetSegmentsItemIncludeArrayOutputWithContext(context.Context) GetSegmentsItemIncludeArrayOutput
+}
+
+type GetSegmentsItemIncludeArray []GetSegmentsItemIncludeInput
+
+func (GetSegmentsItemIncludeArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemInclude)(nil)).Elem()
+}
+
+func (i GetSegmentsItemIncludeArray) ToGetSegmentsItemIncludeArrayOutput() GetSegmentsItemIncludeArrayOutput {
+	return i.ToGetSegmentsItemIncludeArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemIncludeArray) ToGetSegmentsItemIncludeArrayOutputWithContext(ctx context.Context) GetSegmentsItemIncludeArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemIncludeArrayOutput)
+}
+
+type GetSegmentsItemIncludeOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemIncludeOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemInclude)(nil)).Elem()
+}
+
+func (o GetSegmentsItemIncludeOutput) ToGetSegmentsItemIncludeOutput() GetSegmentsItemIncludeOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeOutput) ToGetSegmentsItemIncludeOutputWithContext(ctx context.Context) GetSegmentsItemIncludeOutput {
+	return o
+}
+
+// Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes
+func (o GetSegmentsItemIncludeOutput) Items() GetSegmentsItemIncludeItemArrayOutput {
+	return o.ApplyT(func(v GetSegmentsItemInclude) []GetSegmentsItemIncludeItem { return v.Items }).(GetSegmentsItemIncludeItemArrayOutput)
+}
+
+type GetSegmentsItemIncludeArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemIncludeArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemInclude)(nil)).Elem()
+}
+
+func (o GetSegmentsItemIncludeArrayOutput) ToGetSegmentsItemIncludeArrayOutput() GetSegmentsItemIncludeArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeArrayOutput) ToGetSegmentsItemIncludeArrayOutputWithContext(ctx context.Context) GetSegmentsItemIncludeArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeArrayOutput) Index(i pulumi.IntInput) GetSegmentsItemIncludeOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentsItemInclude {
+		return vs[0].([]GetSegmentsItemInclude)[vs[1].(int)]
+	}).(GetSegmentsItemIncludeOutput)
+}
+
+type GetSegmentsItemIncludeItem struct {
+	// [Experimental] The tables that the entity-filter will be applied to
+	ApplyTos []string `pulumi:"applyTos"`
+	// The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities
+	DataObject string `pulumi:"dataObject"`
+	// Data will be filtered by this value
+	Filter string `pulumi:"filter"`
+	// [Experimental] The relationship of an include which has to be be specified when the data object is an entity view
+	Relationships []GetSegmentsItemIncludeItemRelationship `pulumi:"relationships"`
+}
+
+// GetSegmentsItemIncludeItemInput is an input type that accepts GetSegmentsItemIncludeItemArgs and GetSegmentsItemIncludeItemOutput values.
+// You can construct a concrete instance of `GetSegmentsItemIncludeItemInput` via:
+//
+//	GetSegmentsItemIncludeItemArgs{...}
+type GetSegmentsItemIncludeItemInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemIncludeItemOutput() GetSegmentsItemIncludeItemOutput
+	ToGetSegmentsItemIncludeItemOutputWithContext(context.Context) GetSegmentsItemIncludeItemOutput
+}
+
+type GetSegmentsItemIncludeItemArgs struct {
+	// [Experimental] The tables that the entity-filter will be applied to
+	ApplyTos pulumi.StringArrayInput `pulumi:"applyTos"`
+	// The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities
+	DataObject pulumi.StringInput `pulumi:"dataObject"`
+	// Data will be filtered by this value
+	Filter pulumi.StringInput `pulumi:"filter"`
+	// [Experimental] The relationship of an include which has to be be specified when the data object is an entity view
+	Relationships GetSegmentsItemIncludeItemRelationshipArrayInput `pulumi:"relationships"`
+}
+
+func (GetSegmentsItemIncludeItemArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemIncludeItem)(nil)).Elem()
+}
+
+func (i GetSegmentsItemIncludeItemArgs) ToGetSegmentsItemIncludeItemOutput() GetSegmentsItemIncludeItemOutput {
+	return i.ToGetSegmentsItemIncludeItemOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemIncludeItemArgs) ToGetSegmentsItemIncludeItemOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemIncludeItemOutput)
+}
+
+// GetSegmentsItemIncludeItemArrayInput is an input type that accepts GetSegmentsItemIncludeItemArray and GetSegmentsItemIncludeItemArrayOutput values.
+// You can construct a concrete instance of `GetSegmentsItemIncludeItemArrayInput` via:
+//
+//	GetSegmentsItemIncludeItemArray{ GetSegmentsItemIncludeItemArgs{...} }
+type GetSegmentsItemIncludeItemArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemIncludeItemArrayOutput() GetSegmentsItemIncludeItemArrayOutput
+	ToGetSegmentsItemIncludeItemArrayOutputWithContext(context.Context) GetSegmentsItemIncludeItemArrayOutput
+}
+
+type GetSegmentsItemIncludeItemArray []GetSegmentsItemIncludeItemInput
+
+func (GetSegmentsItemIncludeItemArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemIncludeItem)(nil)).Elem()
+}
+
+func (i GetSegmentsItemIncludeItemArray) ToGetSegmentsItemIncludeItemArrayOutput() GetSegmentsItemIncludeItemArrayOutput {
+	return i.ToGetSegmentsItemIncludeItemArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemIncludeItemArray) ToGetSegmentsItemIncludeItemArrayOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemIncludeItemArrayOutput)
+}
+
+type GetSegmentsItemIncludeItemOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemIncludeItemOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemIncludeItem)(nil)).Elem()
+}
+
+func (o GetSegmentsItemIncludeItemOutput) ToGetSegmentsItemIncludeItemOutput() GetSegmentsItemIncludeItemOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeItemOutput) ToGetSegmentsItemIncludeItemOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemOutput {
+	return o
+}
+
+// [Experimental] The tables that the entity-filter will be applied to
+func (o GetSegmentsItemIncludeItemOutput) ApplyTos() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v GetSegmentsItemIncludeItem) []string { return v.ApplyTos }).(pulumi.StringArrayOutput)
+}
+
+// The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities
+func (o GetSegmentsItemIncludeItemOutput) DataObject() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItemIncludeItem) string { return v.DataObject }).(pulumi.StringOutput)
+}
+
+// Data will be filtered by this value
+func (o GetSegmentsItemIncludeItemOutput) Filter() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItemIncludeItem) string { return v.Filter }).(pulumi.StringOutput)
+}
+
+// [Experimental] The relationship of an include which has to be be specified when the data object is an entity view
+func (o GetSegmentsItemIncludeItemOutput) Relationships() GetSegmentsItemIncludeItemRelationshipArrayOutput {
+	return o.ApplyT(func(v GetSegmentsItemIncludeItem) []GetSegmentsItemIncludeItemRelationship { return v.Relationships }).(GetSegmentsItemIncludeItemRelationshipArrayOutput)
+}
+
+type GetSegmentsItemIncludeItemArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemIncludeItemArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemIncludeItem)(nil)).Elem()
+}
+
+func (o GetSegmentsItemIncludeItemArrayOutput) ToGetSegmentsItemIncludeItemArrayOutput() GetSegmentsItemIncludeItemArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeItemArrayOutput) ToGetSegmentsItemIncludeItemArrayOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeItemArrayOutput) Index(i pulumi.IntInput) GetSegmentsItemIncludeItemOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentsItemIncludeItem {
+		return vs[0].([]GetSegmentsItemIncludeItem)[vs[1].(int)]
+	}).(GetSegmentsItemIncludeItemOutput)
+}
+
+type GetSegmentsItemIncludeItemRelationship struct {
+	// Name of the relationship
+	Name string `pulumi:"name"`
+	// Target of the relationship
+	Target string `pulumi:"target"`
+}
+
+// GetSegmentsItemIncludeItemRelationshipInput is an input type that accepts GetSegmentsItemIncludeItemRelationshipArgs and GetSegmentsItemIncludeItemRelationshipOutput values.
+// You can construct a concrete instance of `GetSegmentsItemIncludeItemRelationshipInput` via:
+//
+//	GetSegmentsItemIncludeItemRelationshipArgs{...}
+type GetSegmentsItemIncludeItemRelationshipInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemIncludeItemRelationshipOutput() GetSegmentsItemIncludeItemRelationshipOutput
+	ToGetSegmentsItemIncludeItemRelationshipOutputWithContext(context.Context) GetSegmentsItemIncludeItemRelationshipOutput
+}
+
+type GetSegmentsItemIncludeItemRelationshipArgs struct {
+	// Name of the relationship
+	Name pulumi.StringInput `pulumi:"name"`
+	// Target of the relationship
+	Target pulumi.StringInput `pulumi:"target"`
+}
+
+func (GetSegmentsItemIncludeItemRelationshipArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemIncludeItemRelationship)(nil)).Elem()
+}
+
+func (i GetSegmentsItemIncludeItemRelationshipArgs) ToGetSegmentsItemIncludeItemRelationshipOutput() GetSegmentsItemIncludeItemRelationshipOutput {
+	return i.ToGetSegmentsItemIncludeItemRelationshipOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemIncludeItemRelationshipArgs) ToGetSegmentsItemIncludeItemRelationshipOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemRelationshipOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemIncludeItemRelationshipOutput)
+}
+
+// GetSegmentsItemIncludeItemRelationshipArrayInput is an input type that accepts GetSegmentsItemIncludeItemRelationshipArray and GetSegmentsItemIncludeItemRelationshipArrayOutput values.
+// You can construct a concrete instance of `GetSegmentsItemIncludeItemRelationshipArrayInput` via:
+//
+//	GetSegmentsItemIncludeItemRelationshipArray{ GetSegmentsItemIncludeItemRelationshipArgs{...} }
+type GetSegmentsItemIncludeItemRelationshipArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemIncludeItemRelationshipArrayOutput() GetSegmentsItemIncludeItemRelationshipArrayOutput
+	ToGetSegmentsItemIncludeItemRelationshipArrayOutputWithContext(context.Context) GetSegmentsItemIncludeItemRelationshipArrayOutput
+}
+
+type GetSegmentsItemIncludeItemRelationshipArray []GetSegmentsItemIncludeItemRelationshipInput
+
+func (GetSegmentsItemIncludeItemRelationshipArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemIncludeItemRelationship)(nil)).Elem()
+}
+
+func (i GetSegmentsItemIncludeItemRelationshipArray) ToGetSegmentsItemIncludeItemRelationshipArrayOutput() GetSegmentsItemIncludeItemRelationshipArrayOutput {
+	return i.ToGetSegmentsItemIncludeItemRelationshipArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemIncludeItemRelationshipArray) ToGetSegmentsItemIncludeItemRelationshipArrayOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemRelationshipArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemIncludeItemRelationshipArrayOutput)
+}
+
+type GetSegmentsItemIncludeItemRelationshipOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemIncludeItemRelationshipOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemIncludeItemRelationship)(nil)).Elem()
+}
+
+func (o GetSegmentsItemIncludeItemRelationshipOutput) ToGetSegmentsItemIncludeItemRelationshipOutput() GetSegmentsItemIncludeItemRelationshipOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeItemRelationshipOutput) ToGetSegmentsItemIncludeItemRelationshipOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemRelationshipOutput {
+	return o
+}
+
+// Name of the relationship
+func (o GetSegmentsItemIncludeItemRelationshipOutput) Name() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItemIncludeItemRelationship) string { return v.Name }).(pulumi.StringOutput)
+}
+
+// Target of the relationship
+func (o GetSegmentsItemIncludeItemRelationshipOutput) Target() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItemIncludeItemRelationship) string { return v.Target }).(pulumi.StringOutput)
+}
+
+type GetSegmentsItemIncludeItemRelationshipArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemIncludeItemRelationshipArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemIncludeItemRelationship)(nil)).Elem()
+}
+
+func (o GetSegmentsItemIncludeItemRelationshipArrayOutput) ToGetSegmentsItemIncludeItemRelationshipArrayOutput() GetSegmentsItemIncludeItemRelationshipArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeItemRelationshipArrayOutput) ToGetSegmentsItemIncludeItemRelationshipArrayOutputWithContext(ctx context.Context) GetSegmentsItemIncludeItemRelationshipArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemIncludeItemRelationshipArrayOutput) Index(i pulumi.IntInput) GetSegmentsItemIncludeItemRelationshipOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentsItemIncludeItemRelationship {
+		return vs[0].([]GetSegmentsItemIncludeItemRelationship)[vs[1].(int)]
+	}).(GetSegmentsItemIncludeItemRelationshipOutput)
+}
+
+type GetSegmentsItemVariable struct {
+	// Type of the variable
+	Type string `pulumi:"type"`
+	// Value of the variable
+	Value string `pulumi:"value"`
+}
+
+// GetSegmentsItemVariableInput is an input type that accepts GetSegmentsItemVariableArgs and GetSegmentsItemVariableOutput values.
+// You can construct a concrete instance of `GetSegmentsItemVariableInput` via:
+//
+//	GetSegmentsItemVariableArgs{...}
+type GetSegmentsItemVariableInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemVariableOutput() GetSegmentsItemVariableOutput
+	ToGetSegmentsItemVariableOutputWithContext(context.Context) GetSegmentsItemVariableOutput
+}
+
+type GetSegmentsItemVariableArgs struct {
+	// Type of the variable
+	Type pulumi.StringInput `pulumi:"type"`
+	// Value of the variable
+	Value pulumi.StringInput `pulumi:"value"`
+}
+
+func (GetSegmentsItemVariableArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemVariable)(nil)).Elem()
+}
+
+func (i GetSegmentsItemVariableArgs) ToGetSegmentsItemVariableOutput() GetSegmentsItemVariableOutput {
+	return i.ToGetSegmentsItemVariableOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemVariableArgs) ToGetSegmentsItemVariableOutputWithContext(ctx context.Context) GetSegmentsItemVariableOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemVariableOutput)
+}
+
+// GetSegmentsItemVariableArrayInput is an input type that accepts GetSegmentsItemVariableArray and GetSegmentsItemVariableArrayOutput values.
+// You can construct a concrete instance of `GetSegmentsItemVariableArrayInput` via:
+//
+//	GetSegmentsItemVariableArray{ GetSegmentsItemVariableArgs{...} }
+type GetSegmentsItemVariableArrayInput interface {
+	pulumi.Input
+
+	ToGetSegmentsItemVariableArrayOutput() GetSegmentsItemVariableArrayOutput
+	ToGetSegmentsItemVariableArrayOutputWithContext(context.Context) GetSegmentsItemVariableArrayOutput
+}
+
+type GetSegmentsItemVariableArray []GetSegmentsItemVariableInput
+
+func (GetSegmentsItemVariableArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemVariable)(nil)).Elem()
+}
+
+func (i GetSegmentsItemVariableArray) ToGetSegmentsItemVariableArrayOutput() GetSegmentsItemVariableArrayOutput {
+	return i.ToGetSegmentsItemVariableArrayOutputWithContext(context.Background())
+}
+
+func (i GetSegmentsItemVariableArray) ToGetSegmentsItemVariableArrayOutputWithContext(ctx context.Context) GetSegmentsItemVariableArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetSegmentsItemVariableArrayOutput)
+}
+
+type GetSegmentsItemVariableOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemVariableOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetSegmentsItemVariable)(nil)).Elem()
+}
+
+func (o GetSegmentsItemVariableOutput) ToGetSegmentsItemVariableOutput() GetSegmentsItemVariableOutput {
+	return o
+}
+
+func (o GetSegmentsItemVariableOutput) ToGetSegmentsItemVariableOutputWithContext(ctx context.Context) GetSegmentsItemVariableOutput {
+	return o
+}
+
+// Type of the variable
+func (o GetSegmentsItemVariableOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItemVariable) string { return v.Type }).(pulumi.StringOutput)
+}
+
+// Value of the variable
+func (o GetSegmentsItemVariableOutput) Value() pulumi.StringOutput {
+	return o.ApplyT(func(v GetSegmentsItemVariable) string { return v.Value }).(pulumi.StringOutput)
+}
+
+type GetSegmentsItemVariableArrayOutput struct{ *pulumi.OutputState }
+
+func (GetSegmentsItemVariableArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetSegmentsItemVariable)(nil)).Elem()
+}
+
+func (o GetSegmentsItemVariableArrayOutput) ToGetSegmentsItemVariableArrayOutput() GetSegmentsItemVariableArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemVariableArrayOutput) ToGetSegmentsItemVariableArrayOutputWithContext(ctx context.Context) GetSegmentsItemVariableArrayOutput {
+	return o
+}
+
+func (o GetSegmentsItemVariableArrayOutput) Index(i pulumi.IntInput) GetSegmentsItemVariableOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetSegmentsItemVariable {
+		return vs[0].([]GetSegmentsItemVariable)[vs[1].(int)]
+	}).(GetSegmentsItemVariableOutput)
+}
+
 type GetSyntheticLocationsLocations struct {
 	// The cloud provider where the location is hosted.
 	CloudPlatform string `pulumi:"cloudPlatform"`
@@ -9305,10 +10118,6 @@ func (o GetSyntheticNodesNodeArrayOutput) Index(i pulumi.IntInput) GetSyntheticN
 }
 
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArrayInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsRemoveInput)(nil)).Elem(), GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsRemoveArgs{})
@@ -9453,14 +10262,28 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*GetPlatformSloTemplatesTemplateArrayInput)(nil)).Elem(), GetPlatformSloTemplatesTemplateArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetRemoteEnvironmentsRemoteEnvironmentInput)(nil)).Elem(), GetRemoteEnvironmentsRemoteEnvironmentArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetRemoteEnvironmentsRemoteEnvironmentArrayInput)(nil)).Elem(), GetRemoteEnvironmentsRemoteEnvironmentArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentIncludeInput)(nil)).Elem(), GetSegmentIncludeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentIncludeArrayInput)(nil)).Elem(), GetSegmentIncludeArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentIncludeItemInput)(nil)).Elem(), GetSegmentIncludeItemArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentIncludeItemArrayInput)(nil)).Elem(), GetSegmentIncludeItemArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentIncludeItemRelationshipInput)(nil)).Elem(), GetSegmentIncludeItemRelationshipArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentIncludeItemRelationshipArrayInput)(nil)).Elem(), GetSegmentIncludeItemRelationshipArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentVariableInput)(nil)).Elem(), GetSegmentVariableArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentVariableArrayInput)(nil)).Elem(), GetSegmentVariableArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemInput)(nil)).Elem(), GetSegmentsItemArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemArrayInput)(nil)).Elem(), GetSegmentsItemArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemIncludeInput)(nil)).Elem(), GetSegmentsItemIncludeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemIncludeArrayInput)(nil)).Elem(), GetSegmentsItemIncludeArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemIncludeItemInput)(nil)).Elem(), GetSegmentsItemIncludeItemArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemIncludeItemArrayInput)(nil)).Elem(), GetSegmentsItemIncludeItemArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemIncludeItemRelationshipInput)(nil)).Elem(), GetSegmentsItemIncludeItemRelationshipArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemIncludeItemRelationshipArrayInput)(nil)).Elem(), GetSegmentsItemIncludeItemRelationshipArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemVariableInput)(nil)).Elem(), GetSegmentsItemVariableArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetSegmentsItemVariableArrayInput)(nil)).Elem(), GetSegmentsItemVariableArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetSyntheticLocationsLocationsInput)(nil)).Elem(), GetSyntheticLocationsLocationsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetSyntheticLocationsLocationsPtrInput)(nil)).Elem(), GetSyntheticLocationsLocationsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetSyntheticNodesNodeInput)(nil)).Elem(), GetSyntheticNodesNodeArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetSyntheticNodesNodeArrayInput)(nil)).Elem(), GetSyntheticNodesNodeArray{})
-	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddOutput{})
-	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddArrayOutput{})
-	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldOutput{})
-	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldArrayOutput{})
 	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldOutput{})
 	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsAddFieldFieldArrayOutput{})
 	pulumi.RegisterOutputType(GetOpenpipelineV2UsersessionsPipelinesItemStorageProcessorProcessorFieldsRemoveOutput{})
@@ -9605,6 +10428,24 @@ func init() {
 	pulumi.RegisterOutputType(GetPlatformSloTemplatesTemplateArrayOutput{})
 	pulumi.RegisterOutputType(GetRemoteEnvironmentsRemoteEnvironmentOutput{})
 	pulumi.RegisterOutputType(GetRemoteEnvironmentsRemoteEnvironmentArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentIncludeOutput{})
+	pulumi.RegisterOutputType(GetSegmentIncludeArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentIncludeItemOutput{})
+	pulumi.RegisterOutputType(GetSegmentIncludeItemArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentIncludeItemRelationshipOutput{})
+	pulumi.RegisterOutputType(GetSegmentIncludeItemRelationshipArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentVariableOutput{})
+	pulumi.RegisterOutputType(GetSegmentVariableArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemIncludeOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemIncludeArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemIncludeItemOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemIncludeItemArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemIncludeItemRelationshipOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemIncludeItemRelationshipArrayOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemVariableOutput{})
+	pulumi.RegisterOutputType(GetSegmentsItemVariableArrayOutput{})
 	pulumi.RegisterOutputType(GetSyntheticLocationsLocationsOutput{})
 	pulumi.RegisterOutputType(GetSyntheticLocationsLocationsPtrOutput{})
 	pulumi.RegisterOutputType(GetSyntheticNodesNodeOutput{})

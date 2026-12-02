@@ -13,269 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type ManagementZoneRuleConditionMobilePlatform struct {
-	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
-	Negate *bool `pulumi:"negate"`
-	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
-	Operator string `pulumi:"operator"`
-	// Any attributes that aren't yet supported by this provider
-	Unknowns *string `pulumi:"unknowns"`
-	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
-	Value *string `pulumi:"value"`
-}
-
-// ManagementZoneRuleConditionMobilePlatformInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformArgs and ManagementZoneRuleConditionMobilePlatformOutput values.
-// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformInput` via:
-//
-//	ManagementZoneRuleConditionMobilePlatformArgs{...}
-type ManagementZoneRuleConditionMobilePlatformInput interface {
-	pulumi.Input
-
-	ToManagementZoneRuleConditionMobilePlatformOutput() ManagementZoneRuleConditionMobilePlatformOutput
-	ToManagementZoneRuleConditionMobilePlatformOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformOutput
-}
-
-type ManagementZoneRuleConditionMobilePlatformArgs struct {
-	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
-	Negate pulumi.BoolPtrInput `pulumi:"negate"`
-	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
-	Operator pulumi.StringInput `pulumi:"operator"`
-	// Any attributes that aren't yet supported by this provider
-	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
-	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
-	Value pulumi.StringPtrInput `pulumi:"value"`
-}
-
-func (ManagementZoneRuleConditionMobilePlatformArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformArgs) ToManagementZoneRuleConditionMobilePlatformOutput() ManagementZoneRuleConditionMobilePlatformOutput {
-	return i.ToManagementZoneRuleConditionMobilePlatformOutputWithContext(context.Background())
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformArgs) ToManagementZoneRuleConditionMobilePlatformOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformOutput)
-}
-
-// ManagementZoneRuleConditionMobilePlatformArrayInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformArray and ManagementZoneRuleConditionMobilePlatformArrayOutput values.
-// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformArrayInput` via:
-//
-//	ManagementZoneRuleConditionMobilePlatformArray{ ManagementZoneRuleConditionMobilePlatformArgs{...} }
-type ManagementZoneRuleConditionMobilePlatformArrayInput interface {
-	pulumi.Input
-
-	ToManagementZoneRuleConditionMobilePlatformArrayOutput() ManagementZoneRuleConditionMobilePlatformArrayOutput
-	ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformArrayOutput
-}
-
-type ManagementZoneRuleConditionMobilePlatformArray []ManagementZoneRuleConditionMobilePlatformInput
-
-func (ManagementZoneRuleConditionMobilePlatformArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformArray) ToManagementZoneRuleConditionMobilePlatformArrayOutput() ManagementZoneRuleConditionMobilePlatformArrayOutput {
-	return i.ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(context.Background())
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformArray) ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformArrayOutput)
-}
-
-type ManagementZoneRuleConditionMobilePlatformOutput struct{ *pulumi.OutputState }
-
-func (ManagementZoneRuleConditionMobilePlatformOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformOutput) ToManagementZoneRuleConditionMobilePlatformOutput() ManagementZoneRuleConditionMobilePlatformOutput {
-	return o
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformOutput) ToManagementZoneRuleConditionMobilePlatformOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformOutput {
-	return o
-}
-
-// Reverses the operator. For example it turns the **begins with** into **does not begin with**
-func (o ManagementZoneRuleConditionMobilePlatformOutput) Negate() pulumi.BoolPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
-}
-
-// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
-func (o ManagementZoneRuleConditionMobilePlatformOutput) Operator() pulumi.StringOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) string { return v.Operator }).(pulumi.StringOutput)
-}
-
-// Any attributes that aren't yet supported by this provider
-func (o ManagementZoneRuleConditionMobilePlatformOutput) Unknowns() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
-}
-
-// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
-func (o ManagementZoneRuleConditionMobilePlatformOutput) Value() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) *string { return v.Value }).(pulumi.StringPtrOutput)
-}
-
-type ManagementZoneRuleConditionMobilePlatformArrayOutput struct{ *pulumi.OutputState }
-
-func (ManagementZoneRuleConditionMobilePlatformArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformArrayOutput) ToManagementZoneRuleConditionMobilePlatformArrayOutput() ManagementZoneRuleConditionMobilePlatformArrayOutput {
-	return o
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformArrayOutput) ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformArrayOutput {
-	return o
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformArrayOutput) Index(i pulumi.IntInput) ManagementZoneRuleConditionMobilePlatformOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ManagementZoneRuleConditionMobilePlatform {
-		return vs[0].([]ManagementZoneRuleConditionMobilePlatform)[vs[1].(int)]
-	}).(ManagementZoneRuleConditionMobilePlatformOutput)
-}
-
-type ManagementZoneRuleConditionMobilePlatformComparison struct {
-	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
-	Negate *bool `pulumi:"negate"`
-	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
-	Operator string `pulumi:"operator"`
-	// if specified, needs to be MOBILE_PLATFORM
-	//
-	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
-	Type *string `pulumi:"type"`
-	// Any attributes that aren't yet supported by this provider
-	Unknowns *string `pulumi:"unknowns"`
-	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
-	Value *string `pulumi:"value"`
-}
-
-// ManagementZoneRuleConditionMobilePlatformComparisonInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformComparisonArgs and ManagementZoneRuleConditionMobilePlatformComparisonOutput values.
-// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformComparisonInput` via:
-//
-//	ManagementZoneRuleConditionMobilePlatformComparisonArgs{...}
-type ManagementZoneRuleConditionMobilePlatformComparisonInput interface {
-	pulumi.Input
-
-	ToManagementZoneRuleConditionMobilePlatformComparisonOutput() ManagementZoneRuleConditionMobilePlatformComparisonOutput
-	ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformComparisonOutput
-}
-
-type ManagementZoneRuleConditionMobilePlatformComparisonArgs struct {
-	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
-	Negate pulumi.BoolPtrInput `pulumi:"negate"`
-	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
-	Operator pulumi.StringInput `pulumi:"operator"`
-	// if specified, needs to be MOBILE_PLATFORM
-	//
-	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
-	Type pulumi.StringPtrInput `pulumi:"type"`
-	// Any attributes that aren't yet supported by this provider
-	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
-	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
-	Value pulumi.StringPtrInput `pulumi:"value"`
-}
-
-func (ManagementZoneRuleConditionMobilePlatformComparisonArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformComparisonArgs) ToManagementZoneRuleConditionMobilePlatformComparisonOutput() ManagementZoneRuleConditionMobilePlatformComparisonOutput {
-	return i.ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(context.Background())
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformComparisonArgs) ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformComparisonOutput)
-}
-
-// ManagementZoneRuleConditionMobilePlatformComparisonArrayInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformComparisonArray and ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput values.
-// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformComparisonArrayInput` via:
-//
-//	ManagementZoneRuleConditionMobilePlatformComparisonArray{ ManagementZoneRuleConditionMobilePlatformComparisonArgs{...} }
-type ManagementZoneRuleConditionMobilePlatformComparisonArrayInput interface {
-	pulumi.Input
-
-	ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutput() ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput
-	ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput
-}
-
-type ManagementZoneRuleConditionMobilePlatformComparisonArray []ManagementZoneRuleConditionMobilePlatformComparisonInput
-
-func (ManagementZoneRuleConditionMobilePlatformComparisonArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformComparisonArray) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutput() ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
-	return i.ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(context.Background())
-}
-
-func (i ManagementZoneRuleConditionMobilePlatformComparisonArray) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput)
-}
-
-type ManagementZoneRuleConditionMobilePlatformComparisonOutput struct{ *pulumi.OutputState }
-
-func (ManagementZoneRuleConditionMobilePlatformComparisonOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) ToManagementZoneRuleConditionMobilePlatformComparisonOutput() ManagementZoneRuleConditionMobilePlatformComparisonOutput {
-	return o
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonOutput {
-	return o
-}
-
-// Reverses the operator. For example it turns the **begins with** into **does not begin with**
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Negate() pulumi.BoolPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
-}
-
-// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Operator() pulumi.StringOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) string { return v.Operator }).(pulumi.StringOutput)
-}
-
-// if specified, needs to be MOBILE_PLATFORM
-//
-// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Type() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *string { return v.Type }).(pulumi.StringPtrOutput)
-}
-
-// Any attributes that aren't yet supported by this provider
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Unknowns() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
-}
-
-// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
-func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Value() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *string { return v.Value }).(pulumi.StringPtrOutput)
-}
-
-type ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput struct{ *pulumi.OutputState }
-
-func (ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutput() ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
-	return o
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
-	return o
-}
-
-func (o ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) Index(i pulumi.IntInput) ManagementZoneRuleConditionMobilePlatformComparisonOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ManagementZoneRuleConditionMobilePlatformComparison {
-		return vs[0].([]ManagementZoneRuleConditionMobilePlatformComparison)[vs[1].(int)]
-	}).(ManagementZoneRuleConditionMobilePlatformComparisonOutput)
-}
-
 type ManagementZoneRuleConditionOsArch struct {
 	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
 	Negate *bool `pulumi:"negate"`
@@ -14122,7 +13859,7 @@ type NetworkMonitorTagTag struct {
 	Context *string `pulumi:"context"`
 	// The key of the tag
 	Key string `pulumi:"key"`
-	// The source of the tag, possible values: `AUTO`, `RULE_BASED` or `USER`
+	// The source of the tag, possible values: `USER`
 	Source *string `pulumi:"source"`
 	// The value of the tag
 	Value *string `pulumi:"value"`
@@ -14144,7 +13881,7 @@ type NetworkMonitorTagTagArgs struct {
 	Context pulumi.StringPtrInput `pulumi:"context"`
 	// The key of the tag
 	Key pulumi.StringInput `pulumi:"key"`
-	// The source of the tag, possible values: `AUTO`, `RULE_BASED` or `USER`
+	// The source of the tag, possible values: `USER`
 	Source pulumi.StringPtrInput `pulumi:"source"`
 	// The value of the tag
 	Value pulumi.StringPtrInput `pulumi:"value"`
@@ -14211,7 +13948,7 @@ func (o NetworkMonitorTagTagOutput) Key() pulumi.StringOutput {
 	return o.ApplyT(func(v NetworkMonitorTagTag) string { return v.Key }).(pulumi.StringOutput)
 }
 
-// The source of the tag, possible values: `AUTO`, `RULE_BASED` or `USER`
+// The source of the tag, possible values: `USER`
 func (o NetworkMonitorTagTagOutput) Source() pulumi.StringPtrOutput {
 	return o.ApplyT(func(v NetworkMonitorTagTag) *string { return v.Source }).(pulumi.StringPtrOutput)
 }
@@ -82881,11 +82618,311 @@ func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExt
 	}).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput)
 }
 
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension struct {
+	// Destination field name
+	ConstantFieldName *string `pulumi:"constantFieldName"`
+	// Constant value to be assigned to field
+	ConstantValue *string `pulumi:"constantValue"`
+	// Default value
+	DefaultValue *string `pulumi:"defaultValue"`
+	// Destination field name
+	DestinationFieldName *string `pulumi:"destinationFieldName"`
+	// Field value extraction type. Possible values: `constant`, `field`
+	ExtractionType *string `pulumi:"extractionType"`
+	// Source field name
+	SourceFieldName *string `pulumi:"sourceFieldName"`
+	// Strategy for field extraction. Possible values: `equals`, `startsWith`
+	Strategy *string `pulumi:"strategy"`
+}
+
+// OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionInput is an input type that accepts OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs and OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput values.
+// You can construct a concrete instance of `OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionInput` via:
+//
+//	OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs{...}
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutputWithContext(context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs struct {
+	// Destination field name
+	ConstantFieldName pulumi.StringPtrInput `pulumi:"constantFieldName"`
+	// Constant value to be assigned to field
+	ConstantValue pulumi.StringPtrInput `pulumi:"constantValue"`
+	// Default value
+	DefaultValue pulumi.StringPtrInput `pulumi:"defaultValue"`
+	// Destination field name
+	DestinationFieldName pulumi.StringPtrInput `pulumi:"destinationFieldName"`
+	// Field value extraction type. Possible values: `constant`, `field`
+	ExtractionType pulumi.StringPtrInput `pulumi:"extractionType"`
+	// Source field name
+	SourceFieldName pulumi.StringPtrInput `pulumi:"sourceFieldName"`
+	// Strategy for field extraction. Possible values: `equals`, `startsWith`
+	Strategy pulumi.StringPtrInput `pulumi:"strategy"`
+}
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension)(nil)).Elem()
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput {
+	return i.ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput)
+}
+
+// OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayInput is an input type that accepts OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray and OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput values.
+// You can construct a concrete instance of `OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayInput` via:
+//
+//	OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray{ OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs{...} }
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutputWithContext(context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray []OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionInput
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension)(nil)).Elem()
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput {
+	return i.ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput)
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension)(nil)).Elem()
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput {
+	return o
+}
+
+// Destination field name
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) ConstantFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.ConstantFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+// Constant value to be assigned to field
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) ConstantValue() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.ConstantValue
+	}).(pulumi.StringPtrOutput)
+}
+
+// Default value
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) DefaultValue() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.DefaultValue
+	}).(pulumi.StringPtrOutput)
+}
+
+// Destination field name
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) DestinationFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.DestinationFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+// Field value extraction type. Possible values: `constant`, `field`
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) ExtractionType() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.ExtractionType
+	}).(pulumi.StringPtrOutput)
+}
+
+// Source field name
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) SourceFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.SourceFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+// Strategy for field extraction. Possible values: `equals`, `startsWith`
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput) Strategy() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension) *string {
+		return v.Strategy
+	}).(pulumi.StringPtrOutput)
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension)(nil)).Elem()
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput) Index(i pulumi.IntInput) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension {
+		return vs[0].([]OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimension)[vs[1].(int)]
+	}).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput)
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment struct {
+	// Bucket name
+	BucketName string `pulumi:"bucketName"`
+}
+
+// OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentInput is an input type that accepts OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs and OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput values.
+// You can construct a concrete instance of `OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentInput` via:
+//
+//	OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs{...}
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutputWithContext(context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs struct {
+	// Bucket name
+	BucketName pulumi.StringInput `pulumi:"bucketName"`
+}
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment)(nil)).Elem()
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput {
+	return i.ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput)
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return i.ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput).ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrInput is an input type that accepts OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs, OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtr and OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrInput` via:
+//
+//	        OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput
+	ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput
+}
+
+type openpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrType OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs
+
+func OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtr(v *OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrInput {
+	return (*openpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrType)(v)
+}
+
+func (*openpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment)(nil)).Elem()
+}
+
+func (i *openpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrType) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return i.ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrType) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput)
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment)(nil)).Elem()
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return o.ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment) *OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment {
+		return &v
+	}).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput)
+}
+
+// Bucket name
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput) BucketName() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment) string {
+		return v.BucketName
+	}).(pulumi.StringOutput)
+}
+
+type OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment)(nil)).Elem()
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput) ToOpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutputWithContext(ctx context.Context) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput) Elem() OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput {
+	return o.ApplyT(func(v *OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment) OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment
+		return ret
+	}).(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput)
+}
+
+// Bucket name
+func (o OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput) BucketName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignment) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.BucketName
+	}).(pulumi.StringPtrOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformArrayInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparisonInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformComparisonArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparisonArrayInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformComparisonArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionOsArchInput)(nil)).Elem(), ManagementZoneRuleConditionOsArchArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionOsArchArrayInput)(nil)).Elem(), ManagementZoneRuleConditionOsArchArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionOsTypeInput)(nil)).Elem(), ManagementZoneRuleConditionOsTypeArgs{})
@@ -83882,10 +83919,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionPtrInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludePtrInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeArgs{})
-	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformOutput{})
-	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformArrayOutput{})
-	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformComparisonOutput{})
-	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrInput)(nil)).Elem(), OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentArgs{})
 	pulumi.RegisterOutputType(ManagementZoneRuleConditionOsArchOutput{})
 	pulumi.RegisterOutputType(ManagementZoneRuleConditionOsArchArrayOutput{})
 	pulumi.RegisterOutputType(ManagementZoneRuleConditionOsTypeOutput{})
@@ -84882,4 +84919,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludePtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBizeventFieldExtractionIncludeDimensionArrayOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2BizeventsPipelinesDavisProcessorsProcessorBucketAssignmentPtrOutput{})
 }

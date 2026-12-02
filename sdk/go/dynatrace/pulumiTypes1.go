@@ -22003,256 +22003,6 @@ func (o GenericTypesRulesRuleSourcesSourceArrayOutput) Index(i pulumi.IntInput) 
 	}).(GenericTypesRulesRuleSourcesSourceOutput)
 }
 
-type GrailMetricsAllowlistAllowRules struct {
-	AllowRules []GrailMetricsAllowlistAllowRulesAllowRule `pulumi:"allowRules"`
-}
-
-// GrailMetricsAllowlistAllowRulesInput is an input type that accepts GrailMetricsAllowlistAllowRulesArgs and GrailMetricsAllowlistAllowRulesOutput values.
-// You can construct a concrete instance of `GrailMetricsAllowlistAllowRulesInput` via:
-//
-//	GrailMetricsAllowlistAllowRulesArgs{...}
-type GrailMetricsAllowlistAllowRulesInput interface {
-	pulumi.Input
-
-	ToGrailMetricsAllowlistAllowRulesOutput() GrailMetricsAllowlistAllowRulesOutput
-	ToGrailMetricsAllowlistAllowRulesOutputWithContext(context.Context) GrailMetricsAllowlistAllowRulesOutput
-}
-
-type GrailMetricsAllowlistAllowRulesArgs struct {
-	AllowRules GrailMetricsAllowlistAllowRulesAllowRuleArrayInput `pulumi:"allowRules"`
-}
-
-func (GrailMetricsAllowlistAllowRulesArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*GrailMetricsAllowlistAllowRules)(nil)).Elem()
-}
-
-func (i GrailMetricsAllowlistAllowRulesArgs) ToGrailMetricsAllowlistAllowRulesOutput() GrailMetricsAllowlistAllowRulesOutput {
-	return i.ToGrailMetricsAllowlistAllowRulesOutputWithContext(context.Background())
-}
-
-func (i GrailMetricsAllowlistAllowRulesArgs) ToGrailMetricsAllowlistAllowRulesOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GrailMetricsAllowlistAllowRulesOutput)
-}
-
-func (i GrailMetricsAllowlistAllowRulesArgs) ToGrailMetricsAllowlistAllowRulesPtrOutput() GrailMetricsAllowlistAllowRulesPtrOutput {
-	return i.ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(context.Background())
-}
-
-func (i GrailMetricsAllowlistAllowRulesArgs) ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GrailMetricsAllowlistAllowRulesOutput).ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(ctx)
-}
-
-// GrailMetricsAllowlistAllowRulesPtrInput is an input type that accepts GrailMetricsAllowlistAllowRulesArgs, GrailMetricsAllowlistAllowRulesPtr and GrailMetricsAllowlistAllowRulesPtrOutput values.
-// You can construct a concrete instance of `GrailMetricsAllowlistAllowRulesPtrInput` via:
-//
-//	        GrailMetricsAllowlistAllowRulesArgs{...}
-//
-//	or:
-//
-//	        nil
-type GrailMetricsAllowlistAllowRulesPtrInput interface {
-	pulumi.Input
-
-	ToGrailMetricsAllowlistAllowRulesPtrOutput() GrailMetricsAllowlistAllowRulesPtrOutput
-	ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(context.Context) GrailMetricsAllowlistAllowRulesPtrOutput
-}
-
-type grailMetricsAllowlistAllowRulesPtrType GrailMetricsAllowlistAllowRulesArgs
-
-func GrailMetricsAllowlistAllowRulesPtr(v *GrailMetricsAllowlistAllowRulesArgs) GrailMetricsAllowlistAllowRulesPtrInput {
-	return (*grailMetricsAllowlistAllowRulesPtrType)(v)
-}
-
-func (*grailMetricsAllowlistAllowRulesPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**GrailMetricsAllowlistAllowRules)(nil)).Elem()
-}
-
-func (i *grailMetricsAllowlistAllowRulesPtrType) ToGrailMetricsAllowlistAllowRulesPtrOutput() GrailMetricsAllowlistAllowRulesPtrOutput {
-	return i.ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(context.Background())
-}
-
-func (i *grailMetricsAllowlistAllowRulesPtrType) ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GrailMetricsAllowlistAllowRulesPtrOutput)
-}
-
-type GrailMetricsAllowlistAllowRulesOutput struct{ *pulumi.OutputState }
-
-func (GrailMetricsAllowlistAllowRulesOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*GrailMetricsAllowlistAllowRules)(nil)).Elem()
-}
-
-func (o GrailMetricsAllowlistAllowRulesOutput) ToGrailMetricsAllowlistAllowRulesOutput() GrailMetricsAllowlistAllowRulesOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesOutput) ToGrailMetricsAllowlistAllowRulesOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesOutput) ToGrailMetricsAllowlistAllowRulesPtrOutput() GrailMetricsAllowlistAllowRulesPtrOutput {
-	return o.ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(context.Background())
-}
-
-func (o GrailMetricsAllowlistAllowRulesOutput) ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v GrailMetricsAllowlistAllowRules) *GrailMetricsAllowlistAllowRules {
-		return &v
-	}).(GrailMetricsAllowlistAllowRulesPtrOutput)
-}
-
-func (o GrailMetricsAllowlistAllowRulesOutput) AllowRules() GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput {
-	return o.ApplyT(func(v GrailMetricsAllowlistAllowRules) []GrailMetricsAllowlistAllowRulesAllowRule {
-		return v.AllowRules
-	}).(GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput)
-}
-
-type GrailMetricsAllowlistAllowRulesPtrOutput struct{ *pulumi.OutputState }
-
-func (GrailMetricsAllowlistAllowRulesPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**GrailMetricsAllowlistAllowRules)(nil)).Elem()
-}
-
-func (o GrailMetricsAllowlistAllowRulesPtrOutput) ToGrailMetricsAllowlistAllowRulesPtrOutput() GrailMetricsAllowlistAllowRulesPtrOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesPtrOutput) ToGrailMetricsAllowlistAllowRulesPtrOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesPtrOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesPtrOutput) Elem() GrailMetricsAllowlistAllowRulesOutput {
-	return o.ApplyT(func(v *GrailMetricsAllowlistAllowRules) GrailMetricsAllowlistAllowRules {
-		if v != nil {
-			return *v
-		}
-		var ret GrailMetricsAllowlistAllowRules
-		return ret
-	}).(GrailMetricsAllowlistAllowRulesOutput)
-}
-
-func (o GrailMetricsAllowlistAllowRulesPtrOutput) AllowRules() GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput {
-	return o.ApplyT(func(v *GrailMetricsAllowlistAllowRules) []GrailMetricsAllowlistAllowRulesAllowRule {
-		if v == nil {
-			return nil
-		}
-		return v.AllowRules
-	}).(GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput)
-}
-
-type GrailMetricsAllowlistAllowRulesAllowRule struct {
-	// This setting is enabled (`true`) or disabled (`false`)
-	Enabled bool `pulumi:"enabled"`
-	// Metric key
-	MetricKey string `pulumi:"metricKey"`
-	// Possible Values: `CONTAINS`, `EQUALS`, `STARTSWITH`
-	Pattern string `pulumi:"pattern"`
-}
-
-// GrailMetricsAllowlistAllowRulesAllowRuleInput is an input type that accepts GrailMetricsAllowlistAllowRulesAllowRuleArgs and GrailMetricsAllowlistAllowRulesAllowRuleOutput values.
-// You can construct a concrete instance of `GrailMetricsAllowlistAllowRulesAllowRuleInput` via:
-//
-//	GrailMetricsAllowlistAllowRulesAllowRuleArgs{...}
-type GrailMetricsAllowlistAllowRulesAllowRuleInput interface {
-	pulumi.Input
-
-	ToGrailMetricsAllowlistAllowRulesAllowRuleOutput() GrailMetricsAllowlistAllowRulesAllowRuleOutput
-	ToGrailMetricsAllowlistAllowRulesAllowRuleOutputWithContext(context.Context) GrailMetricsAllowlistAllowRulesAllowRuleOutput
-}
-
-type GrailMetricsAllowlistAllowRulesAllowRuleArgs struct {
-	// This setting is enabled (`true`) or disabled (`false`)
-	Enabled pulumi.BoolInput `pulumi:"enabled"`
-	// Metric key
-	MetricKey pulumi.StringInput `pulumi:"metricKey"`
-	// Possible Values: `CONTAINS`, `EQUALS`, `STARTSWITH`
-	Pattern pulumi.StringInput `pulumi:"pattern"`
-}
-
-func (GrailMetricsAllowlistAllowRulesAllowRuleArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*GrailMetricsAllowlistAllowRulesAllowRule)(nil)).Elem()
-}
-
-func (i GrailMetricsAllowlistAllowRulesAllowRuleArgs) ToGrailMetricsAllowlistAllowRulesAllowRuleOutput() GrailMetricsAllowlistAllowRulesAllowRuleOutput {
-	return i.ToGrailMetricsAllowlistAllowRulesAllowRuleOutputWithContext(context.Background())
-}
-
-func (i GrailMetricsAllowlistAllowRulesAllowRuleArgs) ToGrailMetricsAllowlistAllowRulesAllowRuleOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesAllowRuleOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GrailMetricsAllowlistAllowRulesAllowRuleOutput)
-}
-
-// GrailMetricsAllowlistAllowRulesAllowRuleArrayInput is an input type that accepts GrailMetricsAllowlistAllowRulesAllowRuleArray and GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput values.
-// You can construct a concrete instance of `GrailMetricsAllowlistAllowRulesAllowRuleArrayInput` via:
-//
-//	GrailMetricsAllowlistAllowRulesAllowRuleArray{ GrailMetricsAllowlistAllowRulesAllowRuleArgs{...} }
-type GrailMetricsAllowlistAllowRulesAllowRuleArrayInput interface {
-	pulumi.Input
-
-	ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutput() GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput
-	ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutputWithContext(context.Context) GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput
-}
-
-type GrailMetricsAllowlistAllowRulesAllowRuleArray []GrailMetricsAllowlistAllowRulesAllowRuleInput
-
-func (GrailMetricsAllowlistAllowRulesAllowRuleArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GrailMetricsAllowlistAllowRulesAllowRule)(nil)).Elem()
-}
-
-func (i GrailMetricsAllowlistAllowRulesAllowRuleArray) ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutput() GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput {
-	return i.ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutputWithContext(context.Background())
-}
-
-func (i GrailMetricsAllowlistAllowRulesAllowRuleArray) ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput)
-}
-
-type GrailMetricsAllowlistAllowRulesAllowRuleOutput struct{ *pulumi.OutputState }
-
-func (GrailMetricsAllowlistAllowRulesAllowRuleOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*GrailMetricsAllowlistAllowRulesAllowRule)(nil)).Elem()
-}
-
-func (o GrailMetricsAllowlistAllowRulesAllowRuleOutput) ToGrailMetricsAllowlistAllowRulesAllowRuleOutput() GrailMetricsAllowlistAllowRulesAllowRuleOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesAllowRuleOutput) ToGrailMetricsAllowlistAllowRulesAllowRuleOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesAllowRuleOutput {
-	return o
-}
-
-// This setting is enabled (`true`) or disabled (`false`)
-func (o GrailMetricsAllowlistAllowRulesAllowRuleOutput) Enabled() pulumi.BoolOutput {
-	return o.ApplyT(func(v GrailMetricsAllowlistAllowRulesAllowRule) bool { return v.Enabled }).(pulumi.BoolOutput)
-}
-
-// Metric key
-func (o GrailMetricsAllowlistAllowRulesAllowRuleOutput) MetricKey() pulumi.StringOutput {
-	return o.ApplyT(func(v GrailMetricsAllowlistAllowRulesAllowRule) string { return v.MetricKey }).(pulumi.StringOutput)
-}
-
-// Possible Values: `CONTAINS`, `EQUALS`, `STARTSWITH`
-func (o GrailMetricsAllowlistAllowRulesAllowRuleOutput) Pattern() pulumi.StringOutput {
-	return o.ApplyT(func(v GrailMetricsAllowlistAllowRulesAllowRule) string { return v.Pattern }).(pulumi.StringOutput)
-}
-
-type GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput struct{ *pulumi.OutputState }
-
-func (GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GrailMetricsAllowlistAllowRulesAllowRule)(nil)).Elem()
-}
-
-func (o GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput) ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutput() GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput) ToGrailMetricsAllowlistAllowRulesAllowRuleArrayOutputWithContext(ctx context.Context) GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput {
-	return o
-}
-
-func (o GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput) Index(i pulumi.IntInput) GrailMetricsAllowlistAllowRulesAllowRuleOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GrailMetricsAllowlistAllowRulesAllowRule {
-		return vs[0].([]GrailMetricsAllowlistAllowRulesAllowRule)[vs[1].(int)]
-	}).(GrailMetricsAllowlistAllowRulesAllowRuleOutput)
-}
-
 type HostAnomaliesConnections struct {
 	// The detection is enabled (`true`) or disabled (`false`)
 	Enabled bool `pulumi:"enabled"`
@@ -76869,6 +76619,269 @@ func (o ManagementZoneRuleConditionKeyArrayOutput) Index(i pulumi.IntInput) Mana
 	}).(ManagementZoneRuleConditionKeyOutput)
 }
 
+type ManagementZoneRuleConditionMobilePlatform struct {
+	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
+	Negate *bool `pulumi:"negate"`
+	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
+	Operator string `pulumi:"operator"`
+	// Any attributes that aren't yet supported by this provider
+	Unknowns *string `pulumi:"unknowns"`
+	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
+	Value *string `pulumi:"value"`
+}
+
+// ManagementZoneRuleConditionMobilePlatformInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformArgs and ManagementZoneRuleConditionMobilePlatformOutput values.
+// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformInput` via:
+//
+//	ManagementZoneRuleConditionMobilePlatformArgs{...}
+type ManagementZoneRuleConditionMobilePlatformInput interface {
+	pulumi.Input
+
+	ToManagementZoneRuleConditionMobilePlatformOutput() ManagementZoneRuleConditionMobilePlatformOutput
+	ToManagementZoneRuleConditionMobilePlatformOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformOutput
+}
+
+type ManagementZoneRuleConditionMobilePlatformArgs struct {
+	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
+	Negate pulumi.BoolPtrInput `pulumi:"negate"`
+	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
+	Operator pulumi.StringInput `pulumi:"operator"`
+	// Any attributes that aren't yet supported by this provider
+	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
+	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
+	Value pulumi.StringPtrInput `pulumi:"value"`
+}
+
+func (ManagementZoneRuleConditionMobilePlatformArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformArgs) ToManagementZoneRuleConditionMobilePlatformOutput() ManagementZoneRuleConditionMobilePlatformOutput {
+	return i.ToManagementZoneRuleConditionMobilePlatformOutputWithContext(context.Background())
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformArgs) ToManagementZoneRuleConditionMobilePlatformOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformOutput)
+}
+
+// ManagementZoneRuleConditionMobilePlatformArrayInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformArray and ManagementZoneRuleConditionMobilePlatformArrayOutput values.
+// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformArrayInput` via:
+//
+//	ManagementZoneRuleConditionMobilePlatformArray{ ManagementZoneRuleConditionMobilePlatformArgs{...} }
+type ManagementZoneRuleConditionMobilePlatformArrayInput interface {
+	pulumi.Input
+
+	ToManagementZoneRuleConditionMobilePlatformArrayOutput() ManagementZoneRuleConditionMobilePlatformArrayOutput
+	ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformArrayOutput
+}
+
+type ManagementZoneRuleConditionMobilePlatformArray []ManagementZoneRuleConditionMobilePlatformInput
+
+func (ManagementZoneRuleConditionMobilePlatformArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformArray) ToManagementZoneRuleConditionMobilePlatformArrayOutput() ManagementZoneRuleConditionMobilePlatformArrayOutput {
+	return i.ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(context.Background())
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformArray) ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformArrayOutput)
+}
+
+type ManagementZoneRuleConditionMobilePlatformOutput struct{ *pulumi.OutputState }
+
+func (ManagementZoneRuleConditionMobilePlatformOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformOutput) ToManagementZoneRuleConditionMobilePlatformOutput() ManagementZoneRuleConditionMobilePlatformOutput {
+	return o
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformOutput) ToManagementZoneRuleConditionMobilePlatformOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformOutput {
+	return o
+}
+
+// Reverses the operator. For example it turns the **begins with** into **does not begin with**
+func (o ManagementZoneRuleConditionMobilePlatformOutput) Negate() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
+}
+
+// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
+func (o ManagementZoneRuleConditionMobilePlatformOutput) Operator() pulumi.StringOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) string { return v.Operator }).(pulumi.StringOutput)
+}
+
+// Any attributes that aren't yet supported by this provider
+func (o ManagementZoneRuleConditionMobilePlatformOutput) Unknowns() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
+}
+
+// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
+func (o ManagementZoneRuleConditionMobilePlatformOutput) Value() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatform) *string { return v.Value }).(pulumi.StringPtrOutput)
+}
+
+type ManagementZoneRuleConditionMobilePlatformArrayOutput struct{ *pulumi.OutputState }
+
+func (ManagementZoneRuleConditionMobilePlatformArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatform)(nil)).Elem()
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformArrayOutput) ToManagementZoneRuleConditionMobilePlatformArrayOutput() ManagementZoneRuleConditionMobilePlatformArrayOutput {
+	return o
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformArrayOutput) ToManagementZoneRuleConditionMobilePlatformArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformArrayOutput {
+	return o
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformArrayOutput) Index(i pulumi.IntInput) ManagementZoneRuleConditionMobilePlatformOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ManagementZoneRuleConditionMobilePlatform {
+		return vs[0].([]ManagementZoneRuleConditionMobilePlatform)[vs[1].(int)]
+	}).(ManagementZoneRuleConditionMobilePlatformOutput)
+}
+
+type ManagementZoneRuleConditionMobilePlatformComparison struct {
+	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
+	Negate *bool `pulumi:"negate"`
+	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
+	Operator string `pulumi:"operator"`
+	// if specified, needs to be MOBILE_PLATFORM
+	//
+	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
+	Type *string `pulumi:"type"`
+	// Any attributes that aren't yet supported by this provider
+	Unknowns *string `pulumi:"unknowns"`
+	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
+	Value *string `pulumi:"value"`
+}
+
+// ManagementZoneRuleConditionMobilePlatformComparisonInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformComparisonArgs and ManagementZoneRuleConditionMobilePlatformComparisonOutput values.
+// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformComparisonInput` via:
+//
+//	ManagementZoneRuleConditionMobilePlatformComparisonArgs{...}
+type ManagementZoneRuleConditionMobilePlatformComparisonInput interface {
+	pulumi.Input
+
+	ToManagementZoneRuleConditionMobilePlatformComparisonOutput() ManagementZoneRuleConditionMobilePlatformComparisonOutput
+	ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformComparisonOutput
+}
+
+type ManagementZoneRuleConditionMobilePlatformComparisonArgs struct {
+	// Reverses the operator. For example it turns the **begins with** into **does not begin with**
+	Negate pulumi.BoolPtrInput `pulumi:"negate"`
+	// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
+	Operator pulumi.StringInput `pulumi:"operator"`
+	// if specified, needs to be MOBILE_PLATFORM
+	//
+	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
+	Type pulumi.StringPtrInput `pulumi:"type"`
+	// Any attributes that aren't yet supported by this provider
+	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
+	// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
+	Value pulumi.StringPtrInput `pulumi:"value"`
+}
+
+func (ManagementZoneRuleConditionMobilePlatformComparisonArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformComparisonArgs) ToManagementZoneRuleConditionMobilePlatformComparisonOutput() ManagementZoneRuleConditionMobilePlatformComparisonOutput {
+	return i.ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(context.Background())
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformComparisonArgs) ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformComparisonOutput)
+}
+
+// ManagementZoneRuleConditionMobilePlatformComparisonArrayInput is an input type that accepts ManagementZoneRuleConditionMobilePlatformComparisonArray and ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput values.
+// You can construct a concrete instance of `ManagementZoneRuleConditionMobilePlatformComparisonArrayInput` via:
+//
+//	ManagementZoneRuleConditionMobilePlatformComparisonArray{ ManagementZoneRuleConditionMobilePlatformComparisonArgs{...} }
+type ManagementZoneRuleConditionMobilePlatformComparisonArrayInput interface {
+	pulumi.Input
+
+	ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutput() ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput
+	ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(context.Context) ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput
+}
+
+type ManagementZoneRuleConditionMobilePlatformComparisonArray []ManagementZoneRuleConditionMobilePlatformComparisonInput
+
+func (ManagementZoneRuleConditionMobilePlatformComparisonArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformComparisonArray) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutput() ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
+	return i.ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(context.Background())
+}
+
+func (i ManagementZoneRuleConditionMobilePlatformComparisonArray) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput)
+}
+
+type ManagementZoneRuleConditionMobilePlatformComparisonOutput struct{ *pulumi.OutputState }
+
+func (ManagementZoneRuleConditionMobilePlatformComparisonOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) ToManagementZoneRuleConditionMobilePlatformComparisonOutput() ManagementZoneRuleConditionMobilePlatformComparisonOutput {
+	return o
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) ToManagementZoneRuleConditionMobilePlatformComparisonOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonOutput {
+	return o
+}
+
+// Reverses the operator. For example it turns the **begins with** into **does not begin with**
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Negate() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
+}
+
+// Operator of the comparison. Possible values are EQUALS and EXISTS. You can reverse it by setting **negate** to `true`
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Operator() pulumi.StringOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) string { return v.Operator }).(pulumi.StringOutput)
+}
+
+// if specified, needs to be MOBILE_PLATFORM
+//
+// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+// Any attributes that aren't yet supported by this provider
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Unknowns() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
+}
+
+// The value to compare to. Possible values are ANDROID, IOS, LINUX, MAC_OS, OTHER, TVOS and WINDOWS.
+func (o ManagementZoneRuleConditionMobilePlatformComparisonOutput) Value() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ManagementZoneRuleConditionMobilePlatformComparison) *string { return v.Value }).(pulumi.StringPtrOutput)
+}
+
+type ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput struct{ *pulumi.OutputState }
+
+func (ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]ManagementZoneRuleConditionMobilePlatformComparison)(nil)).Elem()
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutput() ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
+	return o
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) ToManagementZoneRuleConditionMobilePlatformComparisonArrayOutputWithContext(ctx context.Context) ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput {
+	return o
+}
+
+func (o ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput) Index(i pulumi.IntInput) ManagementZoneRuleConditionMobilePlatformComparisonOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ManagementZoneRuleConditionMobilePlatformComparison {
+		return vs[0].([]ManagementZoneRuleConditionMobilePlatformComparison)[vs[1].(int)]
+	}).(ManagementZoneRuleConditionMobilePlatformComparisonOutput)
+}
+
 func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*DataPrivacyUserTrackingInput)(nil)).Elem(), DataPrivacyUserTrackingArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*DataPrivacyUserTrackingPtrInput)(nil)).Elem(), DataPrivacyUserTrackingArgs{})
@@ -77152,10 +77165,6 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*GenericTypesRulesRuleSourcesInput)(nil)).Elem(), GenericTypesRulesRuleSourcesArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GenericTypesRulesRuleSourcesSourceInput)(nil)).Elem(), GenericTypesRulesRuleSourcesSourceArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GenericTypesRulesRuleSourcesSourceArrayInput)(nil)).Elem(), GenericTypesRulesRuleSourcesSourceArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GrailMetricsAllowlistAllowRulesInput)(nil)).Elem(), GrailMetricsAllowlistAllowRulesArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GrailMetricsAllowlistAllowRulesPtrInput)(nil)).Elem(), GrailMetricsAllowlistAllowRulesArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GrailMetricsAllowlistAllowRulesAllowRuleInput)(nil)).Elem(), GrailMetricsAllowlistAllowRulesAllowRuleArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GrailMetricsAllowlistAllowRulesAllowRuleArrayInput)(nil)).Elem(), GrailMetricsAllowlistAllowRulesAllowRuleArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HostAnomaliesConnectionsInput)(nil)).Elem(), HostAnomaliesConnectionsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HostAnomaliesConnectionsPtrInput)(nil)).Elem(), HostAnomaliesConnectionsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HostAnomaliesCpuInput)(nil)).Elem(), HostAnomaliesCpuArgs{})
@@ -77858,6 +77867,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionIpaddressComparisonArrayInput)(nil)).Elem(), ManagementZoneRuleConditionIpaddressComparisonArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionKeyInput)(nil)).Elem(), ManagementZoneRuleConditionKeyArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionKeyArrayInput)(nil)).Elem(), ManagementZoneRuleConditionKeyArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformArrayInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparisonInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformComparisonArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ManagementZoneRuleConditionMobilePlatformComparisonArrayInput)(nil)).Elem(), ManagementZoneRuleConditionMobilePlatformComparisonArray{})
 	pulumi.RegisterOutputType(DataPrivacyUserTrackingOutput{})
 	pulumi.RegisterOutputType(DataPrivacyUserTrackingPtrOutput{})
 	pulumi.RegisterOutputType(DatabaseAnomaliesDbConnectFailuresOutput{})
@@ -78140,10 +78153,6 @@ func init() {
 	pulumi.RegisterOutputType(GenericTypesRulesRuleSourcesOutput{})
 	pulumi.RegisterOutputType(GenericTypesRulesRuleSourcesSourceOutput{})
 	pulumi.RegisterOutputType(GenericTypesRulesRuleSourcesSourceArrayOutput{})
-	pulumi.RegisterOutputType(GrailMetricsAllowlistAllowRulesOutput{})
-	pulumi.RegisterOutputType(GrailMetricsAllowlistAllowRulesPtrOutput{})
-	pulumi.RegisterOutputType(GrailMetricsAllowlistAllowRulesAllowRuleOutput{})
-	pulumi.RegisterOutputType(GrailMetricsAllowlistAllowRulesAllowRuleArrayOutput{})
 	pulumi.RegisterOutputType(HostAnomaliesConnectionsOutput{})
 	pulumi.RegisterOutputType(HostAnomaliesConnectionsPtrOutput{})
 	pulumi.RegisterOutputType(HostAnomaliesCpuOutput{})
@@ -78846,4 +78855,8 @@ func init() {
 	pulumi.RegisterOutputType(ManagementZoneRuleConditionIpaddressComparisonArrayOutput{})
 	pulumi.RegisterOutputType(ManagementZoneRuleConditionKeyOutput{})
 	pulumi.RegisterOutputType(ManagementZoneRuleConditionKeyArrayOutput{})
+	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformOutput{})
+	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformArrayOutput{})
+	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformComparisonOutput{})
+	pulumi.RegisterOutputType(ManagementZoneRuleConditionMobilePlatformComparisonArrayOutput{})
 }

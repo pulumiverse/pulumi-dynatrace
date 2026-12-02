@@ -13,431 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent struct {
-	// Event category
-	EventCategory OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory `pulumi:"eventCategory"`
-	// Event provider
-	EventProvider OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProvider `pulumi:"eventProvider"`
-	// Event status
-	EventStatus OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatus `pulumi:"eventStatus"`
-	// Event type
-	EventType OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventType `pulumi:"eventType"`
-	// Field extraction
-	FieldExtraction OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtraction `pulumi:"fieldExtraction"`
-}
-
-// OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventInput is an input type that accepts OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs and OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventInput` via:
-//
-//	OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs{...}
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutputWithContext(context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs struct {
-	// Event category
-	EventCategory OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryInput `pulumi:"eventCategory"`
-	// Event provider
-	EventProvider OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderInput `pulumi:"eventProvider"`
-	// Event status
-	EventStatus OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatusInput `pulumi:"eventStatus"`
-	// Event type
-	EventType OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventTypeInput `pulumi:"eventType"`
-	// Field extraction
-	FieldExtraction OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtractionInput `pulumi:"fieldExtraction"`
-}
-
-func (OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent)(nil)).Elem()
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput {
-	return i.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput)
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return i.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput).ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrInput is an input type that accepts OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs, OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtr and OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrInput` via:
-//
-//	        OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput
-}
-
-type openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrType OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs
-
-func OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtr(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrInput {
-	return (*openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrType)(v)
-}
-
-func (*openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent)(nil)).Elem()
-}
-
-func (i *openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrType) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return i.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrType) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput)
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return o.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent {
-		return &v
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput)
-}
-
-// Event category
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) EventCategory() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory {
-		return v.EventCategory
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput)
-}
-
-// Event provider
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) EventProvider() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProvider {
-		return v.EventProvider
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderOutput)
-}
-
-// Event status
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) EventStatus() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatusOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatus {
-		return v.EventStatus
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatusOutput)
-}
-
-// Event type
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) EventType() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventTypeOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventType {
-		return v.EventType
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventTypeOutput)
-}
-
-// Field extraction
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput) FieldExtraction() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtractionOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtraction {
-		return v.FieldExtraction
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtractionOutput)
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) Elem() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent
-		return ret
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput)
-}
-
-// Event category
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) EventCategory() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory {
-		if v == nil {
-			return nil
-		}
-		return &v.EventCategory
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput)
-}
-
-// Event provider
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) EventProvider() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProvider {
-		if v == nil {
-			return nil
-		}
-		return &v.EventProvider
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderPtrOutput)
-}
-
-// Event status
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) EventStatus() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatusPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatus {
-		if v == nil {
-			return nil
-		}
-		return &v.EventStatus
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventStatusPtrOutput)
-}
-
-// Event type
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) EventType() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventTypePtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventType {
-		if v == nil {
-			return nil
-		}
-		return &v.EventType
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventTypePtrOutput)
-}
-
-// Field extraction
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput) FieldExtraction() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtractionPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEvent) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtraction {
-		if v == nil {
-			return nil
-		}
-		return &v.FieldExtraction
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventFieldExtractionPtrOutput)
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory struct {
-	// Constant value
-	Constant *string `pulumi:"constant"`
-	// Value from field
-	Field *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryField `pulumi:"field"`
-	// Constant multi value
-	MultiValueConstants []string `pulumi:"multiValueConstants"`
-	// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
-	Type string `pulumi:"type"`
-}
-
-// OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryInput is an input type that accepts OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs and OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryInput` via:
-//
-//	OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs{...}
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutputWithContext(context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs struct {
-	// Constant value
-	Constant pulumi.StringPtrInput `pulumi:"constant"`
-	// Value from field
-	Field OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrInput `pulumi:"field"`
-	// Constant multi value
-	MultiValueConstants pulumi.StringArrayInput `pulumi:"multiValueConstants"`
-	// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
-	Type pulumi.StringInput `pulumi:"type"`
-}
-
-func (OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory)(nil)).Elem()
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput {
-	return i.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput)
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return i.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput).ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrInput is an input type that accepts OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs, OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtr and OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrInput` via:
-//
-//	        OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput
-	ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput
-}
-
-type openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrType OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs
-
-func OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtr(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrInput {
-	return (*openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrType)(v)
-}
-
-func (*openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory)(nil)).Elem()
-}
-
-func (i *openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrType) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return i.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrType) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput)
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return o.ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory {
-		return &v
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput)
-}
-
-// Constant value
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) Constant() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) *string {
-		return v.Constant
-	}).(pulumi.StringPtrOutput)
-}
-
-// Value from field
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) Field() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryField {
-		return v.Field
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrOutput)
-}
-
-// Constant multi value
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) MultiValueConstants() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) []string {
-		return v.MultiValueConstants
-	}).(pulumi.StringArrayOutput)
-}
-
-// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput) Type() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) string {
-		return v.Type
-	}).(pulumi.StringOutput)
-}
-
-type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) ToOpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) Elem() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory
-		return ret
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput)
-}
-
-// Constant value
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) Constant() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) *string {
-		if v == nil {
-			return nil
-		}
-		return v.Constant
-	}).(pulumi.StringPtrOutput)
-}
-
-// Value from field
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) Field() OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryField {
-		if v == nil {
-			return nil
-		}
-		return v.Field
-	}).(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrOutput)
-}
-
-// Constant multi value
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) MultiValueConstants() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) []string {
-		if v == nil {
-			return nil
-		}
-		return v.MultiValueConstants
-	}).(pulumi.StringArrayOutput)
-}
-
-// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
-func (o OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput) Type() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategory) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.Type
-	}).(pulumi.StringPtrOutput)
-}
-
 type OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryField struct {
 	// Default value
 	DefaultValue *string `pulumi:"defaultValue"`
@@ -82544,11 +82119,281 @@ func (o OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataArrayOutput) In
 	}).(OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataOutput)
 }
 
+type OpenpipelineV2EventsSdlcIngestsourcesProcessing struct {
+	// Processors of stage
+	Processors *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors `pulumi:"processors"`
+}
+
+// OpenpipelineV2EventsSdlcIngestsourcesProcessingInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs and OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingInput` via:
+//
+//	OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{...}
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs struct {
+	// Processors of stage
+	Processors OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput `pulumi:"processors"`
+}
+
+func (OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
+	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput)
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput).ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs, OpenpipelineV2EventsSdlcIngestsourcesProcessingPtr and OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput` via:
+//
+//	        OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput
+}
+
+type openpipelineV2EventsSdlcIngestsourcesProcessingPtrType OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs
+
+func OpenpipelineV2EventsSdlcIngestsourcesProcessingPtr(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput {
+	return (*openpipelineV2EventsSdlcIngestsourcesProcessingPtrType)(v)
+}
+
+func (*openpipelineV2EventsSdlcIngestsourcesProcessingPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
+}
+
+func (i *openpipelineV2EventsSdlcIngestsourcesProcessingPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2EventsSdlcIngestsourcesProcessingPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput)
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return o.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsSdlcIngestsourcesProcessing) *OpenpipelineV2EventsSdlcIngestsourcesProcessing {
+		return &v
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput)
+}
+
+// Processors of stage
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcIngestsourcesProcessing) *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
+		return v.Processors
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) Elem() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
+	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessing) OpenpipelineV2EventsSdlcIngestsourcesProcessing {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2EventsSdlcIngestsourcesProcessing
+		return ret
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput)
+}
+
+// Processors of stage
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessing) *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
+		if v == nil {
+			return nil
+		}
+		return v.Processors
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors struct {
+	Processors []OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor `pulumi:"processors"`
+}
+
+// OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs and OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput` via:
+//
+//	OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{...}
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs struct {
+	Processors OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayInput `pulumi:"processors"`
+}
+
+func (OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
+	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput)
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput).ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs, OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtr and OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput` via:
+//
+//	        OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput
+	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput
+}
+
+type openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs
+
+func OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtr(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput {
+	return (*openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType)(v)
+}
+
+func (*openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
+}
+
+func (i *openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return o.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
+		return &v
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) []OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor {
+		return v.Processors
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput)
+}
+
+type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) Elem() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
+	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors
+		return ret
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput)
+}
+
+func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput {
+	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) []OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor {
+		if v == nil {
+			return nil
+		}
+		return v.Processors
+	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderInput)(nil)).Elem(), OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderArgs{})
@@ -83545,10 +83390,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesMetadataListPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesMetadataListArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataArrayInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataArray{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventPtrOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryPtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventCategoryFieldPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsPipelinesSecurityContextProcessorsProcessorSdlcEventEventProviderOutput{})
@@ -84545,4 +84390,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesMetadataListPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesMetadataListMetadataArrayOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput{})
 }

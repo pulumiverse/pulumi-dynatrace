@@ -23,7 +23,7 @@ namespace Pulumiverse.Dynatrace.Outputs
         /// </summary>
         public readonly string Key;
         /// <summary>
-        /// The source of the tag, possible values: `AUTO`, `RULE_BASED` or `USER`
+        /// The source of the tag, possible values: `USER`
         /// </summary>
         public readonly string? Source;
         /// <summary>

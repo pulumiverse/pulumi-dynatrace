@@ -194,3 +194,14 @@ Object.defineProperty(exports, "platformToken", {
     enumerable: true,
 });
 
+/**
+ * The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+ */
+export declare const wifAudience: string | undefined;
+Object.defineProperty(exports, "wifAudience", {
+    get() {
+        return __config.get("wifAudience");
+    },
+    enumerable: true,
+});
+
