@@ -46,7 +46,7 @@ namespace Pulumiverse.Dynatrace
     ///         {
     ///             SyntheticMonitors = new Dynatrace.Inputs.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs
     ///             {
-    ///                 DisableSyntheticMonitorFilter = "monitor.name == \"my-monitor\"",
+    ///                 DisableSyntheticMonitorFilter = "name == \"my-name\"",
     ///                 DisableSyntheticMonitors = true,
     ///             },
     ///         },

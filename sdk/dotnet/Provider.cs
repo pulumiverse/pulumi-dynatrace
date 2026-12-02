@@ -121,6 +121,12 @@ namespace Pulumiverse.Dynatrace
         [Output("platformToken")]
         public Output<string?> PlatformToken { get; private set; } = null!;
 
+        /// <summary>
+        /// The audience (`Aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `PlatformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+        /// </summary>
+        [Output("wifAudience")]
+        public Output<string?> WifAudience { get; private set; } = null!;
+
 
         /// <summary>
         /// Create a Provider resource with the given unique name, arguments, and options.
@@ -414,6 +420,12 @@ namespace Pulumiverse.Dynatrace
                 _platformToken = Output.Tuple<Input<string>?, int>(value, emptySecret).Apply(t => t.Item1);
             }
         }
+
+        /// <summary>
+        /// The audience (`Aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `PlatformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+        /// </summary>
+        [Input("wifAudience")]
+        public Input<string>? WifAudience { get; set; }
 
         public ProviderArgs()
         {

@@ -17,7 +17,7 @@ namespace Pulumiverse.Dynatrace.Inputs
         private InputList<string>? _applyTos;
 
         /// <summary>
-        /// [Experimental] The tables that the entity-filter will be applied to`
+        /// [Experimental] The tables that the entity-filter will be applied to
         /// </summary>
         public InputList<string> ApplyTos
         {
@@ -26,7 +26,7 @@ namespace Pulumiverse.Dynatrace.Inputs
         }
 
         /// <summary>
-        /// The data object that the filter will be applied to. Use '*all*data_object' to apply it to all dataObjects
+        /// The data object that the filter will be applied to. Use '*all*data*object' to apply it to all dataObjects, or '*all_entities' to apply it to all entities
         /// </summary>
         [Input("dataObject", required: true)]
         public Input<string> DataObject { get; set; } = null!;

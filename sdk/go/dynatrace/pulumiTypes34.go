@@ -13,269 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type ServiceNamingConditionConditionCloudType struct {
-	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
-	Negate *bool `pulumi:"negate"`
-	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
-	Operator string `pulumi:"operator"`
-	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
-	Unknowns *string `pulumi:"unknowns"`
-	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
-	Value *string `pulumi:"value"`
-}
-
-// ServiceNamingConditionConditionCloudTypeInput is an input type that accepts ServiceNamingConditionConditionCloudTypeArgs and ServiceNamingConditionConditionCloudTypeOutput values.
-// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeInput` via:
-//
-//	ServiceNamingConditionConditionCloudTypeArgs{...}
-type ServiceNamingConditionConditionCloudTypeInput interface {
-	pulumi.Input
-
-	ToServiceNamingConditionConditionCloudTypeOutput() ServiceNamingConditionConditionCloudTypeOutput
-	ToServiceNamingConditionConditionCloudTypeOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeOutput
-}
-
-type ServiceNamingConditionConditionCloudTypeArgs struct {
-	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
-	Negate pulumi.BoolPtrInput `pulumi:"negate"`
-	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
-	Operator pulumi.StringInput `pulumi:"operator"`
-	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
-	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
-	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
-	Value pulumi.StringPtrInput `pulumi:"value"`
-}
-
-func (ServiceNamingConditionConditionCloudTypeArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*ServiceNamingConditionConditionCloudType)(nil)).Elem()
-}
-
-func (i ServiceNamingConditionConditionCloudTypeArgs) ToServiceNamingConditionConditionCloudTypeOutput() ServiceNamingConditionConditionCloudTypeOutput {
-	return i.ToServiceNamingConditionConditionCloudTypeOutputWithContext(context.Background())
-}
-
-func (i ServiceNamingConditionConditionCloudTypeArgs) ToServiceNamingConditionConditionCloudTypeOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeOutput)
-}
-
-// ServiceNamingConditionConditionCloudTypeArrayInput is an input type that accepts ServiceNamingConditionConditionCloudTypeArray and ServiceNamingConditionConditionCloudTypeArrayOutput values.
-// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeArrayInput` via:
-//
-//	ServiceNamingConditionConditionCloudTypeArray{ ServiceNamingConditionConditionCloudTypeArgs{...} }
-type ServiceNamingConditionConditionCloudTypeArrayInput interface {
-	pulumi.Input
-
-	ToServiceNamingConditionConditionCloudTypeArrayOutput() ServiceNamingConditionConditionCloudTypeArrayOutput
-	ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeArrayOutput
-}
-
-type ServiceNamingConditionConditionCloudTypeArray []ServiceNamingConditionConditionCloudTypeInput
-
-func (ServiceNamingConditionConditionCloudTypeArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudType)(nil)).Elem()
-}
-
-func (i ServiceNamingConditionConditionCloudTypeArray) ToServiceNamingConditionConditionCloudTypeArrayOutput() ServiceNamingConditionConditionCloudTypeArrayOutput {
-	return i.ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(context.Background())
-}
-
-func (i ServiceNamingConditionConditionCloudTypeArray) ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeArrayOutput)
-}
-
-type ServiceNamingConditionConditionCloudTypeOutput struct{ *pulumi.OutputState }
-
-func (ServiceNamingConditionConditionCloudTypeOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*ServiceNamingConditionConditionCloudType)(nil)).Elem()
-}
-
-func (o ServiceNamingConditionConditionCloudTypeOutput) ToServiceNamingConditionConditionCloudTypeOutput() ServiceNamingConditionConditionCloudTypeOutput {
-	return o
-}
-
-func (o ServiceNamingConditionConditionCloudTypeOutput) ToServiceNamingConditionConditionCloudTypeOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeOutput {
-	return o
-}
-
-// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
-func (o ServiceNamingConditionConditionCloudTypeOutput) Negate() pulumi.BoolPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
-}
-
-// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
-func (o ServiceNamingConditionConditionCloudTypeOutput) Operator() pulumi.StringOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) string { return v.Operator }).(pulumi.StringOutput)
-}
-
-// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
-func (o ServiceNamingConditionConditionCloudTypeOutput) Unknowns() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
-}
-
-// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
-func (o ServiceNamingConditionConditionCloudTypeOutput) Value() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudType) *string { return v.Value }).(pulumi.StringPtrOutput)
-}
-
-type ServiceNamingConditionConditionCloudTypeArrayOutput struct{ *pulumi.OutputState }
-
-func (ServiceNamingConditionConditionCloudTypeArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudType)(nil)).Elem()
-}
-
-func (o ServiceNamingConditionConditionCloudTypeArrayOutput) ToServiceNamingConditionConditionCloudTypeArrayOutput() ServiceNamingConditionConditionCloudTypeArrayOutput {
-	return o
-}
-
-func (o ServiceNamingConditionConditionCloudTypeArrayOutput) ToServiceNamingConditionConditionCloudTypeArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeArrayOutput {
-	return o
-}
-
-func (o ServiceNamingConditionConditionCloudTypeArrayOutput) Index(i pulumi.IntInput) ServiceNamingConditionConditionCloudTypeOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ServiceNamingConditionConditionCloudType {
-		return vs[0].([]ServiceNamingConditionConditionCloudType)[vs[1].(int)]
-	}).(ServiceNamingConditionConditionCloudTypeOutput)
-}
-
-type ServiceNamingConditionConditionCloudTypeComparison struct {
-	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
-	Negate *bool `pulumi:"negate"`
-	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
-	Operator string `pulumi:"operator"`
-	// if specified, needs to be CLOUD_TYPE
-	//
-	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
-	Type *string `pulumi:"type"`
-	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
-	Unknowns *string `pulumi:"unknowns"`
-	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
-	Value *string `pulumi:"value"`
-}
-
-// ServiceNamingConditionConditionCloudTypeComparisonInput is an input type that accepts ServiceNamingConditionConditionCloudTypeComparisonArgs and ServiceNamingConditionConditionCloudTypeComparisonOutput values.
-// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeComparisonInput` via:
-//
-//	ServiceNamingConditionConditionCloudTypeComparisonArgs{...}
-type ServiceNamingConditionConditionCloudTypeComparisonInput interface {
-	pulumi.Input
-
-	ToServiceNamingConditionConditionCloudTypeComparisonOutput() ServiceNamingConditionConditionCloudTypeComparisonOutput
-	ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeComparisonOutput
-}
-
-type ServiceNamingConditionConditionCloudTypeComparisonArgs struct {
-	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
-	Negate pulumi.BoolPtrInput `pulumi:"negate"`
-	// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
-	Operator pulumi.StringInput `pulumi:"operator"`
-	// if specified, needs to be CLOUD_TYPE
-	//
-	// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
-	Type pulumi.StringPtrInput `pulumi:"type"`
-	// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
-	Unknowns pulumi.StringPtrInput `pulumi:"unknowns"`
-	// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
-	Value pulumi.StringPtrInput `pulumi:"value"`
-}
-
-func (ServiceNamingConditionConditionCloudTypeComparisonArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
-}
-
-func (i ServiceNamingConditionConditionCloudTypeComparisonArgs) ToServiceNamingConditionConditionCloudTypeComparisonOutput() ServiceNamingConditionConditionCloudTypeComparisonOutput {
-	return i.ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(context.Background())
-}
-
-func (i ServiceNamingConditionConditionCloudTypeComparisonArgs) ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeComparisonOutput)
-}
-
-// ServiceNamingConditionConditionCloudTypeComparisonArrayInput is an input type that accepts ServiceNamingConditionConditionCloudTypeComparisonArray and ServiceNamingConditionConditionCloudTypeComparisonArrayOutput values.
-// You can construct a concrete instance of `ServiceNamingConditionConditionCloudTypeComparisonArrayInput` via:
-//
-//	ServiceNamingConditionConditionCloudTypeComparisonArray{ ServiceNamingConditionConditionCloudTypeComparisonArgs{...} }
-type ServiceNamingConditionConditionCloudTypeComparisonArrayInput interface {
-	pulumi.Input
-
-	ToServiceNamingConditionConditionCloudTypeComparisonArrayOutput() ServiceNamingConditionConditionCloudTypeComparisonArrayOutput
-	ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(context.Context) ServiceNamingConditionConditionCloudTypeComparisonArrayOutput
-}
-
-type ServiceNamingConditionConditionCloudTypeComparisonArray []ServiceNamingConditionConditionCloudTypeComparisonInput
-
-func (ServiceNamingConditionConditionCloudTypeComparisonArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
-}
-
-func (i ServiceNamingConditionConditionCloudTypeComparisonArray) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutput() ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
-	return i.ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(context.Background())
-}
-
-func (i ServiceNamingConditionConditionCloudTypeComparisonArray) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(ServiceNamingConditionConditionCloudTypeComparisonArrayOutput)
-}
-
-type ServiceNamingConditionConditionCloudTypeComparisonOutput struct{ *pulumi.OutputState }
-
-func (ServiceNamingConditionConditionCloudTypeComparisonOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
-}
-
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) ToServiceNamingConditionConditionCloudTypeComparisonOutput() ServiceNamingConditionConditionCloudTypeComparisonOutput {
-	return o
-}
-
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) ToServiceNamingConditionConditionCloudTypeComparisonOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonOutput {
-	return o
-}
-
-// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Negate() pulumi.BoolPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *bool { return v.Negate }).(pulumi.BoolPtrOutput)
-}
-
-// Either EQUALS or EXISTS. You can reverse it by setting **negate** to `true`
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Operator() pulumi.StringOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) string { return v.Operator }).(pulumi.StringOutput)
-}
-
-// if specified, needs to be CLOUD_TYPE
-//
-// Deprecated: The value of the attribute type is implicit, therefore shouldn't get specified
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Type() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *string { return v.Type }).(pulumi.StringPtrOutput)
-}
-
-// Any attributes that aren't yet supported by this provider but have meanwhile gotten introduced by a newer version of the Dynatrace REST API
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Unknowns() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *string { return v.Unknowns }).(pulumi.StringPtrOutput)
-}
-
-// The value to compare to. Possible values are AZURE, EC2, GOOGLE_CLOUD_PLATFORM, OPENSTACK, ORACLE and UNRECOGNIZED.
-func (o ServiceNamingConditionConditionCloudTypeComparisonOutput) Value() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v ServiceNamingConditionConditionCloudTypeComparison) *string { return v.Value }).(pulumi.StringPtrOutput)
-}
-
-type ServiceNamingConditionConditionCloudTypeComparisonArrayOutput struct{ *pulumi.OutputState }
-
-func (ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]ServiceNamingConditionConditionCloudTypeComparison)(nil)).Elem()
-}
-
-func (o ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutput() ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
-	return o
-}
-
-func (o ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) ToServiceNamingConditionConditionCloudTypeComparisonArrayOutputWithContext(ctx context.Context) ServiceNamingConditionConditionCloudTypeComparisonArrayOutput {
-	return o
-}
-
-func (o ServiceNamingConditionConditionCloudTypeComparisonArrayOutput) Index(i pulumi.IntInput) ServiceNamingConditionConditionCloudTypeComparisonOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) ServiceNamingConditionConditionCloudTypeComparison {
-		return vs[0].([]ServiceNamingConditionConditionCloudTypeComparison)[vs[1].(int)]
-	}).(ServiceNamingConditionConditionCloudTypeComparisonOutput)
-}
-
 type ServiceNamingConditionConditionComparison struct {
 	// Reverses the operator. For example it turns EQUALS into DOES NOT EQUAL
 	Negate *bool `pulumi:"negate"`
@@ -69664,11 +69401,268 @@ func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorH
 	}).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricOutput)
 }
 
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension struct {
+	Dimensions []GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension `pulumi:"dimensions"`
+}
+
+// GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionInput is an input type that accepts GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs and GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput values.
+// You can construct a concrete instance of `GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionInput` via:
+//
+//	GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs{...}
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionInput interface {
+	pulumi.Input
+
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutputWithContext(context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs struct {
+	Dimensions GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayInput `pulumi:"dimensions"`
+}
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension)(nil)).Elem()
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput {
+	return i.ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutputWithContext(context.Background())
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput)
+}
+
+// GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayInput is an input type that accepts GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray and GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput values.
+// You can construct a concrete instance of `GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayInput` via:
+//
+//	GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray{ GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs{...} }
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayInput interface {
+	pulumi.Input
+
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutputWithContext(context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray []GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionInput
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension)(nil)).Elem()
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput {
+	return i.ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutputWithContext(context.Background())
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput)
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput struct{ *pulumi.OutputState }
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension)(nil)).Elem()
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput) Dimensions() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension) []GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension {
+		return v.Dimensions
+	}).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput)
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput struct{ *pulumi.OutputState }
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension)(nil)).Elem()
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput) Index(i pulumi.IntInput) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension {
+		return vs[0].([]GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimension)[vs[1].(int)]
+	}).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput)
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension struct {
+	// Destination field name
+	ConstantFieldName string `pulumi:"constantFieldName"`
+	// Constant value to be assigned to field
+	ConstantValue string `pulumi:"constantValue"`
+	// Default value
+	DefaultValue string `pulumi:"defaultValue"`
+	// Destination field name
+	DestinationFieldName string `pulumi:"destinationFieldName"`
+	// Field value extraction type. Possible values: `constant`, `field`
+	ExtractionType string `pulumi:"extractionType"`
+	// Source field name
+	SourceFieldName string `pulumi:"sourceFieldName"`
+	// Strategy for field extraction. Possible values: `equals`, `startsWith`
+	Strategy string `pulumi:"strategy"`
+}
+
+// GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionInput is an input type that accepts GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs and GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput values.
+// You can construct a concrete instance of `GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionInput` via:
+//
+//	GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs{...}
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionInput interface {
+	pulumi.Input
+
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutputWithContext(context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs struct {
+	// Destination field name
+	ConstantFieldName pulumi.StringInput `pulumi:"constantFieldName"`
+	// Constant value to be assigned to field
+	ConstantValue pulumi.StringInput `pulumi:"constantValue"`
+	// Default value
+	DefaultValue pulumi.StringInput `pulumi:"defaultValue"`
+	// Destination field name
+	DestinationFieldName pulumi.StringInput `pulumi:"destinationFieldName"`
+	// Field value extraction type. Possible values: `constant`, `field`
+	ExtractionType pulumi.StringInput `pulumi:"extractionType"`
+	// Source field name
+	SourceFieldName pulumi.StringInput `pulumi:"sourceFieldName"`
+	// Strategy for field extraction. Possible values: `equals`, `startsWith`
+	Strategy pulumi.StringInput `pulumi:"strategy"`
+}
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension)(nil)).Elem()
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput {
+	return i.ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutputWithContext(context.Background())
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput)
+}
+
+// GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayInput is an input type that accepts GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray and GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput values.
+// You can construct a concrete instance of `GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayInput` via:
+//
+//	GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray{ GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs{...} }
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayInput interface {
+	pulumi.Input
+
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput
+	ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutputWithContext(context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray []GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionInput
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension)(nil)).Elem()
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput {
+	return i.ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutputWithContext(context.Background())
+}
+
+func (i GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput)
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput struct{ *pulumi.OutputState }
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension)(nil)).Elem()
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput {
+	return o
+}
+
+// Destination field name
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) ConstantFieldName() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.ConstantFieldName
+	}).(pulumi.StringOutput)
+}
+
+// Constant value to be assigned to field
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) ConstantValue() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.ConstantValue
+	}).(pulumi.StringOutput)
+}
+
+// Default value
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) DefaultValue() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.DefaultValue
+	}).(pulumi.StringOutput)
+}
+
+// Destination field name
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) DestinationFieldName() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.DestinationFieldName
+	}).(pulumi.StringOutput)
+}
+
+// Field value extraction type. Possible values: `constant`, `field`
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) ExtractionType() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.ExtractionType
+	}).(pulumi.StringOutput)
+}
+
+// Source field name
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) SourceFieldName() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.SourceFieldName
+	}).(pulumi.StringOutput)
+}
+
+// Strategy for field extraction. Possible values: `equals`, `startsWith`
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput) Strategy() pulumi.StringOutput {
+	return o.ApplyT(func(v GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension) string {
+		return v.Strategy
+	}).(pulumi.StringOutput)
+}
+
+type GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput struct{ *pulumi.OutputState }
+
+func (GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension)(nil)).Elem()
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput() GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput) ToGetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutputWithContext(ctx context.Context) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput {
+	return o
+}
+
+func (o GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput) Index(i pulumi.IntInput) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension {
+		return vs[0].([]GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimension)[vs[1].(int)]
+	}).(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeArrayInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparisonInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeComparisonArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCloudTypeComparisonArrayInput)(nil)).Elem(), ServiceNamingConditionConditionCloudTypeComparisonArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionComparisonInput)(nil)).Elem(), ServiceNamingConditionConditionComparisonArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionComparisonArrayInput)(nil)).Elem(), ServiceNamingConditionConditionComparisonArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ServiceNamingConditionConditionCustomApplicationTypeInput)(nil)).Elem(), ServiceNamingConditionConditionCustomApplicationTypeArgs{})
@@ -70658,10 +70652,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorGeoLookupArrayInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorGeoLookupArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricArrayInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricArray{})
-	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeOutput{})
-	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeArrayOutput{})
-	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeComparisonOutput{})
-	pulumi.RegisterOutputType(ServiceNamingConditionConditionCloudTypeComparisonArrayOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayInput)(nil)).Elem(), GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArray{})
 	pulumi.RegisterOutputType(ServiceNamingConditionConditionComparisonOutput{})
 	pulumi.RegisterOutputType(ServiceNamingConditionConditionComparisonArrayOutput{})
 	pulumi.RegisterOutputType(ServiceNamingConditionConditionCustomApplicationTypeOutput{})
@@ -71651,4 +71645,8 @@ func init() {
 	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorGeoLookupArrayOutput{})
 	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricOutput{})
 	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricArrayOutput{})
+	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionOutput{})
+	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionArrayOutput{})
+	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionOutput{})
+	pulumi.RegisterOutputType(GetOpenpipelineV2BizeventsPipelinesItemDataExtractionProcessorProcessorHistogramMetricDimensionDimensionArrayOutput{})
 }

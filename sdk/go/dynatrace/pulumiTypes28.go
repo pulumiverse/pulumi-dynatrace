@@ -13,494 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge struct {
-	// Edge type
-	EdgeType string `pulumi:"edgeType"`
-	// Source ID field name
-	SourceIdFieldName string `pulumi:"sourceIdFieldName"`
-	// Source type
-	SourceType string `pulumi:"sourceType"`
-	// Target ID field name
-	TargetIdFieldName string `pulumi:"targetIdFieldName"`
-	// Target type
-	TargetType string `pulumi:"targetType"`
-}
-
-// OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs and OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeInput` via:
-//
-//	OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs{...}
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs struct {
-	// Edge type
-	EdgeType pulumi.StringInput `pulumi:"edgeType"`
-	// Source ID field name
-	SourceIdFieldName pulumi.StringInput `pulumi:"sourceIdFieldName"`
-	// Source type
-	SourceType pulumi.StringInput `pulumi:"sourceType"`
-	// Target ID field name
-	TargetIdFieldName pulumi.StringInput `pulumi:"targetIdFieldName"`
-	// Target type
-	TargetType pulumi.StringInput `pulumi:"targetType"`
-}
-
-func (OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge)(nil)).Elem()
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput {
-	return i.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput)
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return i.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput).ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs, OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtr and OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrInput` via:
-//
-//	        OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput
-}
-
-type openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrType OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs
-
-func OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtr(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrInput {
-	return (*openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrType)(v)
-}
-
-func (*openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge)(nil)).Elem()
-}
-
-func (i *openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrType) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return i.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrType) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput)
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return o.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge {
-		return &v
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput)
-}
-
-// Edge type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) EdgeType() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) string {
-		return v.EdgeType
-	}).(pulumi.StringOutput)
-}
-
-// Source ID field name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) SourceIdFieldName() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) string {
-		return v.SourceIdFieldName
-	}).(pulumi.StringOutput)
-}
-
-// Source type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) SourceType() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) string {
-		return v.SourceType
-	}).(pulumi.StringOutput)
-}
-
-// Target ID field name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) TargetIdFieldName() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) string {
-		return v.TargetIdFieldName
-	}).(pulumi.StringOutput)
-}
-
-// Target type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput) TargetType() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) string {
-		return v.TargetType
-	}).(pulumi.StringOutput)
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) Elem() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge
-		return ret
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput)
-}
-
-// Edge type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) EdgeType() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.EdgeType
-	}).(pulumi.StringPtrOutput)
-}
-
-// Source ID field name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) SourceIdFieldName() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.SourceIdFieldName
-	}).(pulumi.StringPtrOutput)
-}
-
-// Source type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) SourceType() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.SourceType
-	}).(pulumi.StringPtrOutput)
-}
-
-// Target ID field name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) TargetIdFieldName() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.TargetIdFieldName
-	}).(pulumi.StringPtrOutput)
-}
-
-// Target type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput) TargetType() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdge) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.TargetType
-	}).(pulumi.StringPtrOutput)
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode struct {
-	// Extract node
-	ExtractNode bool `pulumi:"extractNode"`
-	// Fields to extract
-	FieldsToExtract *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtract `pulumi:"fieldsToExtract"`
-	// ID components
-	IdComponents OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponents `pulumi:"idComponents"`
-	// Node ID field name
-	NodeIdFieldName string `pulumi:"nodeIdFieldName"`
-	// Node name
-	NodeName *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeName `pulumi:"nodeName"`
-	// Node type
-	NodeType string `pulumi:"nodeType"`
-	// Static edges to extract
-	StaticEdgesToExtract *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtract `pulumi:"staticEdgesToExtract"`
-}
-
-// OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs and OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeInput` via:
-//
-//	OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs{...}
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs struct {
-	// Extract node
-	ExtractNode pulumi.BoolInput `pulumi:"extractNode"`
-	// Fields to extract
-	FieldsToExtract OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrInput `pulumi:"fieldsToExtract"`
-	// ID components
-	IdComponents OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponentsInput `pulumi:"idComponents"`
-	// Node ID field name
-	NodeIdFieldName pulumi.StringInput `pulumi:"nodeIdFieldName"`
-	// Node name
-	NodeName OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeNamePtrInput `pulumi:"nodeName"`
-	// Node type
-	NodeType pulumi.StringInput `pulumi:"nodeType"`
-	// Static edges to extract
-	StaticEdgesToExtract OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtractPtrInput `pulumi:"staticEdgesToExtract"`
-}
-
-func (OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode)(nil)).Elem()
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput {
-	return i.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput)
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return i.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput).ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrInput is an input type that accepts OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs, OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtr and OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrInput` via:
-//
-//	        OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput
-	ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput
-}
-
-type openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrType OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs
-
-func OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtr(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrInput {
-	return (*openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrType)(v)
-}
-
-func (*openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode)(nil)).Elem()
-}
-
-func (i *openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrType) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return i.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrType) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput)
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return o.ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode {
-		return &v
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput)
-}
-
-// Extract node
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) ExtractNode() pulumi.BoolOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) bool {
-		return v.ExtractNode
-	}).(pulumi.BoolOutput)
-}
-
-// Fields to extract
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) FieldsToExtract() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtract {
-		return v.FieldsToExtract
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrOutput)
-}
-
-// ID components
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) IdComponents() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponentsOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponents {
-		return v.IdComponents
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponentsOutput)
-}
-
-// Node ID field name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) NodeIdFieldName() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) string {
-		return v.NodeIdFieldName
-	}).(pulumi.StringOutput)
-}
-
-// Node name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) NodeName() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeNamePtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeName {
-		return v.NodeName
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeNamePtrOutput)
-}
-
-// Node type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) NodeType() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) string {
-		return v.NodeType
-	}).(pulumi.StringOutput)
-}
-
-// Static edges to extract
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput) StaticEdgesToExtract() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtractPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtract {
-		return v.StaticEdgesToExtract
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtractPtrOutput)
-}
-
-type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode)(nil)).Elem()
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) ToOpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutputWithContext(ctx context.Context) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) Elem() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode
-		return ret
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput)
-}
-
-// Extract node
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) ExtractNode() pulumi.BoolPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *bool {
-		if v == nil {
-			return nil
-		}
-		return &v.ExtractNode
-	}).(pulumi.BoolPtrOutput)
-}
-
-// Fields to extract
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) FieldsToExtract() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtract {
-		if v == nil {
-			return nil
-		}
-		return v.FieldsToExtract
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrOutput)
-}
-
-// ID components
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) IdComponents() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponentsPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponents {
-		if v == nil {
-			return nil
-		}
-		return &v.IdComponents
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeIdComponentsPtrOutput)
-}
-
-// Node ID field name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) NodeIdFieldName() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.NodeIdFieldName
-	}).(pulumi.StringPtrOutput)
-}
-
-// Node name
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) NodeName() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeNamePtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeName {
-		if v == nil {
-			return nil
-		}
-		return v.NodeName
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeNodeNamePtrOutput)
-}
-
-// Node type
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) NodeType() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.NodeType
-	}).(pulumi.StringPtrOutput)
-}
-
-// Static edges to extract
-func (o OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput) StaticEdgesToExtract() OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtractPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNode) *OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtract {
-		if v == nil {
-			return nil
-		}
-		return v.StaticEdgesToExtract
-	}).(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeStaticEdgesToExtractPtrOutput)
-}
-
 type OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtract struct {
 	SmartscapeFieldExtractionEntries []OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractSmartscapeFieldExtractionEntry `pulumi:"smartscapeFieldExtractionEntries"`
 }
@@ -82658,11 +82170,327 @@ func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAl
 	}).(pulumi.StringPtrOutput)
 }
 
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField struct {
+	// Default value
+	DefaultValue *string `pulumi:"defaultValue"`
+	// Source field name
+	SourceFieldName string `pulumi:"sourceFieldName"`
+}
+
+// OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldInput is an input type that accepts OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs and OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput values.
+// You can construct a concrete instance of `OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldInput` via:
+//
+//	OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs{...}
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutputWithContext(context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs struct {
+	// Default value
+	DefaultValue pulumi.StringPtrInput `pulumi:"defaultValue"`
+	// Source field name
+	SourceFieldName pulumi.StringInput `pulumi:"sourceFieldName"`
+}
+
+func (OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField)(nil)).Elem()
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput {
+	return i.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput)
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return i.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput).ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrInput is an input type that accepts OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs, OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtr and OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrInput` via:
+//
+//	        OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput
+}
+
+type openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrType OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs
+
+func OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtr(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrInput {
+	return (*openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrType)(v)
+}
+
+func (*openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField)(nil)).Elem()
+}
+
+func (i *openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrType) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return i.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrType) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput)
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField)(nil)).Elem()
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return o.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField) *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField {
+		return &v
+	}).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput)
+}
+
+// Default value
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) DefaultValue() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField) *string {
+		return v.DefaultValue
+	}).(pulumi.StringPtrOutput)
+}
+
+// Source field name
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput) SourceFieldName() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField) string {
+		return v.SourceFieldName
+	}).(pulumi.StringOutput)
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField)(nil)).Elem()
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput) Elem() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput {
+	return o.ApplyT(func(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField
+		return ret
+	}).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput)
+}
+
+// Default value
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput) DefaultValue() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField) *string {
+		if v == nil {
+			return nil
+		}
+		return v.DefaultValue
+	}).(pulumi.StringPtrOutput)
+}
+
+// Source field name
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput) SourceFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueField) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.SourceFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric struct {
+	// List of dimensions
+	Dimensions *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensions `pulumi:"dimensions"`
+	// Metric key
+	MetricKey string `pulumi:"metricKey"`
+}
+
+// OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricInput is an input type that accepts OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs and OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput values.
+// You can construct a concrete instance of `OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricInput` via:
+//
+//	OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs{...}
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutputWithContext(context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs struct {
+	// List of dimensions
+	Dimensions OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensionsPtrInput `pulumi:"dimensions"`
+	// Metric key
+	MetricKey pulumi.StringInput `pulumi:"metricKey"`
+}
+
+func (OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric)(nil)).Elem()
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput {
+	return i.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput)
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return i.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput).ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrInput is an input type that accepts OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs, OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtr and OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrInput` via:
+//
+//	        OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput
+	ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput
+}
+
+type openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrType OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs
+
+func OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtr(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrInput {
+	return (*openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrType)(v)
+}
+
+func (*openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric)(nil)).Elem()
+}
+
+func (i *openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrType) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return i.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrType) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput)
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric)(nil)).Elem()
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return o.ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric) *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric {
+		return &v
+	}).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput)
+}
+
+// List of dimensions
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) Dimensions() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensionsPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric) *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensions {
+		return v.Dimensions
+	}).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensionsPtrOutput)
+}
+
+// Metric key
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput) MetricKey() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric) string {
+		return v.MetricKey
+	}).(pulumi.StringOutput)
+}
+
+type OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric)(nil)).Elem()
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput) ToOpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutputWithContext(ctx context.Context) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput) Elem() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput {
+	return o.ApplyT(func(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric) OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric
+		return ret
+	}).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput)
+}
+
+// List of dimensions
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput) Dimensions() OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensionsPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric) *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensions {
+		if v == nil {
+			return nil
+		}
+		return v.Dimensions
+	}).(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricDimensionsPtrOutput)
+}
+
+// Metric key
+func (o OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput) MetricKey() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetric) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.MetricKey
+	}).(pulumi.StringPtrOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractSmartscapeFieldExtractionEntryInput)(nil)).Elem(), OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractSmartscapeFieldExtractionEntryArgs{})
@@ -83659,10 +83487,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationPtrInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValuePtrInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueArgs{})
-	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgeOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeEdgePtrOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodePtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrInput)(nil)).Elem(), OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricArgs{})
 	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2SystemEventsPipelinesSecurityProcessorsProcessorSmartscapeNodeFieldsToExtractSmartscapeFieldExtractionEntryOutput{})
@@ -84659,4 +84487,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValuePtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCostAllocationValueFieldPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2UserEventsPipelinesCostAllocationProcessorsProcessorCounterMetricPtrOutput{})
 }

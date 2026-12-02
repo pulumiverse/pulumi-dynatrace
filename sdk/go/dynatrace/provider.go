@@ -52,6 +52,8 @@ type Provider struct {
 	IamTokenUrl pulumi.StringPtrOutput `pulumi:"iamTokenUrl"`
 	// The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `clientId`, `clientSecret`, `automationClientId`, `automationClientSecret`, `automationTokenUrl`, and `automationEnvUrl` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
 	PlatformToken pulumi.StringPtrOutput `pulumi:"platformToken"`
+	// The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+	WifAudience pulumi.StringPtrOutput `pulumi:"wifAudience"`
 }
 
 // NewProvider registers a new resource with the given unique name, arguments, and options.
@@ -184,6 +186,8 @@ type providerArgs struct {
 	IamTokenUrl *string `pulumi:"iamTokenUrl"`
 	// The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `clientId`, `clientSecret`, `automationClientId`, `automationClientSecret`, `automationTokenUrl`, and `automationEnvUrl` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
 	PlatformToken *string `pulumi:"platformToken"`
+	// The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+	WifAudience *string `pulumi:"wifAudience"`
 }
 
 // The set of arguments for constructing a Provider resource.
@@ -222,6 +226,8 @@ type ProviderArgs struct {
 	IamTokenUrl pulumi.StringPtrInput
 	// The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `clientId`, `clientSecret`, `automationClientId`, `automationClientSecret`, `automationTokenUrl`, and `automationEnvUrl` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
 	PlatformToken pulumi.StringPtrInput
+	// The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+	WifAudience pulumi.StringPtrInput
 }
 
 func (ProviderArgs) ElementType() reflect.Type {
@@ -367,6 +373,11 @@ func (o ProviderOutput) IamTokenUrl() pulumi.StringPtrOutput {
 // The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `clientId`, `clientSecret`, `automationClientId`, `automationClientSecret`, `automationTokenUrl`, and `automationEnvUrl` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
 func (o ProviderOutput) PlatformToken() pulumi.StringPtrOutput {
 	return o.ApplyT(func(v *Provider) pulumi.StringPtrOutput { return v.PlatformToken }).(pulumi.StringPtrOutput)
+}
+
+// The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+func (o ProviderOutput) WifAudience() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *Provider) pulumi.StringPtrOutput { return v.WifAudience }).(pulumi.StringPtrOutput)
 }
 
 func init() {

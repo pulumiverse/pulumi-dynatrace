@@ -15,7 +15,7 @@ namespace Pulumiverse.Dynatrace.Outputs
     public sealed class AutotagV2RulesRule
     {
         /// <summary>
-        /// no documentation available
+        /// No documentation available
         /// </summary>
         public readonly Outputs.AutotagV2RulesRuleAttributeRule? AttributeRule;
         /// <summary>
@@ -27,15 +27,15 @@ namespace Pulumiverse.Dynatrace.Outputs
         /// </summary>
         public readonly string? EntitySelector;
         /// <summary>
-        /// Possible Values: `ME`, `SELECTOR`
+        /// Rule type. Possible values: `ME`, `SELECTOR`
         /// </summary>
         public readonly string Type;
         /// <summary>
-        /// Optional tag value
+        /// Type '{' for placeholder suggestions.
         /// </summary>
         public readonly string? ValueFormat;
         /// <summary>
-        /// Possible Values: `Leave text as-is`, `To lower case`, `To upper case`
+        /// Value Normalization. Possible values: `Leave text as-is`, `To lower case`, `To upper case`
         /// </summary>
         public readonly string ValueNormalization;
 

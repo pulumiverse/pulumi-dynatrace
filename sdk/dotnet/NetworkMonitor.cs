@@ -13,6 +13,8 @@ namespace Pulumiverse.Dynatrace
     /// <summary>
     /// &gt; This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)
     /// 
+    /// &gt; The network availability monitor API is eventually consistent. For a short time after `pulumi up` (typically less than a minute), the API may still return the previous values. A `pulumi preview` executed within that timeframe can therefore show a diff, which disappears once the changes have propagated.
+    /// 
     /// ## Dynatrace Documentation
     /// 
     /// - Network availability monitors - https://docs.dynatrace.com/docs/platform-modules/digital-experience/synthetic-monitoring/general-information/network-availability-monitors

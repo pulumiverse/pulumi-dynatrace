@@ -13,280 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2EventsSdlcIngestsourcesProcessing struct {
-	// Processors of stage
-	Processors *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors `pulumi:"processors"`
-}
-
-// OpenpipelineV2EventsSdlcIngestsourcesProcessingInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs and OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingInput` via:
-//
-//	OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{...}
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs struct {
-	// Processors of stage
-	Processors OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput `pulumi:"processors"`
-}
-
-func (OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
-	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput)
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput).ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs, OpenpipelineV2EventsSdlcIngestsourcesProcessingPtr and OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput` via:
-//
-//	        OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput
-}
-
-type openpipelineV2EventsSdlcIngestsourcesProcessingPtrType OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs
-
-func OpenpipelineV2EventsSdlcIngestsourcesProcessingPtr(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput {
-	return (*openpipelineV2EventsSdlcIngestsourcesProcessingPtrType)(v)
-}
-
-func (*openpipelineV2EventsSdlcIngestsourcesProcessingPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
-}
-
-func (i *openpipelineV2EventsSdlcIngestsourcesProcessingPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2EventsSdlcIngestsourcesProcessingPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput)
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return o.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsSdlcIngestsourcesProcessing) *OpenpipelineV2EventsSdlcIngestsourcesProcessing {
-		return &v
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput)
-}
-
-// Processors of stage
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsSdlcIngestsourcesProcessing) *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
-		return v.Processors
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessing)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) Elem() OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessing) OpenpipelineV2EventsSdlcIngestsourcesProcessing {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2EventsSdlcIngestsourcesProcessing
-		return ret
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput)
-}
-
-// Processors of stage
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessing) *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
-		if v == nil {
-			return nil
-		}
-		return v.Processors
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors struct {
-	Processors []OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor `pulumi:"processors"`
-}
-
-// OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs and OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput` via:
-//
-//	OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{...}
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs struct {
-	Processors OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayInput `pulumi:"processors"`
-}
-
-func (OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
-	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput)
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput).ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput is an input type that accepts OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs, OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtr and OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput` via:
-//
-//	        OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput
-	ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput
-}
-
-type openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs
-
-func OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtr(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput {
-	return (*openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType)(v)
-}
-
-func (*openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
-}
-
-func (i *openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return i.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrType) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return o.ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
-		return &v
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput)
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput {
-	return o.ApplyT(func(v OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) []OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor {
-		return v.Processors
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput)
-}
-
-type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors)(nil)).Elem()
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) ToOpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) Elem() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors
-		return ret
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput)
-}
-
-func (o OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput) Processors() OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput {
-	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessors) []OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor {
-		if v == nil {
-			return nil
-		}
-		return v.Processors
-	}).(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput)
-}
-
 type OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessor struct {
 	// Azure log forwarding processor attributes
 	AzureLogForwarding *OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorAzureLogForwarding `pulumi:"azureLogForwarding"`
@@ -82348,11 +82074,307 @@ func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramM
 	}).(pulumi.StringPtrOutput)
 }
 
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions struct {
+	Dimensions []OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension `pulumi:"dimensions"`
+}
+
+// OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsInput is an input type that accepts OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs and OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsInput` via:
+//
+//	OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs{...}
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutputWithContext(context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs struct {
+	Dimensions OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayInput `pulumi:"dimensions"`
+}
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions)(nil)).Elem()
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput {
+	return i.ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput)
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return i.ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput).ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrInput is an input type that accepts OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs, OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtr and OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrInput` via:
+//
+//	        OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput
+}
+
+type openpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrType OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs
+
+func OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtr(v *OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrInput {
+	return (*openpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrType)(v)
+}
+
+func (*openpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions)(nil)).Elem()
+}
+
+func (i *openpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrType) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return i.ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrType) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput)
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return o.ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions) *OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions {
+		return &v
+	}).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput)
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput) Dimensions() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions) []OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension {
+		return v.Dimensions
+	}).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput)
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput) Elem() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput {
+	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions
+		return ret
+	}).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput)
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput) Dimensions() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput {
+	return o.ApplyT(func(v *OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensions) []OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension {
+		if v == nil {
+			return nil
+		}
+		return v.Dimensions
+	}).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput)
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension struct {
+	// Destination field name
+	ConstantFieldName *string `pulumi:"constantFieldName"`
+	// Constant value to be assigned to field
+	ConstantValue *string `pulumi:"constantValue"`
+	// Default value
+	DefaultValue *string `pulumi:"defaultValue"`
+	// Destination field name
+	DestinationFieldName *string `pulumi:"destinationFieldName"`
+	// Field value extraction type. Possible values: `constant`, `field`
+	ExtractionType *string `pulumi:"extractionType"`
+	// Source field name
+	SourceFieldName *string `pulumi:"sourceFieldName"`
+	// Strategy for field extraction. Possible values: `equals`, `startsWith`
+	Strategy *string `pulumi:"strategy"`
+}
+
+// OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionInput is an input type that accepts OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs and OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionInput` via:
+//
+//	OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs{...}
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutputWithContext(context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs struct {
+	// Destination field name
+	ConstantFieldName pulumi.StringPtrInput `pulumi:"constantFieldName"`
+	// Constant value to be assigned to field
+	ConstantValue pulumi.StringPtrInput `pulumi:"constantValue"`
+	// Default value
+	DefaultValue pulumi.StringPtrInput `pulumi:"defaultValue"`
+	// Destination field name
+	DestinationFieldName pulumi.StringPtrInput `pulumi:"destinationFieldName"`
+	// Field value extraction type. Possible values: `constant`, `field`
+	ExtractionType pulumi.StringPtrInput `pulumi:"extractionType"`
+	// Source field name
+	SourceFieldName pulumi.StringPtrInput `pulumi:"sourceFieldName"`
+	// Strategy for field extraction. Possible values: `equals`, `startsWith`
+	Strategy pulumi.StringPtrInput `pulumi:"strategy"`
+}
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension)(nil)).Elem()
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput {
+	return i.ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput)
+}
+
+// OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayInput is an input type that accepts OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray and OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput values.
+// You can construct a concrete instance of `OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayInput` via:
+//
+//	OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray{ OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs{...} }
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput
+	ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutputWithContext(context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray []OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionInput
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension)(nil)).Elem()
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput {
+	return i.ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput)
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput {
+	return o
+}
+
+// Destination field name
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) ConstantFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.ConstantFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+// Constant value to be assigned to field
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) ConstantValue() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.ConstantValue
+	}).(pulumi.StringPtrOutput)
+}
+
+// Default value
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) DefaultValue() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.DefaultValue
+	}).(pulumi.StringPtrOutput)
+}
+
+// Destination field name
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) DestinationFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.DestinationFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+// Field value extraction type. Possible values: `constant`, `field`
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) ExtractionType() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.ExtractionType
+	}).(pulumi.StringPtrOutput)
+}
+
+// Source field name
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) SourceFieldName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.SourceFieldName
+	}).(pulumi.StringPtrOutput)
+}
+
+// Strategy for field extraction. Possible values: `equals`, `startsWith`
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput) Strategy() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension) *string {
+		return v.Strategy
+	}).(pulumi.StringPtrOutput)
+}
+
+type OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension)(nil)).Elem()
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput() OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput) ToOpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutputWithContext(ctx context.Context) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput {
+	return o
+}
+
+func (o OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput) Index(i pulumi.IntInput) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension {
+		return vs[0].([]OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimension)[vs[1].(int)]
+	}).(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorAzureLogForwardingInput)(nil)).Elem(), OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorAzureLogForwardingArgs{})
@@ -83349,10 +83371,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorGeoLookupPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorGeoLookupArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricArgs{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingPtrOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsPtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayInput)(nil)).Elem(), OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArray{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorArrayOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcIngestsourcesProcessingProcessorsProcessorAzureLogForwardingOutput{})
@@ -84349,4 +84371,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorGeoLookupPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2EventsSdlcPipelinesProcessingProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput{})
 }

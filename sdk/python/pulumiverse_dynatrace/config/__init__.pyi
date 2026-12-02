@@ -99,3 +99,8 @@ platformToken: Optional[str]
 The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `client_id`, `client_secret`, `automation_client_id`, `automation_client_secret`, `automation_token_url`, and `automation_env_url` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
 """
 
+wifAudience: Optional[str]
+"""
+The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platform_token` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+"""
+

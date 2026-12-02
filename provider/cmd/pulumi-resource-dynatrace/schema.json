@@ -162,6 +162,10 @@
                 "type": "string",
                 "description": "The Dynatrace platform token used for platform APIs. When specified, it is used in preference to \u003cspan pulumi-lang-nodejs=\"`clientId`\" pulumi-lang-dotnet=\"`ClientId`\" pulumi-lang-go=\"`clientId`\" pulumi-lang-python=\"`client_id`\" pulumi-lang-yaml=\"`clientId`\" pulumi-lang-java=\"`clientId`\" pulumi-lang-hcl=\"`client_id`\"\u003e`clientId`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`clientSecret`\" pulumi-lang-dotnet=\"`ClientSecret`\" pulumi-lang-go=\"`clientSecret`\" pulumi-lang-python=\"`client_secret`\" pulumi-lang-yaml=\"`clientSecret`\" pulumi-lang-java=\"`clientSecret`\" pulumi-lang-hcl=\"`client_secret`\"\u003e`clientSecret`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationClientId`\" pulumi-lang-dotnet=\"`AutomationClientId`\" pulumi-lang-go=\"`automationClientId`\" pulumi-lang-python=\"`automation_client_id`\" pulumi-lang-yaml=\"`automationClientId`\" pulumi-lang-java=\"`automationClientId`\" pulumi-lang-hcl=\"`automation_client_id`\"\u003e`automationClientId`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationClientSecret`\" pulumi-lang-dotnet=\"`AutomationClientSecret`\" pulumi-lang-go=\"`automationClientSecret`\" pulumi-lang-python=\"`automation_client_secret`\" pulumi-lang-yaml=\"`automationClientSecret`\" pulumi-lang-java=\"`automationClientSecret`\" pulumi-lang-hcl=\"`automation_client_secret`\"\u003e`automationClientSecret`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationTokenUrl`\" pulumi-lang-dotnet=\"`AutomationTokenUrl`\" pulumi-lang-go=\"`automationTokenUrl`\" pulumi-lang-python=\"`automation_token_url`\" pulumi-lang-yaml=\"`automationTokenUrl`\" pulumi-lang-java=\"`automationTokenUrl`\" pulumi-lang-hcl=\"`automation_token_url`\"\u003e`automationTokenUrl`\u003c/span\u003e, and \u003cspan pulumi-lang-nodejs=\"`automationEnvUrl`\" pulumi-lang-dotnet=\"`AutomationEnvUrl`\" pulumi-lang-go=\"`automationEnvUrl`\" pulumi-lang-python=\"`automation_env_url`\" pulumi-lang-yaml=\"`automationEnvUrl`\" pulumi-lang-java=\"`automationEnvUrl`\" pulumi-lang-hcl=\"`automation_env_url`\"\u003e`automationEnvUrl`\u003c/span\u003e for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.",
                 "secret": true
+            },
+            "wifAudience": {
+                "type": "string",
+                "description": "The audience (\u003cspan pulumi-lang-nodejs=\"`aud`\" pulumi-lang-dotnet=\"`Aud`\" pulumi-lang-go=\"`aud`\" pulumi-lang-python=\"`aud`\" pulumi-lang-yaml=\"`aud`\" pulumi-lang-java=\"`aud`\" pulumi-lang-hcl=\"`aud`\"\u003e`aud`\u003c/span\u003e claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over \u003cspan pulumi-lang-nodejs=\"`platformToken`\" pulumi-lang-dotnet=\"`PlatformToken`\" pulumi-lang-go=\"`platformToken`\" pulumi-lang-python=\"`platform_token`\" pulumi-lang-yaml=\"`platformToken`\" pulumi-lang-java=\"`platformToken`\" pulumi-lang-hcl=\"`platform_token`\"\u003e`platformToken`\u003c/span\u003e and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources."
             }
         }
     },
@@ -4703,7 +4707,7 @@
             "properties": {
                 "attributeRule": {
                     "$ref": "#/types/dynatrace:index/AutotagRulesRulesRuleAttributeRule:AutotagRulesRulesRuleAttributeRule",
-                    "description": "no documentation available\n"
+                    "description": "No documentation available\n"
                 },
                 "enabled": {
                     "type": "boolean",
@@ -4715,15 +4719,15 @@
                 },
                 "type": {
                     "type": "string",
-                    "description": "Possible Values: `ME`, `SELECTOR`\n"
+                    "description": "Rule type. Possible values: `ME`, `SELECTOR`\n"
                 },
                 "valueFormat": {
                     "type": "string",
-                    "description": "Optional tag value\n"
+                    "description": "Type '{' for placeholder suggestions.\n"
                 },
                 "valueNormalization": {
                     "type": "string",
-                    "description": "Possible Values: `Leave text as-is`, `To lower case`, `To upper case`\n"
+                    "description": "Value Normalization. Possible values: `Leave text as-is`, `To lower case`, `To upper case`\n"
                 }
             },
             "type": "object",
@@ -4745,11 +4749,11 @@
                 },
                 "conditions": {
                     "$ref": "#/types/dynatrace:index/AutotagRulesRulesRuleAttributeRuleConditions:AutotagRulesRulesRuleAttributeRuleConditions",
-                    "description": "no documentation available\n"
+                    "description": "No documentation available\n"
                 },
                 "entityType": {
                     "type": "string",
-                    "description": "Possible Values: `APPLICATION`, `AWS_APPLICATION_LOAD_BALANCER`, `AWS_CLASSIC_LOAD_BALANCER`, `AWS_NETWORK_LOAD_BALANCER`, `AWS_RELATIONAL_DATABASE_SERVICE`, `AZURE`, `CUSTOM_APPLICATION`, `CUSTOM_DEVICE`, `DCRUM_APPLICATION`, `ESXI_HOST`, `EXTERNAL_SYNTHETIC_TEST`, `HOST`, `HTTP_CHECK`, `MOBILE_APPLICATION`, `PROCESS_GROUP`, `SERVICE`, `SYNTHETIC_TEST`\n"
+                    "description": "Rule applies to. Possible values: `APPLICATION`, `AWS_APPLICATION_LOAD_BALANCER`, `AWS_CLASSIC_LOAD_BALANCER`, `AWS_NETWORK_LOAD_BALANCER`, `AWS_RELATIONAL_DATABASE_SERVICE`, `AZURE`, `CUSTOM_APPLICATION`, `CUSTOM_DEVICE`, `DCRUM_APPLICATION`, `ESXI_HOST`, `EXTERNAL_SYNTHETIC_TEST`, `HOST`, `HTTP_CHECK`, `MOBILE_APPLICATION`, `MULTIPROTOCOL_MONITOR`, `PROCESS_GROUP`, `SERVICE`, `SYNTHETIC_TEST`\n"
                 },
                 "hostToPgpropagation": {
                     "type": "boolean",
@@ -4820,11 +4824,11 @@
                 },
                 "key": {
                     "type": "string",
-                    "description": "Possible Values: `APPMON_SERVER_NAME`, `APPMON_SYSTEM_PROFILE_NAME`, `AWS_ACCOUNT_ID`, `AWS_ACCOUNT_NAME`, `AWS_APPLICATION_LOAD_BALANCER_NAME`, `AWS_APPLICATION_LOAD_BALANCER_TAGS`, `AWS_AUTO_SCALING_GROUP_NAME`, `AWS_AUTO_SCALING_GROUP_TAGS`, `AWS_AVAILABILITY_ZONE_NAME`, `AWS_CLASSIC_LOAD_BALANCER_FRONTEND_PORTS`, `AWS_CLASSIC_LOAD_BALANCER_NAME`, `AWS_CLASSIC_LOAD_BALANCER_TAGS`, `AWS_NETWORK_LOAD_BALANCER_NAME`, `AWS_NETWORK_LOAD_BALANCER_TAGS`, `AWS_RELATIONAL_DATABASE_SERVICE_DB_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_ENDPOINT`, `AWS_RELATIONAL_DATABASE_SERVICE_ENGINE`, `AWS_RELATIONAL_DATABASE_SERVICE_INSTANCE_CLASS`, `AWS_RELATIONAL_DATABASE_SERVICE_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_PORT`, `AWS_RELATIONAL_DATABASE_SERVICE_TAGS`, `AZURE_ENTITY_NAME`, `AZURE_ENTITY_TAGS`, `AZURE_MGMT_GROUP_NAME`, `AZURE_MGMT_GROUP_UUID`, `AZURE_REGION_NAME`, `AZURE_SCALE_SET_NAME`, `AZURE_SUBSCRIPTION_NAME`, `AZURE_SUBSCRIPTION_UUID`, `AZURE_TENANT_NAME`, `AZURE_TENANT_UUID`, `AZURE_VM_NAME`, `BROWSER_MONITOR_NAME`, `BROWSER_MONITOR_TAGS`, `CLOUD_APPLICATION_LABELS`, `CLOUD_APPLICATION_NAME`, `CLOUD_APPLICATION_NAMESPACE_LABELS`, `CLOUD_APPLICATION_NAMESPACE_NAME`, `CLOUD_FOUNDRY_FOUNDATION_NAME`, `CLOUD_FOUNDRY_ORG_NAME`, `CUSTOM_APPLICATION_NAME`, `CUSTOM_APPLICATION_PLATFORM`, `CUSTOM_APPLICATION_TAGS`, `CUSTOM_APPLICATION_TYPE`, `CUSTOM_DEVICE_DNS_ADDRESS`, `CUSTOM_DEVICE_GROUP_NAME`, `CUSTOM_DEVICE_GROUP_TAGS`, `CUSTOM_DEVICE_IP_ADDRESS`, `CUSTOM_DEVICE_METADATA`, `CUSTOM_DEVICE_NAME`, `CUSTOM_DEVICE_PORT`, `CUSTOM_DEVICE_TAGS`, `CUSTOM_DEVICE_TECHNOLOGY`, `DATA_CENTER_SERVICE_DECODER_TYPE`, `DATA_CENTER_SERVICE_IP_ADDRESS`, `DATA_CENTER_SERVICE_METADATA`, `DATA_CENTER_SERVICE_NAME`, `DATA_CENTER_SERVICE_PORT`, `DATA_CENTER_SERVICE_TAGS`, `DOCKER_CONTAINER_NAME`, `DOCKER_FULL_IMAGE_NAME`, `DOCKER_IMAGE_VERSION`, `EC2_INSTANCE_AMI_ID`, `EC2_INSTANCE_AWS_INSTANCE_TYPE`, `EC2_INSTANCE_AWS_SECURITY_GROUP`, `EC2_INSTANCE_BEANSTALK_ENV_NAME`, `EC2_INSTANCE_ID`, `EC2_INSTANCE_NAME`, `EC2_INSTANCE_PRIVATE_HOST_NAME`, `EC2_INSTANCE_PUBLIC_HOST_NAME`, `EC2_INSTANCE_TAGS`, `ENTERPRISE_APPLICATION_DECODER_TYPE`, `ENTERPRISE_APPLICATION_IP_ADDRESS`, `ENTERPRISE_APPLICATION_METADATA`, `ENTERPRISE_APPLICATION_NAME`, `ENTERPRISE_APPLICATION_PORT`, `ENTERPRISE_APPLICATION_TAGS`, `ESXI_HOST_CLUSTER_NAME`, `ESXI_HOST_HARDWARE_MODEL`, `ESXI_HOST_HARDWARE_VENDOR`, `ESXI_HOST_NAME`, `ESXI_HOST_PRODUCT_NAME`, `ESXI_HOST_PRODUCT_VERSION`, `ESXI_HOST_TAGS`, `EXTERNAL_MONITOR_ENGINE_DESCRIPTION`, `EXTERNAL_MONITOR_ENGINE_NAME`, `EXTERNAL_MONITOR_ENGINE_TYPE`, `EXTERNAL_MONITOR_NAME`, `EXTERNAL_MONITOR_TAGS`, `GEOLOCATION_SITE_NAME`, `GOOGLE_CLOUD_PLATFORM_ZONE_NAME`, `GOOGLE_COMPUTE_INSTANCE_ID`, `GOOGLE_COMPUTE_INSTANCE_MACHINE_TYPE`, `GOOGLE_COMPUTE_INSTANCE_NAME`, `GOOGLE_COMPUTE_INSTANCE_PROJECT`, `GOOGLE_COMPUTE_INSTANCE_PROJECT_ID`, `GOOGLE_COMPUTE_INSTANCE_PUBLIC_IP_ADDRESSES`, `HOST_AIX_LOGICAL_CPU_COUNT`, `HOST_AIX_SIMULTANEOUS_THREADS`, `HOST_AIX_VIRTUAL_CPU_COUNT`, `HOST_ARCHITECTURE`, `HOST_AWS_NAME_TAG`, `HOST_AZURE_COMPUTE_MODE`, `HOST_AZURE_SKU`, `HOST_AZURE_WEB_APPLICATION_HOST_NAMES`, `HOST_AZURE_WEB_APPLICATION_SITE_NAMES`, `HOST_BITNESS`, `HOST_BOSH_AVAILABILITY_ZONE`, `HOST_BOSH_DEPLOYMENT_ID`, `HOST_BOSH_INSTANCE_ID`, `HOST_BOSH_INSTANCE_NAME`, `HOST_BOSH_NAME`, `HOST_BOSH_STEMCELL_VERSION`, `HOST_CLOUD_TYPE`, `HOST_CPU_CORES`, `HOST_CUSTOM_METADATA`, `HOST_DETECTED_NAME`, `HOST_GROUP_ID`, `HOST_GROUP_NAME`, `HOST_HYPERVISOR_TYPE`, `HOST_IP_ADDRESS`, `HOST_KUBERNETES_LABELS`, `HOST_LOGICAL_CPU_CORES`, `HOST_NAME`, `HOST_ONEAGENT_CUSTOM_HOST_NAME`, `HOST_OS_TYPE`, `HOST_OS_VERSION`, `HOST_PAAS_MEMORY_LIMIT`, `HOST_PAAS_TYPE`, `HOST_TAGS`, `HOST_TECHNOLOGY`, `HTTP_MONITOR_NAME`, `HTTP_MONITOR_TAGS`, `KUBERNETES_CLUSTER_NAME`, `KUBERNETES_NODE_NAME`, `KUBERNETES_SERVICE_NAME`, `MOBILE_APPLICATION_NAME`, `MOBILE_APPLICATION_PLATFORM`, `MOBILE_APPLICATION_TAGS`, `NAME_OF_COMPUTE_NODE`, `OPENSTACK_ACCOUNT_NAME`, `OPENSTACK_ACCOUNT_PROJECT_NAME`, `OPENSTACK_AVAILABILITY_ZONE_NAME`, `OPENSTACK_PROJECT_NAME`, `OPENSTACK_REGION_NAME`, `OPENSTACK_VM_INSTANCE_TYPE`, `OPENSTACK_VM_NAME`, `OPENSTACK_VM_SECURITY_GROUP`, `PROCESS_GROUP_AZURE_HOST_NAME`, `PROCESS_GROUP_AZURE_SITE_NAME`, `PROCESS_GROUP_CUSTOM_METADATA`, `PROCESS_GROUP_DETECTED_NAME`, `PROCESS_GROUP_ID`, `PROCESS_GROUP_LISTEN_PORT`, `PROCESS_GROUP_NAME`, `PROCESS_GROUP_PREDEFINED_METADATA`, `PROCESS_GROUP_TAGS`, `PROCESS_GROUP_TECHNOLOGY`, `PROCESS_GROUP_TECHNOLOGY_EDITION`, `PROCESS_GROUP_TECHNOLOGY_VERSION`, `QUEUE_NAME`, `QUEUE_TECHNOLOGY`, `QUEUE_VENDOR`, `SERVICE_AKKA_ACTOR_SYSTEM`, `SERVICE_CTG_SERVICE_NAME`, `SERVICE_DATABASE_HOST_NAME`, `SERVICE_DATABASE_NAME`, `SERVICE_DATABASE_TOPOLOGY`, `SERVICE_DATABASE_VENDOR`, `SERVICE_DETECTED_NAME`, `SERVICE_ESB_APPLICATION_NAME`, `SERVICE_IBM_CTG_GATEWAY_URL`, `SERVICE_MESSAGING_LISTENER_CLASS_NAME`, `SERVICE_NAME`, `SERVICE_PORT`, `SERVICE_PUBLIC_DOMAIN_NAME`, `SERVICE_REMOTE_ENDPOINT`, `SERVICE_REMOTE_SERVICE_NAME`, `SERVICE_TAGS`, `SERVICE_TECHNOLOGY`, `SERVICE_TECHNOLOGY_EDITION`, `SERVICE_TECHNOLOGY_VERSION`, `SERVICE_TOPOLOGY`, `SERVICE_TYPE`, `SERVICE_WEB_APPLICATION_ID`, `SERVICE_WEB_CONTEXT_ROOT`, `SERVICE_WEB_SERVER_ENDPOINT`, `SERVICE_WEB_SERVER_NAME`, `SERVICE_WEB_SERVICE_NAME`, `SERVICE_WEB_SERVICE_NAMESPACE`, `VMWARE_DATACENTER_NAME`, `VMWARE_VM_NAME`, `WEB_APPLICATION_NAME`, `WEB_APPLICATION_NAME_PATTERN`, `WEB_APPLICATION_TAGS`, `WEB_APPLICATION_TYPE`\n"
+                    "description": "Property. Possible values: `APPMON_SERVER_NAME`, `APPMON_SYSTEM_PROFILE_NAME`, `AWS_ACCOUNT_ID`, `AWS_ACCOUNT_NAME`, `AWS_APPLICATION_LOAD_BALANCER_NAME`, `AWS_APPLICATION_LOAD_BALANCER_TAGS`, `AWS_AUTO_SCALING_GROUP_NAME`, `AWS_AUTO_SCALING_GROUP_TAGS`, `AWS_AVAILABILITY_ZONE_NAME`, `AWS_CLASSIC_LOAD_BALANCER_FRONTEND_PORTS`, `AWS_CLASSIC_LOAD_BALANCER_NAME`, `AWS_CLASSIC_LOAD_BALANCER_TAGS`, `AWS_NETWORK_LOAD_BALANCER_NAME`, `AWS_NETWORK_LOAD_BALANCER_TAGS`, `AWS_RELATIONAL_DATABASE_SERVICE_DB_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_ENDPOINT`, `AWS_RELATIONAL_DATABASE_SERVICE_ENGINE`, `AWS_RELATIONAL_DATABASE_SERVICE_INSTANCE_CLASS`, `AWS_RELATIONAL_DATABASE_SERVICE_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_PORT`, `AWS_RELATIONAL_DATABASE_SERVICE_TAGS`, `AZURE_ENTITY_NAME`, `AZURE_ENTITY_TAGS`, `AZURE_MGMT_GROUP_NAME`, `AZURE_MGMT_GROUP_UUID`, `AZURE_REGION_NAME`, `AZURE_SCALE_SET_NAME`, `AZURE_SUBSCRIPTION_NAME`, `AZURE_SUBSCRIPTION_UUID`, `AZURE_TENANT_NAME`, `AZURE_TENANT_UUID`, `AZURE_VM_NAME`, `BROWSER_MONITOR_NAME`, `BROWSER_MONITOR_TAGS`, `CLOUD_APPLICATION_LABELS`, `CLOUD_APPLICATION_NAME`, `CLOUD_APPLICATION_NAMESPACE_LABELS`, `CLOUD_APPLICATION_NAMESPACE_NAME`, `CLOUD_FOUNDRY_FOUNDATION_NAME`, `CLOUD_FOUNDRY_ORG_NAME`, `CUSTOM_APPLICATION_NAME`, `CUSTOM_APPLICATION_PLATFORM`, `CUSTOM_APPLICATION_TAGS`, `CUSTOM_APPLICATION_TYPE`, `CUSTOM_DEVICE_DNS_ADDRESS`, `CUSTOM_DEVICE_GROUP_NAME`, `CUSTOM_DEVICE_GROUP_TAGS`, `CUSTOM_DEVICE_IP_ADDRESS`, `CUSTOM_DEVICE_METADATA`, `CUSTOM_DEVICE_NAME`, `CUSTOM_DEVICE_PORT`, `CUSTOM_DEVICE_TAGS`, `CUSTOM_DEVICE_TECHNOLOGY`, `DATA_CENTER_SERVICE_DECODER_TYPE`, `DATA_CENTER_SERVICE_IP_ADDRESS`, `DATA_CENTER_SERVICE_METADATA`, `DATA_CENTER_SERVICE_NAME`, `DATA_CENTER_SERVICE_PORT`, `DATA_CENTER_SERVICE_TAGS`, `DOCKER_CONTAINER_NAME`, `DOCKER_FULL_IMAGE_NAME`, `DOCKER_IMAGE_VERSION`, `EC2_INSTANCE_AMI_ID`, `EC2_INSTANCE_AWS_INSTANCE_TYPE`, `EC2_INSTANCE_AWS_SECURITY_GROUP`, `EC2_INSTANCE_BEANSTALK_ENV_NAME`, `EC2_INSTANCE_ID`, `EC2_INSTANCE_NAME`, `EC2_INSTANCE_PRIVATE_HOST_NAME`, `EC2_INSTANCE_PUBLIC_HOST_NAME`, `EC2_INSTANCE_TAGS`, `ENTERPRISE_APPLICATION_DECODER_TYPE`, `ENTERPRISE_APPLICATION_IP_ADDRESS`, `ENTERPRISE_APPLICATION_METADATA`, `ENTERPRISE_APPLICATION_NAME`, `ENTERPRISE_APPLICATION_PORT`, `ENTERPRISE_APPLICATION_TAGS`, `ESXI_HOST_CLUSTER_NAME`, `ESXI_HOST_HARDWARE_MODEL`, `ESXI_HOST_HARDWARE_VENDOR`, `ESXI_HOST_NAME`, `ESXI_HOST_PRODUCT_NAME`, `ESXI_HOST_PRODUCT_VERSION`, `ESXI_HOST_TAGS`, `EXTERNAL_MONITOR_ENGINE_DESCRIPTION`, `EXTERNAL_MONITOR_ENGINE_NAME`, `EXTERNAL_MONITOR_ENGINE_TYPE`, `EXTERNAL_MONITOR_NAME`, `EXTERNAL_MONITOR_TAGS`, `GEOLOCATION_SITE_NAME`, `GOOGLE_CLOUD_PLATFORM_ZONE_NAME`, `GOOGLE_COMPUTE_INSTANCE_ID`, `GOOGLE_COMPUTE_INSTANCE_MACHINE_TYPE`, `GOOGLE_COMPUTE_INSTANCE_NAME`, `GOOGLE_COMPUTE_INSTANCE_PROJECT`, `GOOGLE_COMPUTE_INSTANCE_PROJECT_ID`, `GOOGLE_COMPUTE_INSTANCE_PUBLIC_IP_ADDRESSES`, `GROUP_RESOURCE_ATTRIBUTES`, `HOST_AIX_LOGICAL_CPU_COUNT`, `HOST_AIX_SIMULTANEOUS_THREADS`, `HOST_AIX_VIRTUAL_CPU_COUNT`, `HOST_ARCHITECTURE`, `HOST_AWS_NAME_TAG`, `HOST_AZURE_COMPUTE_MODE`, `HOST_AZURE_SKU`, `HOST_AZURE_WEB_APPLICATION_HOST_NAMES`, `HOST_AZURE_WEB_APPLICATION_SITE_NAMES`, `HOST_BITNESS`, `HOST_BOSH_AVAILABILITY_ZONE`, `HOST_BOSH_DEPLOYMENT_ID`, `HOST_BOSH_INSTANCE_ID`, `HOST_BOSH_INSTANCE_NAME`, `HOST_BOSH_NAME`, `HOST_BOSH_STEMCELL_VERSION`, `HOST_CLOUD_TYPE`, `HOST_CPU_CORES`, `HOST_CUSTOM_METADATA`, `HOST_DETECTED_NAME`, `HOST_GROUP_ID`, `HOST_GROUP_NAME`, `HOST_HYPERVISOR_TYPE`, `HOST_IP_ADDRESS`, `HOST_KUBERNETES_LABELS`, `HOST_LOGICAL_CPU_CORES`, `HOST_NAME`, `HOST_ONEAGENT_CUSTOM_HOST_NAME`, `HOST_OS_TYPE`, `HOST_OS_VERSION`, `HOST_PAAS_MEMORY_LIMIT`, `HOST_PAAS_TYPE`, `HOST_TAGS`, `HOST_TECHNOLOGY`, `HTTP_MONITOR_NAME`, `HTTP_MONITOR_TAGS`, `KUBERNETES_CLUSTER_NAME`, `KUBERNETES_NODE_NAME`, `KUBERNETES_SERVICE_NAME`, `MOBILE_APPLICATION_NAME`, `MOBILE_APPLICATION_PLATFORM`, `MOBILE_APPLICATION_TAGS`, `NAME_OF_COMPUTE_NODE`, `NETWORK_AVAILABILITY_MONITOR_NAME`, `NETWORK_AVAILABILITY_MONITOR_TAGS`, `OPENSTACK_ACCOUNT_NAME`, `OPENSTACK_ACCOUNT_PROJECT_NAME`, `OPENSTACK_AVAILABILITY_ZONE_NAME`, `OPENSTACK_PROJECT_NAME`, `OPENSTACK_REGION_NAME`, `OPENSTACK_VM_INSTANCE_TYPE`, `OPENSTACK_VM_NAME`, `OPENSTACK_VM_SECURITY_GROUP`, `PROCESS_GROUP_AZURE_HOST_NAME`, `PROCESS_GROUP_AZURE_SITE_NAME`, `PROCESS_GROUP_CUSTOM_METADATA`, `PROCESS_GROUP_DETECTED_NAME`, `PROCESS_GROUP_ID`, `PROCESS_GROUP_LISTEN_PORT`, `PROCESS_GROUP_NAME`, `PROCESS_GROUP_PREDEFINED_METADATA`, `PROCESS_GROUP_TAGS`, `PROCESS_GROUP_TECHNOLOGY`, `PROCESS_GROUP_TECHNOLOGY_EDITION`, `PROCESS_GROUP_TECHNOLOGY_VERSION`, `QUEUE_NAME`, `QUEUE_TECHNOLOGY`, `QUEUE_VENDOR`, `RESOURCE_ATTRIBUTES`, `SERVICE_AKKA_ACTOR_SYSTEM`, `SERVICE_CTG_SERVICE_NAME`, `SERVICE_DATABASE_HOST_NAME`, `SERVICE_DATABASE_NAME`, `SERVICE_DATABASE_TOPOLOGY`, `SERVICE_DATABASE_VENDOR`, `SERVICE_DETECTED_NAME`, `SERVICE_ESB_APPLICATION_NAME`, `SERVICE_IBM_CTG_GATEWAY_URL`, `SERVICE_MESSAGING_LISTENER_CLASS_NAME`, `SERVICE_NAME`, `SERVICE_PORT`, `SERVICE_PUBLIC_DOMAIN_NAME`, `SERVICE_REMOTE_ENDPOINT`, `SERVICE_REMOTE_SERVICE_NAME`, `SERVICE_TAGS`, `SERVICE_TECHNOLOGY`, `SERVICE_TECHNOLOGY_EDITION`, `SERVICE_TECHNOLOGY_VERSION`, `SERVICE_TOPOLOGY`, `SERVICE_TYPE`, `SERVICE_WEB_APPLICATION_ID`, `SERVICE_WEB_CONTEXT_ROOT`, `SERVICE_WEB_SERVER_ENDPOINT`, `SERVICE_WEB_SERVER_NAME`, `SERVICE_WEB_SERVICE_NAME`, `SERVICE_WEB_SERVICE_NAMESPACE`, `VMWARE_DATACENTER_NAME`, `VMWARE_VM_NAME`, `WEB_APPLICATION_NAME`, `WEB_APPLICATION_NAME_PATTERN`, `WEB_APPLICATION_TAGS`, `WEB_APPLICATION_TYPE`\n"
                 },
                 "operator": {
                     "type": "string",
-                    "description": "Possible Values: `BEGINS_WITH`, `CONTAINS`, `ENDS_WITH`, `EQUALS`, `EXISTS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL`, `IS_IP_IN_RANGE`, `LOWER_THAN`, `LOWER_THAN_OR_EQUAL`, `NOT_BEGINS_WITH`, `NOT_CONTAINS`, `NOT_ENDS_WITH`, `NOT_EQUALS`, `NOT_EXISTS`, `NOT_GREATER_THAN`, `NOT_GREATER_THAN_OR_EQUAL`, `NOT_IS_IP_IN_RANGE`, `NOT_LOWER_THAN`, `NOT_LOWER_THAN_OR_EQUAL`, `NOT_REGEX_MATCHES`, `NOT_TAG_KEY_EQUALS`, `REGEX_MATCHES`, `TAG_KEY_EQUALS`\n"
+                    "description": "Possible values: `BEGINS_WITH`, `CONTAINS`, `ENDS_WITH`, `EQUALS`, `EXISTS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL`, `IS_IP_IN_RANGE`, `LOWER_THAN`, `LOWER_THAN_OR_EQUAL`, `NOT_BEGINS_WITH`, `NOT_CONTAINS`, `NOT_ENDS_WITH`, `NOT_EQUALS`, `NOT_EXISTS`, `NOT_GREATER_THAN`, `NOT_GREATER_THAN_OR_EQUAL`, `NOT_IS_IP_IN_RANGE`, `NOT_LOWER_THAN`, `NOT_LOWER_THAN_OR_EQUAL`, `NOT_REGEX_MATCHES`, `NOT_TAG_KEY_EQUALS`, `REGEX_MATCHES`, `TAG_KEY_EQUALS`\n"
                 },
                 "stringValue": {
                     "type": "string",
@@ -4859,7 +4863,7 @@
             "properties": {
                 "attributeRule": {
                     "$ref": "#/types/dynatrace:index/AutotagV2RulesRuleAttributeRule:AutotagV2RulesRuleAttributeRule",
-                    "description": "no documentation available\n"
+                    "description": "No documentation available\n"
                 },
                 "enabled": {
                     "type": "boolean",
@@ -4871,15 +4875,15 @@
                 },
                 "type": {
                     "type": "string",
-                    "description": "Possible Values: `ME`, `SELECTOR`\n"
+                    "description": "Rule type. Possible values: `ME`, `SELECTOR`\n"
                 },
                 "valueFormat": {
                     "type": "string",
-                    "description": "Optional tag value\n"
+                    "description": "Type '{' for placeholder suggestions.\n"
                 },
                 "valueNormalization": {
                     "type": "string",
-                    "description": "Possible Values: `Leave text as-is`, `To lower case`, `To upper case`\n"
+                    "description": "Value Normalization. Possible values: `Leave text as-is`, `To lower case`, `To upper case`\n"
                 }
             },
             "type": "object",
@@ -4901,11 +4905,11 @@
                 },
                 "conditions": {
                     "$ref": "#/types/dynatrace:index/AutotagV2RulesRuleAttributeRuleConditions:AutotagV2RulesRuleAttributeRuleConditions",
-                    "description": "no documentation available\n"
+                    "description": "No documentation available\n"
                 },
                 "entityType": {
                     "type": "string",
-                    "description": "Possible Values: `APPLICATION`, `AWS_APPLICATION_LOAD_BALANCER`, `AWS_CLASSIC_LOAD_BALANCER`, `AWS_NETWORK_LOAD_BALANCER`, `AWS_RELATIONAL_DATABASE_SERVICE`, `AZURE`, `CUSTOM_APPLICATION`, `CUSTOM_DEVICE`, `DCRUM_APPLICATION`, `ESXI_HOST`, `EXTERNAL_SYNTHETIC_TEST`, `HOST`, `HTTP_CHECK`, `MOBILE_APPLICATION`, `PROCESS_GROUP`, `SERVICE`, `SYNTHETIC_TEST`\n"
+                    "description": "Rule applies to. Possible values: `APPLICATION`, `AWS_APPLICATION_LOAD_BALANCER`, `AWS_CLASSIC_LOAD_BALANCER`, `AWS_NETWORK_LOAD_BALANCER`, `AWS_RELATIONAL_DATABASE_SERVICE`, `AZURE`, `CUSTOM_APPLICATION`, `CUSTOM_DEVICE`, `DCRUM_APPLICATION`, `ESXI_HOST`, `EXTERNAL_SYNTHETIC_TEST`, `HOST`, `HTTP_CHECK`, `MOBILE_APPLICATION`, `MULTIPROTOCOL_MONITOR`, `PROCESS_GROUP`, `SERVICE`, `SYNTHETIC_TEST`\n"
                 },
                 "hostToPgpropagation": {
                     "type": "boolean",
@@ -4976,11 +4980,11 @@
                 },
                 "key": {
                     "type": "string",
-                    "description": "Possible Values: `APPMON_SERVER_NAME`, `APPMON_SYSTEM_PROFILE_NAME`, `AWS_ACCOUNT_ID`, `AWS_ACCOUNT_NAME`, `AWS_APPLICATION_LOAD_BALANCER_NAME`, `AWS_APPLICATION_LOAD_BALANCER_TAGS`, `AWS_AUTO_SCALING_GROUP_NAME`, `AWS_AUTO_SCALING_GROUP_TAGS`, `AWS_AVAILABILITY_ZONE_NAME`, `AWS_CLASSIC_LOAD_BALANCER_FRONTEND_PORTS`, `AWS_CLASSIC_LOAD_BALANCER_NAME`, `AWS_CLASSIC_LOAD_BALANCER_TAGS`, `AWS_NETWORK_LOAD_BALANCER_NAME`, `AWS_NETWORK_LOAD_BALANCER_TAGS`, `AWS_RELATIONAL_DATABASE_SERVICE_DB_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_ENDPOINT`, `AWS_RELATIONAL_DATABASE_SERVICE_ENGINE`, `AWS_RELATIONAL_DATABASE_SERVICE_INSTANCE_CLASS`, `AWS_RELATIONAL_DATABASE_SERVICE_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_PORT`, `AWS_RELATIONAL_DATABASE_SERVICE_TAGS`, `AZURE_ENTITY_NAME`, `AZURE_ENTITY_TAGS`, `AZURE_MGMT_GROUP_NAME`, `AZURE_MGMT_GROUP_UUID`, `AZURE_REGION_NAME`, `AZURE_SCALE_SET_NAME`, `AZURE_SUBSCRIPTION_NAME`, `AZURE_SUBSCRIPTION_UUID`, `AZURE_TENANT_NAME`, `AZURE_TENANT_UUID`, `AZURE_VM_NAME`, `BROWSER_MONITOR_NAME`, `BROWSER_MONITOR_TAGS`, `CLOUD_APPLICATION_LABELS`, `CLOUD_APPLICATION_NAME`, `CLOUD_APPLICATION_NAMESPACE_LABELS`, `CLOUD_APPLICATION_NAMESPACE_NAME`, `CLOUD_FOUNDRY_FOUNDATION_NAME`, `CLOUD_FOUNDRY_ORG_NAME`, `CUSTOM_APPLICATION_NAME`, `CUSTOM_APPLICATION_PLATFORM`, `CUSTOM_APPLICATION_TAGS`, `CUSTOM_APPLICATION_TYPE`, `CUSTOM_DEVICE_DNS_ADDRESS`, `CUSTOM_DEVICE_GROUP_NAME`, `CUSTOM_DEVICE_GROUP_TAGS`, `CUSTOM_DEVICE_IP_ADDRESS`, `CUSTOM_DEVICE_METADATA`, `CUSTOM_DEVICE_NAME`, `CUSTOM_DEVICE_PORT`, `CUSTOM_DEVICE_TAGS`, `CUSTOM_DEVICE_TECHNOLOGY`, `DATA_CENTER_SERVICE_DECODER_TYPE`, `DATA_CENTER_SERVICE_IP_ADDRESS`, `DATA_CENTER_SERVICE_METADATA`, `DATA_CENTER_SERVICE_NAME`, `DATA_CENTER_SERVICE_PORT`, `DATA_CENTER_SERVICE_TAGS`, `DOCKER_CONTAINER_NAME`, `DOCKER_FULL_IMAGE_NAME`, `DOCKER_IMAGE_VERSION`, `EC2_INSTANCE_AMI_ID`, `EC2_INSTANCE_AWS_INSTANCE_TYPE`, `EC2_INSTANCE_AWS_SECURITY_GROUP`, `EC2_INSTANCE_BEANSTALK_ENV_NAME`, `EC2_INSTANCE_ID`, `EC2_INSTANCE_NAME`, `EC2_INSTANCE_PRIVATE_HOST_NAME`, `EC2_INSTANCE_PUBLIC_HOST_NAME`, `EC2_INSTANCE_TAGS`, `ENTERPRISE_APPLICATION_DECODER_TYPE`, `ENTERPRISE_APPLICATION_IP_ADDRESS`, `ENTERPRISE_APPLICATION_METADATA`, `ENTERPRISE_APPLICATION_NAME`, `ENTERPRISE_APPLICATION_PORT`, `ENTERPRISE_APPLICATION_TAGS`, `ESXI_HOST_CLUSTER_NAME`, `ESXI_HOST_HARDWARE_MODEL`, `ESXI_HOST_HARDWARE_VENDOR`, `ESXI_HOST_NAME`, `ESXI_HOST_PRODUCT_NAME`, `ESXI_HOST_PRODUCT_VERSION`, `ESXI_HOST_TAGS`, `EXTERNAL_MONITOR_ENGINE_DESCRIPTION`, `EXTERNAL_MONITOR_ENGINE_NAME`, `EXTERNAL_MONITOR_ENGINE_TYPE`, `EXTERNAL_MONITOR_NAME`, `EXTERNAL_MONITOR_TAGS`, `GEOLOCATION_SITE_NAME`, `GOOGLE_CLOUD_PLATFORM_ZONE_NAME`, `GOOGLE_COMPUTE_INSTANCE_ID`, `GOOGLE_COMPUTE_INSTANCE_MACHINE_TYPE`, `GOOGLE_COMPUTE_INSTANCE_NAME`, `GOOGLE_COMPUTE_INSTANCE_PROJECT`, `GOOGLE_COMPUTE_INSTANCE_PROJECT_ID`, `GOOGLE_COMPUTE_INSTANCE_PUBLIC_IP_ADDRESSES`, `HOST_AIX_LOGICAL_CPU_COUNT`, `HOST_AIX_SIMULTANEOUS_THREADS`, `HOST_AIX_VIRTUAL_CPU_COUNT`, `HOST_ARCHITECTURE`, `HOST_AWS_NAME_TAG`, `HOST_AZURE_COMPUTE_MODE`, `HOST_AZURE_SKU`, `HOST_AZURE_WEB_APPLICATION_HOST_NAMES`, `HOST_AZURE_WEB_APPLICATION_SITE_NAMES`, `HOST_BITNESS`, `HOST_BOSH_AVAILABILITY_ZONE`, `HOST_BOSH_DEPLOYMENT_ID`, `HOST_BOSH_INSTANCE_ID`, `HOST_BOSH_INSTANCE_NAME`, `HOST_BOSH_NAME`, `HOST_BOSH_STEMCELL_VERSION`, `HOST_CLOUD_TYPE`, `HOST_CPU_CORES`, `HOST_CUSTOM_METADATA`, `HOST_DETECTED_NAME`, `HOST_GROUP_ID`, `HOST_GROUP_NAME`, `HOST_HYPERVISOR_TYPE`, `HOST_IP_ADDRESS`, `HOST_KUBERNETES_LABELS`, `HOST_LOGICAL_CPU_CORES`, `HOST_NAME`, `HOST_ONEAGENT_CUSTOM_HOST_NAME`, `HOST_OS_TYPE`, `HOST_OS_VERSION`, `HOST_PAAS_MEMORY_LIMIT`, `HOST_PAAS_TYPE`, `HOST_TAGS`, `HOST_TECHNOLOGY`, `HTTP_MONITOR_NAME`, `HTTP_MONITOR_TAGS`, `KUBERNETES_CLUSTER_NAME`, `KUBERNETES_NODE_NAME`, `KUBERNETES_SERVICE_NAME`, `MOBILE_APPLICATION_NAME`, `MOBILE_APPLICATION_PLATFORM`, `MOBILE_APPLICATION_TAGS`, `NAME_OF_COMPUTE_NODE`, `OPENSTACK_ACCOUNT_NAME`, `OPENSTACK_ACCOUNT_PROJECT_NAME`, `OPENSTACK_AVAILABILITY_ZONE_NAME`, `OPENSTACK_PROJECT_NAME`, `OPENSTACK_REGION_NAME`, `OPENSTACK_VM_INSTANCE_TYPE`, `OPENSTACK_VM_NAME`, `OPENSTACK_VM_SECURITY_GROUP`, `PROCESS_GROUP_AZURE_HOST_NAME`, `PROCESS_GROUP_AZURE_SITE_NAME`, `PROCESS_GROUP_CUSTOM_METADATA`, `PROCESS_GROUP_DETECTED_NAME`, `PROCESS_GROUP_ID`, `PROCESS_GROUP_LISTEN_PORT`, `PROCESS_GROUP_NAME`, `PROCESS_GROUP_PREDEFINED_METADATA`, `PROCESS_GROUP_TAGS`, `PROCESS_GROUP_TECHNOLOGY`, `PROCESS_GROUP_TECHNOLOGY_EDITION`, `PROCESS_GROUP_TECHNOLOGY_VERSION`, `QUEUE_NAME`, `QUEUE_TECHNOLOGY`, `QUEUE_VENDOR`, `SERVICE_AKKA_ACTOR_SYSTEM`, `SERVICE_CTG_SERVICE_NAME`, `SERVICE_DATABASE_HOST_NAME`, `SERVICE_DATABASE_NAME`, `SERVICE_DATABASE_TOPOLOGY`, `SERVICE_DATABASE_VENDOR`, `SERVICE_DETECTED_NAME`, `SERVICE_ESB_APPLICATION_NAME`, `SERVICE_IBM_CTG_GATEWAY_URL`, `SERVICE_MESSAGING_LISTENER_CLASS_NAME`, `SERVICE_NAME`, `SERVICE_PORT`, `SERVICE_PUBLIC_DOMAIN_NAME`, `SERVICE_REMOTE_ENDPOINT`, `SERVICE_REMOTE_SERVICE_NAME`, `SERVICE_TAGS`, `SERVICE_TECHNOLOGY`, `SERVICE_TECHNOLOGY_EDITION`, `SERVICE_TECHNOLOGY_VERSION`, `SERVICE_TOPOLOGY`, `SERVICE_TYPE`, `SERVICE_WEB_APPLICATION_ID`, `SERVICE_WEB_CONTEXT_ROOT`, `SERVICE_WEB_SERVER_ENDPOINT`, `SERVICE_WEB_SERVER_NAME`, `SERVICE_WEB_SERVICE_NAME`, `SERVICE_WEB_SERVICE_NAMESPACE`, `VMWARE_DATACENTER_NAME`, `VMWARE_VM_NAME`, `WEB_APPLICATION_NAME`, `WEB_APPLICATION_NAME_PATTERN`, `WEB_APPLICATION_TAGS`, `WEB_APPLICATION_TYPE`\n"
+                    "description": "Property. Possible values: `APPMON_SERVER_NAME`, `APPMON_SYSTEM_PROFILE_NAME`, `AWS_ACCOUNT_ID`, `AWS_ACCOUNT_NAME`, `AWS_APPLICATION_LOAD_BALANCER_NAME`, `AWS_APPLICATION_LOAD_BALANCER_TAGS`, `AWS_AUTO_SCALING_GROUP_NAME`, `AWS_AUTO_SCALING_GROUP_TAGS`, `AWS_AVAILABILITY_ZONE_NAME`, `AWS_CLASSIC_LOAD_BALANCER_FRONTEND_PORTS`, `AWS_CLASSIC_LOAD_BALANCER_NAME`, `AWS_CLASSIC_LOAD_BALANCER_TAGS`, `AWS_NETWORK_LOAD_BALANCER_NAME`, `AWS_NETWORK_LOAD_BALANCER_TAGS`, `AWS_RELATIONAL_DATABASE_SERVICE_DB_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_ENDPOINT`, `AWS_RELATIONAL_DATABASE_SERVICE_ENGINE`, `AWS_RELATIONAL_DATABASE_SERVICE_INSTANCE_CLASS`, `AWS_RELATIONAL_DATABASE_SERVICE_NAME`, `AWS_RELATIONAL_DATABASE_SERVICE_PORT`, `AWS_RELATIONAL_DATABASE_SERVICE_TAGS`, `AZURE_ENTITY_NAME`, `AZURE_ENTITY_TAGS`, `AZURE_MGMT_GROUP_NAME`, `AZURE_MGMT_GROUP_UUID`, `AZURE_REGION_NAME`, `AZURE_SCALE_SET_NAME`, `AZURE_SUBSCRIPTION_NAME`, `AZURE_SUBSCRIPTION_UUID`, `AZURE_TENANT_NAME`, `AZURE_TENANT_UUID`, `AZURE_VM_NAME`, `BROWSER_MONITOR_NAME`, `BROWSER_MONITOR_TAGS`, `CLOUD_APPLICATION_LABELS`, `CLOUD_APPLICATION_NAME`, `CLOUD_APPLICATION_NAMESPACE_LABELS`, `CLOUD_APPLICATION_NAMESPACE_NAME`, `CLOUD_FOUNDRY_FOUNDATION_NAME`, `CLOUD_FOUNDRY_ORG_NAME`, `CUSTOM_APPLICATION_NAME`, `CUSTOM_APPLICATION_PLATFORM`, `CUSTOM_APPLICATION_TAGS`, `CUSTOM_APPLICATION_TYPE`, `CUSTOM_DEVICE_DNS_ADDRESS`, `CUSTOM_DEVICE_GROUP_NAME`, `CUSTOM_DEVICE_GROUP_TAGS`, `CUSTOM_DEVICE_IP_ADDRESS`, `CUSTOM_DEVICE_METADATA`, `CUSTOM_DEVICE_NAME`, `CUSTOM_DEVICE_PORT`, `CUSTOM_DEVICE_TAGS`, `CUSTOM_DEVICE_TECHNOLOGY`, `DATA_CENTER_SERVICE_DECODER_TYPE`, `DATA_CENTER_SERVICE_IP_ADDRESS`, `DATA_CENTER_SERVICE_METADATA`, `DATA_CENTER_SERVICE_NAME`, `DATA_CENTER_SERVICE_PORT`, `DATA_CENTER_SERVICE_TAGS`, `DOCKER_CONTAINER_NAME`, `DOCKER_FULL_IMAGE_NAME`, `DOCKER_IMAGE_VERSION`, `EC2_INSTANCE_AMI_ID`, `EC2_INSTANCE_AWS_INSTANCE_TYPE`, `EC2_INSTANCE_AWS_SECURITY_GROUP`, `EC2_INSTANCE_BEANSTALK_ENV_NAME`, `EC2_INSTANCE_ID`, `EC2_INSTANCE_NAME`, `EC2_INSTANCE_PRIVATE_HOST_NAME`, `EC2_INSTANCE_PUBLIC_HOST_NAME`, `EC2_INSTANCE_TAGS`, `ENTERPRISE_APPLICATION_DECODER_TYPE`, `ENTERPRISE_APPLICATION_IP_ADDRESS`, `ENTERPRISE_APPLICATION_METADATA`, `ENTERPRISE_APPLICATION_NAME`, `ENTERPRISE_APPLICATION_PORT`, `ENTERPRISE_APPLICATION_TAGS`, `ESXI_HOST_CLUSTER_NAME`, `ESXI_HOST_HARDWARE_MODEL`, `ESXI_HOST_HARDWARE_VENDOR`, `ESXI_HOST_NAME`, `ESXI_HOST_PRODUCT_NAME`, `ESXI_HOST_PRODUCT_VERSION`, `ESXI_HOST_TAGS`, `EXTERNAL_MONITOR_ENGINE_DESCRIPTION`, `EXTERNAL_MONITOR_ENGINE_NAME`, `EXTERNAL_MONITOR_ENGINE_TYPE`, `EXTERNAL_MONITOR_NAME`, `EXTERNAL_MONITOR_TAGS`, `GEOLOCATION_SITE_NAME`, `GOOGLE_CLOUD_PLATFORM_ZONE_NAME`, `GOOGLE_COMPUTE_INSTANCE_ID`, `GOOGLE_COMPUTE_INSTANCE_MACHINE_TYPE`, `GOOGLE_COMPUTE_INSTANCE_NAME`, `GOOGLE_COMPUTE_INSTANCE_PROJECT`, `GOOGLE_COMPUTE_INSTANCE_PROJECT_ID`, `GOOGLE_COMPUTE_INSTANCE_PUBLIC_IP_ADDRESSES`, `GROUP_RESOURCE_ATTRIBUTES`, `HOST_AIX_LOGICAL_CPU_COUNT`, `HOST_AIX_SIMULTANEOUS_THREADS`, `HOST_AIX_VIRTUAL_CPU_COUNT`, `HOST_ARCHITECTURE`, `HOST_AWS_NAME_TAG`, `HOST_AZURE_COMPUTE_MODE`, `HOST_AZURE_SKU`, `HOST_AZURE_WEB_APPLICATION_HOST_NAMES`, `HOST_AZURE_WEB_APPLICATION_SITE_NAMES`, `HOST_BITNESS`, `HOST_BOSH_AVAILABILITY_ZONE`, `HOST_BOSH_DEPLOYMENT_ID`, `HOST_BOSH_INSTANCE_ID`, `HOST_BOSH_INSTANCE_NAME`, `HOST_BOSH_NAME`, `HOST_BOSH_STEMCELL_VERSION`, `HOST_CLOUD_TYPE`, `HOST_CPU_CORES`, `HOST_CUSTOM_METADATA`, `HOST_DETECTED_NAME`, `HOST_GROUP_ID`, `HOST_GROUP_NAME`, `HOST_HYPERVISOR_TYPE`, `HOST_IP_ADDRESS`, `HOST_KUBERNETES_LABELS`, `HOST_LOGICAL_CPU_CORES`, `HOST_NAME`, `HOST_ONEAGENT_CUSTOM_HOST_NAME`, `HOST_OS_TYPE`, `HOST_OS_VERSION`, `HOST_PAAS_MEMORY_LIMIT`, `HOST_PAAS_TYPE`, `HOST_TAGS`, `HOST_TECHNOLOGY`, `HTTP_MONITOR_NAME`, `HTTP_MONITOR_TAGS`, `KUBERNETES_CLUSTER_NAME`, `KUBERNETES_NODE_NAME`, `KUBERNETES_SERVICE_NAME`, `MOBILE_APPLICATION_NAME`, `MOBILE_APPLICATION_PLATFORM`, `MOBILE_APPLICATION_TAGS`, `NAME_OF_COMPUTE_NODE`, `NETWORK_AVAILABILITY_MONITOR_NAME`, `NETWORK_AVAILABILITY_MONITOR_TAGS`, `OPENSTACK_ACCOUNT_NAME`, `OPENSTACK_ACCOUNT_PROJECT_NAME`, `OPENSTACK_AVAILABILITY_ZONE_NAME`, `OPENSTACK_PROJECT_NAME`, `OPENSTACK_REGION_NAME`, `OPENSTACK_VM_INSTANCE_TYPE`, `OPENSTACK_VM_NAME`, `OPENSTACK_VM_SECURITY_GROUP`, `PROCESS_GROUP_AZURE_HOST_NAME`, `PROCESS_GROUP_AZURE_SITE_NAME`, `PROCESS_GROUP_CUSTOM_METADATA`, `PROCESS_GROUP_DETECTED_NAME`, `PROCESS_GROUP_ID`, `PROCESS_GROUP_LISTEN_PORT`, `PROCESS_GROUP_NAME`, `PROCESS_GROUP_PREDEFINED_METADATA`, `PROCESS_GROUP_TAGS`, `PROCESS_GROUP_TECHNOLOGY`, `PROCESS_GROUP_TECHNOLOGY_EDITION`, `PROCESS_GROUP_TECHNOLOGY_VERSION`, `QUEUE_NAME`, `QUEUE_TECHNOLOGY`, `QUEUE_VENDOR`, `RESOURCE_ATTRIBUTES`, `SERVICE_AKKA_ACTOR_SYSTEM`, `SERVICE_CTG_SERVICE_NAME`, `SERVICE_DATABASE_HOST_NAME`, `SERVICE_DATABASE_NAME`, `SERVICE_DATABASE_TOPOLOGY`, `SERVICE_DATABASE_VENDOR`, `SERVICE_DETECTED_NAME`, `SERVICE_ESB_APPLICATION_NAME`, `SERVICE_IBM_CTG_GATEWAY_URL`, `SERVICE_MESSAGING_LISTENER_CLASS_NAME`, `SERVICE_NAME`, `SERVICE_PORT`, `SERVICE_PUBLIC_DOMAIN_NAME`, `SERVICE_REMOTE_ENDPOINT`, `SERVICE_REMOTE_SERVICE_NAME`, `SERVICE_TAGS`, `SERVICE_TECHNOLOGY`, `SERVICE_TECHNOLOGY_EDITION`, `SERVICE_TECHNOLOGY_VERSION`, `SERVICE_TOPOLOGY`, `SERVICE_TYPE`, `SERVICE_WEB_APPLICATION_ID`, `SERVICE_WEB_CONTEXT_ROOT`, `SERVICE_WEB_SERVER_ENDPOINT`, `SERVICE_WEB_SERVER_NAME`, `SERVICE_WEB_SERVICE_NAME`, `SERVICE_WEB_SERVICE_NAMESPACE`, `VMWARE_DATACENTER_NAME`, `VMWARE_VM_NAME`, `WEB_APPLICATION_NAME`, `WEB_APPLICATION_NAME_PATTERN`, `WEB_APPLICATION_TAGS`, `WEB_APPLICATION_TYPE`\n"
                 },
                 "operator": {
                     "type": "string",
-                    "description": "Possible Values: `BEGINS_WITH`, `CONTAINS`, `ENDS_WITH`, `EQUALS`, `EXISTS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL`, `IS_IP_IN_RANGE`, `LOWER_THAN`, `LOWER_THAN_OR_EQUAL`, `NOT_BEGINS_WITH`, `NOT_CONTAINS`, `NOT_ENDS_WITH`, `NOT_EQUALS`, `NOT_EXISTS`, `NOT_GREATER_THAN`, `NOT_GREATER_THAN_OR_EQUAL`, `NOT_IS_IP_IN_RANGE`, `NOT_LOWER_THAN`, `NOT_LOWER_THAN_OR_EQUAL`, `NOT_REGEX_MATCHES`, `NOT_TAG_KEY_EQUALS`, `REGEX_MATCHES`, `TAG_KEY_EQUALS`\n"
+                    "description": "Possible values: `BEGINS_WITH`, `CONTAINS`, `ENDS_WITH`, `EQUALS`, `EXISTS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL`, `IS_IP_IN_RANGE`, `LOWER_THAN`, `LOWER_THAN_OR_EQUAL`, `NOT_BEGINS_WITH`, `NOT_CONTAINS`, `NOT_ENDS_WITH`, `NOT_EQUALS`, `NOT_EXISTS`, `NOT_GREATER_THAN`, `NOT_GREATER_THAN_OR_EQUAL`, `NOT_IS_IP_IN_RANGE`, `NOT_LOWER_THAN`, `NOT_LOWER_THAN_OR_EQUAL`, `NOT_REGEX_MATCHES`, `NOT_TAG_KEY_EQUALS`, `REGEX_MATCHES`, `TAG_KEY_EQUALS`\n"
                 },
                 "stringValue": {
                     "type": "string",
@@ -14551,42 +14555,6 @@
             "type": "object",
             "required": [
                 "sourceType"
-            ]
-        },
-        "dynatrace:index/GrailMetricsAllowlistAllowRules:GrailMetricsAllowlistAllowRules": {
-            "properties": {
-                "allowRules": {
-                    "type": "array",
-                    "items": {
-                        "$ref": "#/types/dynatrace:index/GrailMetricsAllowlistAllowRulesAllowRule:GrailMetricsAllowlistAllowRulesAllowRule"
-                    }
-                }
-            },
-            "type": "object",
-            "required": [
-                "allowRules"
-            ]
-        },
-        "dynatrace:index/GrailMetricsAllowlistAllowRulesAllowRule:GrailMetricsAllowlistAllowRulesAllowRule": {
-            "properties": {
-                "enabled": {
-                    "type": "boolean",
-                    "description": "This setting is enabled (\u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e) or disabled (\u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e)\n"
-                },
-                "metricKey": {
-                    "type": "string",
-                    "description": "Metric key\n"
-                },
-                "pattern": {
-                    "type": "string",
-                    "description": "Possible Values: `CONTAINS`, `EQUALS`, `STARTSWITH`\n"
-                }
-            },
-            "type": "object",
-            "required": [
-                "enabled",
-                "metricKey",
-                "pattern"
             ]
         },
         "dynatrace:index/HostAnomaliesConnections:HostAnomaliesConnections": {
@@ -25197,7 +25165,7 @@
                 },
                 "source": {
                     "type": "string",
-                    "description": "The source of the tag, possible values: `AUTO`, `RULE_BASED` or `USER`\n"
+                    "description": "The source of the tag, possible values: `USER`\n"
                 },
                 "value": {
                     "type": "string",
@@ -372384,7 +372352,7 @@
                     "items": {
                         "$ref": "#/types/dynatrace:index/SegmentIncludesItem:SegmentIncludesItem"
                     },
-                    "description": "TODO: No documentation available\n"
+                    "description": "Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes\n"
                 }
             },
             "type": "object"
@@ -372396,11 +372364,11 @@
                     "items": {
                         "type": "string"
                     },
-                    "description": "[Experimental] The tables that the entity-filter will be applied to`\n"
+                    "description": "[Experimental] The tables that the entity-filter will be applied to\n"
                 },
                 "dataObject": {
                     "type": "string",
-                    "description": "The data object that the filter will be applied to. Use '*all*data_object' to apply it to all dataObjects\n"
+                    "description": "The data object that the filter will be applied to. Use '*all*data*object' to apply it to all dataObjects, or '*all_entities' to apply it to all entities\n"
                 },
                 "filter": {
                     "type": "string",
@@ -834298,6 +834266,258 @@
                 }
             }
         },
+        "dynatrace:index/getSegmentInclude:getSegmentInclude": {
+            "properties": {
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/types/dynatrace:index/getSegmentIncludeItem:getSegmentIncludeItem"
+                    },
+                    "description": "Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "items"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentIncludeItem:getSegmentIncludeItem": {
+            "properties": {
+                "applyTos": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "[Experimental] The tables that the entity-filter will be applied to\n"
+                },
+                "dataObject": {
+                    "type": "string",
+                    "description": "The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities\n"
+                },
+                "filter": {
+                    "type": "string",
+                    "description": "Data will be filtered by this value\n"
+                },
+                "relationships": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/types/dynatrace:index/getSegmentIncludeItemRelationship:getSegmentIncludeItemRelationship"
+                    },
+                    "description": "[Experimental] The relationship of an include which has to be be specified when the data object is an entity view\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "applyTos",
+                "dataObject",
+                "filter",
+                "relationships"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentIncludeItemRelationship:getSegmentIncludeItemRelationship": {
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "description": "Name of the relationship\n"
+                },
+                "target": {
+                    "type": "string",
+                    "description": "Target of the relationship\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "name",
+                "target"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentVariable:getSegmentVariable": {
+            "properties": {
+                "type": {
+                    "type": "string",
+                    "description": "Type of the variable\n"
+                },
+                "value": {
+                    "type": "string",
+                    "description": "Value of the variable\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "type",
+                "value"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentsItem:getSegmentsItem": {
+            "properties": {
+                "description": {
+                    "type": "string",
+                    "description": "Description of the filter-segment\n"
+                },
+                "id": {
+                    "type": "string",
+                    "description": "The unique identifier of the segment.\n"
+                },
+                "includes": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/types/dynatrace:index/getSegmentsItemInclude:getSegmentsItemInclude"
+                    },
+                    "description": "List of includes of the filter-segment\n"
+                },
+                "isPublic": {
+                    "type": "boolean",
+                    "description": "Indicates if the filter-segment is publicly accessible within the tenant\n"
+                },
+                "name": {
+                    "type": "string",
+                    "description": "Name of the filter-segment\n"
+                },
+                "variables": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/types/dynatrace:index/getSegmentsItemVariable:getSegmentsItemVariable"
+                    },
+                    "description": "Variables of the filter-segment\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "description",
+                "id",
+                "includes",
+                "isPublic",
+                "name",
+                "variables"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentsItemInclude:getSegmentsItemInclude": {
+            "properties": {
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/types/dynatrace:index/getSegmentsItemIncludeItem:getSegmentsItemIncludeItem"
+                    },
+                    "description": "Data to include in the segment. To include entities, prefer `_all_entities` with `dt.smartscape.*` fields over legacy `dt.entity.*` attributes\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "items"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentsItemIncludeItem:getSegmentsItemIncludeItem": {
+            "properties": {
+                "applyTos": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "[Experimental] The tables that the entity-filter will be applied to\n"
+                },
+                "dataObject": {
+                    "type": "string",
+                    "description": "The data object that the filter will be applied to. Use '_all_data_object' to apply it to all dataObjects, or '_all_entities' to apply it to all entities\n"
+                },
+                "filter": {
+                    "type": "string",
+                    "description": "Data will be filtered by this value\n"
+                },
+                "relationships": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/types/dynatrace:index/getSegmentsItemIncludeItemRelationship:getSegmentsItemIncludeItemRelationship"
+                    },
+                    "description": "[Experimental] The relationship of an include which has to be be specified when the data object is an entity view\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "applyTos",
+                "dataObject",
+                "filter",
+                "relationships"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentsItemIncludeItemRelationship:getSegmentsItemIncludeItemRelationship": {
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "description": "Name of the relationship\n"
+                },
+                "target": {
+                    "type": "string",
+                    "description": "Target of the relationship\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "name",
+                "target"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
+        "dynatrace:index/getSegmentsItemVariable:getSegmentsItemVariable": {
+            "properties": {
+                "type": {
+                    "type": "string",
+                    "description": "Type of the variable\n"
+                },
+                "value": {
+                    "type": "string",
+                    "description": "Value of the variable\n"
+                }
+            },
+            "type": "object",
+            "required": [
+                "type",
+                "value"
+            ],
+            "language": {
+                "nodejs": {
+                    "requiredInputs": []
+                }
+            }
+        },
         "dynatrace:index/getSyntheticLocationsLocations:getSyntheticLocationsLocations": {
             "properties": {
                 "cloudPlatform": {
@@ -834510,6 +834730,10 @@
                 "type": "string",
                 "description": "The Dynatrace platform token used for platform APIs. When specified, it is used in preference to \u003cspan pulumi-lang-nodejs=\"`clientId`\" pulumi-lang-dotnet=\"`ClientId`\" pulumi-lang-go=\"`clientId`\" pulumi-lang-python=\"`client_id`\" pulumi-lang-yaml=\"`clientId`\" pulumi-lang-java=\"`clientId`\" pulumi-lang-hcl=\"`client_id`\"\u003e`clientId`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`clientSecret`\" pulumi-lang-dotnet=\"`ClientSecret`\" pulumi-lang-go=\"`clientSecret`\" pulumi-lang-python=\"`client_secret`\" pulumi-lang-yaml=\"`clientSecret`\" pulumi-lang-java=\"`clientSecret`\" pulumi-lang-hcl=\"`client_secret`\"\u003e`clientSecret`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationClientId`\" pulumi-lang-dotnet=\"`AutomationClientId`\" pulumi-lang-go=\"`automationClientId`\" pulumi-lang-python=\"`automation_client_id`\" pulumi-lang-yaml=\"`automationClientId`\" pulumi-lang-java=\"`automationClientId`\" pulumi-lang-hcl=\"`automation_client_id`\"\u003e`automationClientId`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationClientSecret`\" pulumi-lang-dotnet=\"`AutomationClientSecret`\" pulumi-lang-go=\"`automationClientSecret`\" pulumi-lang-python=\"`automation_client_secret`\" pulumi-lang-yaml=\"`automationClientSecret`\" pulumi-lang-java=\"`automationClientSecret`\" pulumi-lang-hcl=\"`automation_client_secret`\"\u003e`automationClientSecret`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationTokenUrl`\" pulumi-lang-dotnet=\"`AutomationTokenUrl`\" pulumi-lang-go=\"`automationTokenUrl`\" pulumi-lang-python=\"`automation_token_url`\" pulumi-lang-yaml=\"`automationTokenUrl`\" pulumi-lang-java=\"`automationTokenUrl`\" pulumi-lang-hcl=\"`automation_token_url`\"\u003e`automationTokenUrl`\u003c/span\u003e, and \u003cspan pulumi-lang-nodejs=\"`automationEnvUrl`\" pulumi-lang-dotnet=\"`AutomationEnvUrl`\" pulumi-lang-go=\"`automationEnvUrl`\" pulumi-lang-python=\"`automation_env_url`\" pulumi-lang-yaml=\"`automationEnvUrl`\" pulumi-lang-java=\"`automationEnvUrl`\" pulumi-lang-hcl=\"`automation_env_url`\"\u003e`automationEnvUrl`\u003c/span\u003e for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.",
                 "secret": true
+            },
+            "wifAudience": {
+                "type": "string",
+                "description": "The audience (\u003cspan pulumi-lang-nodejs=\"`aud`\" pulumi-lang-dotnet=\"`Aud`\" pulumi-lang-go=\"`aud`\" pulumi-lang-python=\"`aud`\" pulumi-lang-yaml=\"`aud`\" pulumi-lang-java=\"`aud`\" pulumi-lang-hcl=\"`aud`\"\u003e`aud`\u003c/span\u003e claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over \u003cspan pulumi-lang-nodejs=\"`platformToken`\" pulumi-lang-dotnet=\"`PlatformToken`\" pulumi-lang-go=\"`platformToken`\" pulumi-lang-python=\"`platform_token`\" pulumi-lang-yaml=\"`platformToken`\" pulumi-lang-java=\"`platformToken`\" pulumi-lang-hcl=\"`platform_token`\"\u003e`platformToken`\u003c/span\u003e and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources."
             }
         },
         "inputProperties": {
@@ -834618,6 +834842,10 @@
                 "type": "string",
                 "description": "The Dynatrace platform token used for platform APIs. When specified, it is used in preference to \u003cspan pulumi-lang-nodejs=\"`clientId`\" pulumi-lang-dotnet=\"`ClientId`\" pulumi-lang-go=\"`clientId`\" pulumi-lang-python=\"`client_id`\" pulumi-lang-yaml=\"`clientId`\" pulumi-lang-java=\"`clientId`\" pulumi-lang-hcl=\"`client_id`\"\u003e`clientId`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`clientSecret`\" pulumi-lang-dotnet=\"`ClientSecret`\" pulumi-lang-go=\"`clientSecret`\" pulumi-lang-python=\"`client_secret`\" pulumi-lang-yaml=\"`clientSecret`\" pulumi-lang-java=\"`clientSecret`\" pulumi-lang-hcl=\"`client_secret`\"\u003e`clientSecret`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationClientId`\" pulumi-lang-dotnet=\"`AutomationClientId`\" pulumi-lang-go=\"`automationClientId`\" pulumi-lang-python=\"`automation_client_id`\" pulumi-lang-yaml=\"`automationClientId`\" pulumi-lang-java=\"`automationClientId`\" pulumi-lang-hcl=\"`automation_client_id`\"\u003e`automationClientId`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationClientSecret`\" pulumi-lang-dotnet=\"`AutomationClientSecret`\" pulumi-lang-go=\"`automationClientSecret`\" pulumi-lang-python=\"`automation_client_secret`\" pulumi-lang-yaml=\"`automationClientSecret`\" pulumi-lang-java=\"`automationClientSecret`\" pulumi-lang-hcl=\"`automation_client_secret`\"\u003e`automationClientSecret`\u003c/span\u003e, \u003cspan pulumi-lang-nodejs=\"`automationTokenUrl`\" pulumi-lang-dotnet=\"`AutomationTokenUrl`\" pulumi-lang-go=\"`automationTokenUrl`\" pulumi-lang-python=\"`automation_token_url`\" pulumi-lang-yaml=\"`automationTokenUrl`\" pulumi-lang-java=\"`automationTokenUrl`\" pulumi-lang-hcl=\"`automation_token_url`\"\u003e`automationTokenUrl`\u003c/span\u003e, and \u003cspan pulumi-lang-nodejs=\"`automationEnvUrl`\" pulumi-lang-dotnet=\"`AutomationEnvUrl`\" pulumi-lang-go=\"`automationEnvUrl`\" pulumi-lang-python=\"`automation_env_url`\" pulumi-lang-yaml=\"`automationEnvUrl`\" pulumi-lang-java=\"`automationEnvUrl`\" pulumi-lang-hcl=\"`automation_env_url`\"\u003e`automationEnvUrl`\u003c/span\u003e for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.",
                 "secret": true
+            },
+            "wifAudience": {
+                "type": "string",
+                "description": "The audience (\u003cspan pulumi-lang-nodejs=\"`aud`\" pulumi-lang-dotnet=\"`Aud`\" pulumi-lang-go=\"`aud`\" pulumi-lang-python=\"`aud`\" pulumi-lang-yaml=\"`aud`\" pulumi-lang-java=\"`aud`\" pulumi-lang-hcl=\"`aud`\"\u003e`aud`\u003c/span\u003e claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over \u003cspan pulumi-lang-nodejs=\"`platformToken`\" pulumi-lang-dotnet=\"`PlatformToken`\" pulumi-lang-go=\"`platformToken`\" pulumi-lang-python=\"`platform_token`\" pulumi-lang-yaml=\"`platformToken`\" pulumi-lang-java=\"`platformToken`\" pulumi-lang-hcl=\"`platform_token`\"\u003e`platformToken`\u003c/span\u003e and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources."
             }
         },
         "methods": {
@@ -841861,7 +842089,7 @@
             }
         },
         "dynatrace:index/containerRegistry:ContainerRegistry": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:container-registry`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.ContainerRegistry`\" pulumi-lang-dotnet=\" dynatrace.ContainerRegistry`\" pulumi-lang-go=\" ContainerRegistry`\" pulumi-lang-python=\" ContainerRegistry`\" pulumi-lang-yaml=\" dynatrace.ContainerRegistry`\" pulumi-lang-java=\" dynatrace.ContainerRegistry`\" pulumi-lang-hcl=\" dynatrace_container_registry`\"\u003e dynatrace.ContainerRegistry`\u003c/span\u003e downloads the existing container URL of the public/private repository hosting container images\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n## Resource Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst environment = new dynatrace.ContainerRegistry(\"environment\", {containerRegistry: \"private.registry.org\"});\n```\n```python\nimport pulumi\nimport pulumiverse_dynatrace as dynatrace\n\nenvironment = dynatrace.ContainerRegistry(\"environment\", container_registry=\"private.registry.org\")\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var environment = new Dynatrace.ContainerRegistry(\"environment\", new()\n    {\n        RegistryUrl = \"private.registry.org\",\n    });\n\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\t_, err := dynatrace.NewContainerRegistry(ctx, \"environment\", \u0026dynatrace.ContainerRegistryArgs{\n\t\t\tContainerRegistry: pulumi.String(\"private.registry.org\"),\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\nresource \"dynatrace_container_registry\" \"environment\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  container_registry = \"private.registry.org\"\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.ContainerRegistry;\nimport com.pulumi.dynatrace.ContainerRegistryArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        var environment = new ContainerRegistry(\"environment\", ContainerRegistryArgs.builder()\n            .containerRegistry(\"private.registry.org\")\n            .build());\n\n    }\n}\n```\n```yaml\nresources:\n  environment:\n    type: dynatrace:ContainerRegistry\n    properties:\n      containerRegistry: private.registry.org\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
+            "description": "\u003e This resource API endpoint has been deprecated.\n\n\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:container-registry`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.ContainerRegistry`\" pulumi-lang-dotnet=\" dynatrace.ContainerRegistry`\" pulumi-lang-go=\" ContainerRegistry`\" pulumi-lang-python=\" ContainerRegistry`\" pulumi-lang-yaml=\" dynatrace.ContainerRegistry`\" pulumi-lang-java=\" dynatrace.ContainerRegistry`\" pulumi-lang-hcl=\" dynatrace_container_registry`\"\u003e dynatrace.ContainerRegistry`\u003c/span\u003e downloads the existing container URL of the public/private repository hosting container images\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n## Resource Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst environment = new dynatrace.ContainerRegistry(\"environment\", {containerRegistry: \"private.registry.org\"});\n```\n```python\nimport pulumi\nimport pulumiverse_dynatrace as dynatrace\n\nenvironment = dynatrace.ContainerRegistry(\"environment\", container_registry=\"private.registry.org\")\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var environment = new Dynatrace.ContainerRegistry(\"environment\", new()\n    {\n        RegistryUrl = \"private.registry.org\",\n    });\n\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\t_, err := dynatrace.NewContainerRegistry(ctx, \"environment\", \u0026dynatrace.ContainerRegistryArgs{\n\t\t\tContainerRegistry: pulumi.String(\"private.registry.org\"),\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\nresource \"dynatrace_container_registry\" \"environment\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  container_registry = \"private.registry.org\"\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.ContainerRegistry;\nimport com.pulumi.dynatrace.ContainerRegistryArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        var environment = new ContainerRegistry(\"environment\", ContainerRegistryArgs.builder()\n            .containerRegistry(\"private.registry.org\")\n            .build());\n\n    }\n}\n```\n```yaml\nresources:\n  environment:\n    type: dynatrace:ContainerRegistry\n    properties:\n      containerRegistry: private.registry.org\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
             "properties": {
                 "containerRegistry": {
                     "type": "string",
@@ -844166,86 +844394,6 @@
                 "type": "object"
             }
         },
-        "dynatrace:index/dbAppFeatureFlags:DbAppFeatureFlags": {
-            "description": "\u003e The database app feature flag configuration is only to be configured with direction by Dynatrace ONE\n\n\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Databases app - https://docs.dynatrace.com/docs/platform-modules/applications-and-microservices/databases/database-app\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `app:dynatrace.database.overview:feature-flags`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.DbAppFeatureFlags`\" pulumi-lang-dotnet=\" dynatrace.DbAppFeatureFlags`\" pulumi-lang-go=\" DbAppFeatureFlags`\" pulumi-lang-python=\" DbAppFeatureFlags`\" pulumi-lang-yaml=\" dynatrace.DbAppFeatureFlags`\" pulumi-lang-java=\" dynatrace.DbAppFeatureFlags`\" pulumi-lang-hcl=\" dynatrace_db_app_feature_flags`\"\u003e dynatrace.DbAppFeatureFlags`\u003c/span\u003e downloads existing database app feature flag configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
-            "properties": {
-                "booleanValue": {
-                    "type": "boolean",
-                    "description": "State of boolean feature flag\n"
-                },
-                "name": {
-                    "type": "string",
-                    "description": "Name of the feature\n"
-                },
-                "numberValue": {
-                    "type": "integer",
-                    "description": "State of numeric feature flag\n"
-                },
-                "stringValue": {
-                    "type": "string",
-                    "description": "State of textual feature flag\n"
-                },
-                "type": {
-                    "type": "string",
-                    "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                }
-            },
-            "required": [
-                "name",
-                "type"
-            ],
-            "inputProperties": {
-                "booleanValue": {
-                    "type": "boolean",
-                    "description": "State of boolean feature flag\n"
-                },
-                "name": {
-                    "type": "string",
-                    "description": "Name of the feature\n"
-                },
-                "numberValue": {
-                    "type": "integer",
-                    "description": "State of numeric feature flag\n"
-                },
-                "stringValue": {
-                    "type": "string",
-                    "description": "State of textual feature flag\n"
-                },
-                "type": {
-                    "type": "string",
-                    "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                }
-            },
-            "requiredInputs": [
-                "type"
-            ],
-            "stateInputs": {
-                "description": "Input properties used for looking up and filtering DbAppFeatureFlags resources.\n",
-                "properties": {
-                    "booleanValue": {
-                        "type": "boolean",
-                        "description": "State of boolean feature flag\n"
-                    },
-                    "name": {
-                        "type": "string",
-                        "description": "Name of the feature\n"
-                    },
-                    "numberValue": {
-                        "type": "integer",
-                        "description": "State of numeric feature flag\n"
-                    },
-                    "stringValue": {
-                        "type": "string",
-                        "description": "State of textual feature flag\n"
-                    },
-                    "type": {
-                        "type": "string",
-                        "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                    }
-                },
-                "type": "object"
-            }
-        },
         "dynatrace:index/dduPool:DduPool": {
             "description": "\u003e This resource API endpoint has been deprecated.\n\n\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- DDU Pools - https://www.dynatrace.com/support/help/monitoring-consumption/davis-data-units#ddu-pools\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:accounting.ddu.limit`)\n\n",
             "properties": {
@@ -844762,86 +844910,6 @@
                     "settings": {
                         "$ref": "#/types/dynatrace:index/DiscoveryDefaultRulesSettings:DiscoveryDefaultRulesSettings",
                         "description": "Settings:\n"
-                    }
-                },
-                "type": "object"
-            }
-        },
-        "dynatrace:index/discoveryFeatureFlags:DiscoveryFeatureFlags": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Discovery \u0026 Coverage - https://www.dynatrace.com/hub/detail/discovery-coverage/\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `app:dynatrace.discovery.coverage:feature-flags`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.DiscoveryFeatureFlags`\" pulumi-lang-dotnet=\" dynatrace.DiscoveryFeatureFlags`\" pulumi-lang-go=\" DiscoveryFeatureFlags`\" pulumi-lang-python=\" DiscoveryFeatureFlags`\" pulumi-lang-yaml=\" dynatrace.DiscoveryFeatureFlags`\" pulumi-lang-java=\" dynatrace.DiscoveryFeatureFlags`\" pulumi-lang-hcl=\" dynatrace_discovery_feature_flags`\"\u003e dynatrace.DiscoveryFeatureFlags`\u003c/span\u003e downloads existing Discovery and Coverage app feature flags\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
-            "properties": {
-                "booleanValue": {
-                    "type": "boolean",
-                    "description": "State of boolean feature\n"
-                },
-                "name": {
-                    "type": "string",
-                    "description": "Name of the feature\n"
-                },
-                "numberValue": {
-                    "type": "integer",
-                    "description": "State of numeric feature\n"
-                },
-                "stringValue": {
-                    "type": "string",
-                    "description": "State of textual feature\n"
-                },
-                "type": {
-                    "type": "string",
-                    "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                }
-            },
-            "required": [
-                "name",
-                "type"
-            ],
-            "inputProperties": {
-                "booleanValue": {
-                    "type": "boolean",
-                    "description": "State of boolean feature\n"
-                },
-                "name": {
-                    "type": "string",
-                    "description": "Name of the feature\n"
-                },
-                "numberValue": {
-                    "type": "integer",
-                    "description": "State of numeric feature\n"
-                },
-                "stringValue": {
-                    "type": "string",
-                    "description": "State of textual feature\n"
-                },
-                "type": {
-                    "type": "string",
-                    "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                }
-            },
-            "requiredInputs": [
-                "type"
-            ],
-            "stateInputs": {
-                "description": "Input properties used for looking up and filtering DiscoveryFeatureFlags resources.\n",
-                "properties": {
-                    "booleanValue": {
-                        "type": "boolean",
-                        "description": "State of boolean feature\n"
-                    },
-                    "name": {
-                        "type": "string",
-                        "description": "Name of the feature\n"
-                    },
-                    "numberValue": {
-                        "type": "integer",
-                        "description": "State of numeric feature\n"
-                    },
-                    "stringValue": {
-                        "type": "string",
-                        "description": "State of textual feature\n"
-                    },
-                    "type": {
-                        "type": "string",
-                        "description": "Possible Values: `Boolean`, `Number`, `String`\n"
                     }
                 },
                 "type": "object"
@@ -847230,62 +847298,6 @@
                 "type": "object"
             }
         },
-        "dynatrace:index/grailMetricsAllowall:GrailMetricsAllowall": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Grail - https://docs.dynatrace.com/docs/platform/grail\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:grail.metrics.allow-all`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.GrailMetricsAllowall`\" pulumi-lang-dotnet=\" dynatrace.GrailMetricsAllowall`\" pulumi-lang-go=\" GrailMetricsAllowall`\" pulumi-lang-python=\" GrailMetricsAllowall`\" pulumi-lang-yaml=\" dynatrace.GrailMetricsAllowall`\" pulumi-lang-java=\" dynatrace.GrailMetricsAllowall`\" pulumi-lang-hcl=\" dynatrace_grail_metrics_allowall`\"\u003e dynatrace.GrailMetricsAllowall`\u003c/span\u003e downloads existing grail metrics configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
-            "properties": {
-                "allowAll": {
-                    "type": "boolean",
-                    "description": "When enabled every custom metric will be ingested to Grail. Warning: this setting can cause [unexpected billing!](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/metric-v2/best-practices#avoid-high-cardinality-limits)\n"
-                }
-            },
-            "required": [
-                "allowAll"
-            ],
-            "inputProperties": {
-                "allowAll": {
-                    "type": "boolean",
-                    "description": "When enabled every custom metric will be ingested to Grail. Warning: this setting can cause [unexpected billing!](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/metric-v2/best-practices#avoid-high-cardinality-limits)\n"
-                }
-            },
-            "requiredInputs": [
-                "allowAll"
-            ],
-            "stateInputs": {
-                "description": "Input properties used for looking up and filtering GrailMetricsAllowall resources.\n",
-                "properties": {
-                    "allowAll": {
-                        "type": "boolean",
-                        "description": "When enabled every custom metric will be ingested to Grail. Warning: this setting can cause [unexpected billing!](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/metric-v2/best-practices#avoid-high-cardinality-limits)\n"
-                    }
-                },
-                "type": "object"
-            }
-        },
-        "dynatrace:index/grailMetricsAllowlist:GrailMetricsAllowlist": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Grail - https://docs.dynatrace.com/docs/platform/grail\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:grail.metrics.allow-list`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.GrailMetricsAllowlist`\" pulumi-lang-dotnet=\" dynatrace.GrailMetricsAllowlist`\" pulumi-lang-go=\" GrailMetricsAllowlist`\" pulumi-lang-python=\" GrailMetricsAllowlist`\" pulumi-lang-yaml=\" dynatrace.GrailMetricsAllowlist`\" pulumi-lang-java=\" dynatrace.GrailMetricsAllowlist`\" pulumi-lang-hcl=\" dynatrace_grail_metrics_allowlist`\"\u003e dynatrace.GrailMetricsAllowlist`\u003c/span\u003e downloads existing grail metrics configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
-            "properties": {
-                "allowRules": {
-                    "$ref": "#/types/dynatrace:index/GrailMetricsAllowlistAllowRules:GrailMetricsAllowlistAllowRules",
-                    "description": "Specify rules for forwarding metrics\n"
-                }
-            },
-            "inputProperties": {
-                "allowRules": {
-                    "$ref": "#/types/dynatrace:index/GrailMetricsAllowlistAllowRules:GrailMetricsAllowlistAllowRules",
-                    "description": "Specify rules for forwarding metrics\n"
-                }
-            },
-            "stateInputs": {
-                "description": "Input properties used for looking up and filtering GrailMetricsAllowlist resources.\n",
-                "properties": {
-                    "allowRules": {
-                        "$ref": "#/types/dynatrace:index/GrailMetricsAllowlistAllowRules:GrailMetricsAllowlistAllowRules",
-                        "description": "Specify rules for forwarding metrics\n"
-                    }
-                },
-                "type": "object"
-            }
-        },
         "dynatrace:index/grailSecurityContext:GrailSecurityContext": {
             "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Permissions in Grail - https://docs.dynatrace.com/docs/platform/grail/organize-data/assign-permissions-in-grail\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:monitoredentities.grail.security.context`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.GrailSecurityContext`\" pulumi-lang-dotnet=\" dynatrace.GrailSecurityContext`\" pulumi-lang-go=\" GrailSecurityContext`\" pulumi-lang-python=\" GrailSecurityContext`\" pulumi-lang-yaml=\" dynatrace.GrailSecurityContext`\" pulumi-lang-java=\" dynatrace.GrailSecurityContext`\" pulumi-lang-hcl=\" dynatrace_grail_security_context`\"\u003e dynatrace.GrailSecurityContext`\u003c/span\u003e downloads all existing Grail security context configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
             "properties": {
@@ -849402,86 +849414,6 @@
                             "$ref": "#/types/dynatrace:index/ImsBridgesQueueManager:ImsBridgesQueueManager"
                         },
                         "description": "Queue manager(s) that belong to the IMS bridge\n"
-                    }
-                },
-                "type": "object"
-            }
-        },
-        "dynatrace:index/infraopsAppFeatureFlags:InfraopsAppFeatureFlags": {
-            "description": "\u003e The infrastructure and operations app feature flag configuration is only to be configured with direction by Dynatrace ONE\n\n\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Infrastructure \u0026 Operations - https://www.dynatrace.com/hub/detail/infrastructure-operations/\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `app:dynatrace.infraops:feature-flags`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.InfraopsAppFeatureFlags`\" pulumi-lang-dotnet=\" dynatrace.InfraopsAppFeatureFlags`\" pulumi-lang-go=\" InfraopsAppFeatureFlags`\" pulumi-lang-python=\" InfraopsAppFeatureFlags`\" pulumi-lang-yaml=\" dynatrace.InfraopsAppFeatureFlags`\" pulumi-lang-java=\" dynatrace.InfraopsAppFeatureFlags`\" pulumi-lang-hcl=\" dynatrace_infraops_app_feature_flags`\"\u003e dynatrace.InfraopsAppFeatureFlags`\u003c/span\u003e downloads existing infrastructure and operations app feature flag configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
-            "properties": {
-                "booleanValue": {
-                    "type": "boolean",
-                    "description": "State of boolean feature\n"
-                },
-                "name": {
-                    "type": "string",
-                    "description": "Name of the feature\n"
-                },
-                "numberValue": {
-                    "type": "integer",
-                    "description": "State of numeric feature\n"
-                },
-                "stringValue": {
-                    "type": "string",
-                    "description": "State of textual feature\n"
-                },
-                "type": {
-                    "type": "string",
-                    "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                }
-            },
-            "required": [
-                "name",
-                "type"
-            ],
-            "inputProperties": {
-                "booleanValue": {
-                    "type": "boolean",
-                    "description": "State of boolean feature\n"
-                },
-                "name": {
-                    "type": "string",
-                    "description": "Name of the feature\n"
-                },
-                "numberValue": {
-                    "type": "integer",
-                    "description": "State of numeric feature\n"
-                },
-                "stringValue": {
-                    "type": "string",
-                    "description": "State of textual feature\n"
-                },
-                "type": {
-                    "type": "string",
-                    "description": "Possible Values: `Boolean`, `Number`, `String`\n"
-                }
-            },
-            "requiredInputs": [
-                "type"
-            ],
-            "stateInputs": {
-                "description": "Input properties used for looking up and filtering InfraopsAppFeatureFlags resources.\n",
-                "properties": {
-                    "booleanValue": {
-                        "type": "boolean",
-                        "description": "State of boolean feature\n"
-                    },
-                    "name": {
-                        "type": "string",
-                        "description": "Name of the feature\n"
-                    },
-                    "numberValue": {
-                        "type": "integer",
-                        "description": "State of numeric feature\n"
-                    },
-                    "stringValue": {
-                        "type": "string",
-                        "description": "State of textual feature\n"
-                    },
-                    "type": {
-                        "type": "string",
-                        "description": "Possible Values: `Boolean`, `Number`, `String`\n"
                     }
                 },
                 "type": "object"
@@ -853219,7 +853151,7 @@
             }
         },
         "dynatrace:index/maintenanceWindows:MaintenanceWindows": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Maintenance windows - https://docs.dynatrace.com/docs/analyze-explore-automate/notifications-and-alerting/maintenance-windows/define-maintenance-window\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:maintenance-windows`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.MaintenanceWindows`\" pulumi-lang-dotnet=\" dynatrace.MaintenanceWindows`\" pulumi-lang-go=\" MaintenanceWindows`\" pulumi-lang-python=\" MaintenanceWindows`\" pulumi-lang-yaml=\" dynatrace.MaintenanceWindows`\" pulumi-lang-java=\" dynatrace.MaintenanceWindows`\" pulumi-lang-hcl=\" dynatrace_maintenance_windows`\"\u003e dynatrace.MaintenanceWindows`\u003c/span\u003e downloads all existing maintenance window configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n## Resource Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst recurringWindow = new dynatrace.MaintenanceWindows(\"recurring_window\", {\n    name: \"Example recurring #name#\",\n    description: \"Example description\",\n    filter: \"matchesValue(result.state, \\\"FAIL\\\")\",\n    autoDelete: true,\n    enabled: true,\n    objectScopes: {\n        syntheticMonitors: {\n            disableSyntheticMonitorFilter: \"monitor.name == \\\"my-monitor\\\"\",\n            disableSyntheticMonitors: true,\n        },\n    },\n    schedule: {\n        duration: 60,\n        timezone: \"UTC\",\n        trigger: {\n            type: \"time\",\n            recurring: {\n                time: \"12:00:00\",\n                earliestStart: \"2100-01-01\",\n                until: \"2100-01-01\",\n            },\n        },\n    },\n});\nconst onceWindow = new dynatrace.MaintenanceWindows(\"once_window\", {\n    name: \"Example once #name#\",\n    description: \"Example description\",\n    filter: \"matchesValue(result.state, \\\"FAIL\\\")\",\n    autoDelete: true,\n    enabled: true,\n    schedule: {\n        duration: 60,\n        timezone: \"UTC\",\n        trigger: {\n            type: \"once\",\n            once: {\n                date: \"2100-01-01T00:00:00\",\n            },\n        },\n    },\n});\n```\n```python\nimport pulumi\nimport pulumiverse_dynatrace as dynatrace\n\nrecurring_window = dynatrace.MaintenanceWindows(\"recurring_window\",\n    name=\"Example recurring #name#\",\n    description=\"Example description\",\n    filter=\"matchesValue(result.state, \\\"FAIL\\\")\",\n    auto_delete=True,\n    enabled=True,\n    object_scopes={\n        \"synthetic_monitors\": {\n            \"disable_synthetic_monitor_filter\": \"monitor.name == \\\"my-monitor\\\"\",\n            \"disable_synthetic_monitors\": True,\n        },\n    },\n    schedule={\n        \"duration\": 60,\n        \"timezone\": \"UTC\",\n        \"trigger\": {\n            \"type\": \"time\",\n            \"recurring\": {\n                \"time\": \"12:00:00\",\n                \"earliest_start\": \"2100-01-01\",\n                \"until\": \"2100-01-01\",\n            },\n        },\n    })\nonce_window = dynatrace.MaintenanceWindows(\"once_window\",\n    name=\"Example once #name#\",\n    description=\"Example description\",\n    filter=\"matchesValue(result.state, \\\"FAIL\\\")\",\n    auto_delete=True,\n    enabled=True,\n    schedule={\n        \"duration\": 60,\n        \"timezone\": \"UTC\",\n        \"trigger\": {\n            \"type\": \"once\",\n            \"once\": {\n                \"date\": \"2100-01-01T00:00:00\",\n            },\n        },\n    })\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var recurringWindow = new Dynatrace.MaintenanceWindows(\"recurring_window\", new()\n    {\n        Name = \"Example recurring #name#\",\n        Description = \"Example description\",\n        Filter = \"matchesValue(result.state, \\\"FAIL\\\")\",\n        AutoDelete = true,\n        Enabled = true,\n        ObjectScopes = new Dynatrace.Inputs.MaintenanceWindowsObjectScopesArgs\n        {\n            SyntheticMonitors = new Dynatrace.Inputs.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs\n            {\n                DisableSyntheticMonitorFilter = \"monitor.name == \\\"my-monitor\\\"\",\n                DisableSyntheticMonitors = true,\n            },\n        },\n        Schedule = new Dynatrace.Inputs.MaintenanceWindowsScheduleArgs\n        {\n            Duration = 60,\n            Timezone = \"UTC\",\n            Trigger = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerArgs\n            {\n                Type = \"time\",\n                Recurring = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerRecurringArgs\n                {\n                    Time = \"12:00:00\",\n                    EarliestStart = \"2100-01-01\",\n                    Until = \"2100-01-01\",\n                },\n            },\n        },\n    });\n\n    var onceWindow = new Dynatrace.MaintenanceWindows(\"once_window\", new()\n    {\n        Name = \"Example once #name#\",\n        Description = \"Example description\",\n        Filter = \"matchesValue(result.state, \\\"FAIL\\\")\",\n        AutoDelete = true,\n        Enabled = true,\n        Schedule = new Dynatrace.Inputs.MaintenanceWindowsScheduleArgs\n        {\n            Duration = 60,\n            Timezone = \"UTC\",\n            Trigger = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerArgs\n            {\n                Type = \"once\",\n                Once = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerOnceArgs\n                {\n                    Date = \"2100-01-01T00:00:00\",\n                },\n            },\n        },\n    });\n\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\t_, err := dynatrace.NewMaintenanceWindows(ctx, \"recurring_window\", \u0026dynatrace.MaintenanceWindowsArgs{\n\t\t\tName:        pulumi.String(\"Example recurring #name#\"),\n\t\t\tDescription: pulumi.String(\"Example description\"),\n\t\t\tFilter:      pulumi.String(\"matchesValue(result.state, \\\"FAIL\\\")\"),\n\t\t\tAutoDelete:  pulumi.Bool(true),\n\t\t\tEnabled:     pulumi.Bool(true),\n\t\t\tObjectScopes: \u0026dynatrace.MaintenanceWindowsObjectScopesArgs{\n\t\t\t\tSyntheticMonitors: \u0026dynatrace.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs{\n\t\t\t\t\tDisableSyntheticMonitorFilter: pulumi.String(\"monitor.name == \\\"my-monitor\\\"\"),\n\t\t\t\t\tDisableSyntheticMonitors:      pulumi.Bool(true),\n\t\t\t\t},\n\t\t\t},\n\t\t\tSchedule: \u0026dynatrace.MaintenanceWindowsScheduleArgs{\n\t\t\t\tDuration: pulumi.Int(60),\n\t\t\t\tTimezone: pulumi.String(\"UTC\"),\n\t\t\t\tTrigger: \u0026dynatrace.MaintenanceWindowsScheduleTriggerArgs{\n\t\t\t\t\tType: pulumi.String(\"time\"),\n\t\t\t\t\tRecurring: \u0026dynatrace.MaintenanceWindowsScheduleTriggerRecurringArgs{\n\t\t\t\t\t\tTime:          pulumi.String(\"12:00:00\"),\n\t\t\t\t\t\tEarliestStart: pulumi.String(\"2100-01-01\"),\n\t\t\t\t\t\tUntil:         pulumi.String(\"2100-01-01\"),\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\t_, err = dynatrace.NewMaintenanceWindows(ctx, \"once_window\", \u0026dynatrace.MaintenanceWindowsArgs{\n\t\t\tName:        pulumi.String(\"Example once #name#\"),\n\t\t\tDescription: pulumi.String(\"Example description\"),\n\t\t\tFilter:      pulumi.String(\"matchesValue(result.state, \\\"FAIL\\\")\"),\n\t\t\tAutoDelete:  pulumi.Bool(true),\n\t\t\tEnabled:     pulumi.Bool(true),\n\t\t\tSchedule: \u0026dynatrace.MaintenanceWindowsScheduleArgs{\n\t\t\t\tDuration: pulumi.Int(60),\n\t\t\t\tTimezone: pulumi.String(\"UTC\"),\n\t\t\t\tTrigger: \u0026dynatrace.MaintenanceWindowsScheduleTriggerArgs{\n\t\t\t\t\tType: pulumi.String(\"once\"),\n\t\t\t\t\tOnce: \u0026dynatrace.MaintenanceWindowsScheduleTriggerOnceArgs{\n\t\t\t\t\t\tDate: pulumi.String(\"2100-01-01T00:00:00\"),\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\nresource \"dynatrace_maintenance_windows\" \"recurring_window\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  name        = \"Example recurring #name#\"\n  description = \"Example description\"\n  filter      = \"matchesValue(result.state, \\\"FAIL\\\")\"\n  auto_delete = true\n  enabled     = true\n  object_scopes {\n    synthetic_monitors {\n      disable_synthetic_monitor_filter = \"monitor.name == \\\"my-monitor\\\"\"\n      disable_synthetic_monitors       = true\n    }\n  }\n  schedule {\n    duration = 60\n    timezone = \"UTC\"\n    trigger {\n      type = \"time\"\n      recurring {\n        time           = \"12:00:00\"\n        earliest_start = \"2100-01-01\"\n        until          = \"2100-01-01\"\n      }\n    }\n  }\n}\nresource \"dynatrace_maintenance_windows\" \"once_window\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  name        = \"Example once #name#\"\n  description = \"Example description\"\n  filter      = \"matchesValue(result.state, \\\"FAIL\\\")\"\n  auto_delete = true\n  enabled     = true\n  schedule {\n    duration = 60\n    timezone = \"UTC\"\n    trigger {\n      type = \"once\"\n      once {\n        date = \"2100-01-01T00:00:00\"\n      }\n    }\n  }\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.MaintenanceWindows;\nimport com.pulumi.dynatrace.MaintenanceWindowsArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsObjectScopesArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleTriggerArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleTriggerRecurringArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleTriggerOnceArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        var recurringWindow = new MaintenanceWindows(\"recurringWindow\", MaintenanceWindowsArgs.builder()\n            .name(\"Example recurring #name#\")\n            .description(\"Example description\")\n            .filter(\"matchesValue(result.state, \\\"FAIL\\\")\")\n            .autoDelete(true)\n            .enabled(true)\n            .objectScopes(MaintenanceWindowsObjectScopesArgs.builder()\n                .syntheticMonitors(MaintenanceWindowsObjectScopesSyntheticMonitorsArgs.builder()\n                    .disableSyntheticMonitorFilter(\"monitor.name == \\\"my-monitor\\\"\")\n                    .disableSyntheticMonitors(true)\n                    .build())\n                .build())\n            .schedule(MaintenanceWindowsScheduleArgs.builder()\n                .duration(60)\n                .timezone(\"UTC\")\n                .trigger(MaintenanceWindowsScheduleTriggerArgs.builder()\n                    .type(\"time\")\n                    .recurring(MaintenanceWindowsScheduleTriggerRecurringArgs.builder()\n                        .time(\"12:00:00\")\n                        .earliestStart(\"2100-01-01\")\n                        .until(\"2100-01-01\")\n                        .build())\n                    .build())\n                .build())\n            .build());\n\n        var onceWindow = new MaintenanceWindows(\"onceWindow\", MaintenanceWindowsArgs.builder()\n            .name(\"Example once #name#\")\n            .description(\"Example description\")\n            .filter(\"matchesValue(result.state, \\\"FAIL\\\")\")\n            .autoDelete(true)\n            .enabled(true)\n            .schedule(MaintenanceWindowsScheduleArgs.builder()\n                .duration(60)\n                .timezone(\"UTC\")\n                .trigger(MaintenanceWindowsScheduleTriggerArgs.builder()\n                    .type(\"once\")\n                    .once(MaintenanceWindowsScheduleTriggerOnceArgs.builder()\n                        .date(\"2100-01-01T00:00:00\")\n                        .build())\n                    .build())\n                .build())\n            .build());\n\n    }\n}\n```\n```yaml\nresources:\n  recurringWindow:\n    type: dynatrace:MaintenanceWindows\n    name: recurring_window\n    properties:\n      name: 'Example recurring #name#'\n      description: Example description\n      filter: matchesValue(result.state, \"FAIL\")\n      autoDelete: true\n      enabled: true\n      objectScopes:\n        syntheticMonitors:\n          disableSyntheticMonitorFilter: monitor.name == \"my-monitor\"\n          disableSyntheticMonitors: true\n      schedule:\n        duration: 60\n        timezone: UTC\n        trigger:\n          type: time\n          recurring:\n            time: 12:00:00\n            earliestStart: 2100-01-01\n            until: 2100-01-01\n  onceWindow:\n    type: dynatrace:MaintenanceWindows\n    name: once_window\n    properties:\n      name: 'Example once #name#'\n      description: Example description\n      filter: matchesValue(result.state, \"FAIL\")\n      autoDelete: true\n      enabled: true\n      schedule:\n        duration: 60\n        timezone: UTC\n        trigger:\n          type: once\n          once:\n            date: 2100-01-01T00:00:00\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
+            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Maintenance windows - https://docs.dynatrace.com/docs/analyze-explore-automate/notifications-and-alerting/maintenance-windows/define-maintenance-window\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:maintenance-windows`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.MaintenanceWindows`\" pulumi-lang-dotnet=\" dynatrace.MaintenanceWindows`\" pulumi-lang-go=\" MaintenanceWindows`\" pulumi-lang-python=\" MaintenanceWindows`\" pulumi-lang-yaml=\" dynatrace.MaintenanceWindows`\" pulumi-lang-java=\" dynatrace.MaintenanceWindows`\" pulumi-lang-hcl=\" dynatrace_maintenance_windows`\"\u003e dynatrace.MaintenanceWindows`\u003c/span\u003e downloads all existing maintenance window configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n## Resource Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst recurringWindow = new dynatrace.MaintenanceWindows(\"recurring_window\", {\n    name: \"Example recurring #name#\",\n    description: \"Example description\",\n    filter: \"matchesValue(result.state, \\\"FAIL\\\")\",\n    autoDelete: true,\n    enabled: true,\n    objectScopes: {\n        syntheticMonitors: {\n            disableSyntheticMonitorFilter: \"name == \\\"my-name\\\"\",\n            disableSyntheticMonitors: true,\n        },\n    },\n    schedule: {\n        duration: 60,\n        timezone: \"UTC\",\n        trigger: {\n            type: \"time\",\n            recurring: {\n                time: \"12:00:00\",\n                earliestStart: \"2100-01-01\",\n                until: \"2100-01-01\",\n            },\n        },\n    },\n});\nconst onceWindow = new dynatrace.MaintenanceWindows(\"once_window\", {\n    name: \"Example once #name#\",\n    description: \"Example description\",\n    filter: \"matchesValue(result.state, \\\"FAIL\\\")\",\n    autoDelete: true,\n    enabled: true,\n    schedule: {\n        duration: 60,\n        timezone: \"UTC\",\n        trigger: {\n            type: \"once\",\n            once: {\n                date: \"2100-01-01T00:00:00\",\n            },\n        },\n    },\n});\n```\n```python\nimport pulumi\nimport pulumiverse_dynatrace as dynatrace\n\nrecurring_window = dynatrace.MaintenanceWindows(\"recurring_window\",\n    name=\"Example recurring #name#\",\n    description=\"Example description\",\n    filter=\"matchesValue(result.state, \\\"FAIL\\\")\",\n    auto_delete=True,\n    enabled=True,\n    object_scopes={\n        \"synthetic_monitors\": {\n            \"disable_synthetic_monitor_filter\": \"name == \\\"my-name\\\"\",\n            \"disable_synthetic_monitors\": True,\n        },\n    },\n    schedule={\n        \"duration\": 60,\n        \"timezone\": \"UTC\",\n        \"trigger\": {\n            \"type\": \"time\",\n            \"recurring\": {\n                \"time\": \"12:00:00\",\n                \"earliest_start\": \"2100-01-01\",\n                \"until\": \"2100-01-01\",\n            },\n        },\n    })\nonce_window = dynatrace.MaintenanceWindows(\"once_window\",\n    name=\"Example once #name#\",\n    description=\"Example description\",\n    filter=\"matchesValue(result.state, \\\"FAIL\\\")\",\n    auto_delete=True,\n    enabled=True,\n    schedule={\n        \"duration\": 60,\n        \"timezone\": \"UTC\",\n        \"trigger\": {\n            \"type\": \"once\",\n            \"once\": {\n                \"date\": \"2100-01-01T00:00:00\",\n            },\n        },\n    })\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var recurringWindow = new Dynatrace.MaintenanceWindows(\"recurring_window\", new()\n    {\n        Name = \"Example recurring #name#\",\n        Description = \"Example description\",\n        Filter = \"matchesValue(result.state, \\\"FAIL\\\")\",\n        AutoDelete = true,\n        Enabled = true,\n        ObjectScopes = new Dynatrace.Inputs.MaintenanceWindowsObjectScopesArgs\n        {\n            SyntheticMonitors = new Dynatrace.Inputs.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs\n            {\n                DisableSyntheticMonitorFilter = \"name == \\\"my-name\\\"\",\n                DisableSyntheticMonitors = true,\n            },\n        },\n        Schedule = new Dynatrace.Inputs.MaintenanceWindowsScheduleArgs\n        {\n            Duration = 60,\n            Timezone = \"UTC\",\n            Trigger = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerArgs\n            {\n                Type = \"time\",\n                Recurring = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerRecurringArgs\n                {\n                    Time = \"12:00:00\",\n                    EarliestStart = \"2100-01-01\",\n                    Until = \"2100-01-01\",\n                },\n            },\n        },\n    });\n\n    var onceWindow = new Dynatrace.MaintenanceWindows(\"once_window\", new()\n    {\n        Name = \"Example once #name#\",\n        Description = \"Example description\",\n        Filter = \"matchesValue(result.state, \\\"FAIL\\\")\",\n        AutoDelete = true,\n        Enabled = true,\n        Schedule = new Dynatrace.Inputs.MaintenanceWindowsScheduleArgs\n        {\n            Duration = 60,\n            Timezone = \"UTC\",\n            Trigger = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerArgs\n            {\n                Type = \"once\",\n                Once = new Dynatrace.Inputs.MaintenanceWindowsScheduleTriggerOnceArgs\n                {\n                    Date = \"2100-01-01T00:00:00\",\n                },\n            },\n        },\n    });\n\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\t_, err := dynatrace.NewMaintenanceWindows(ctx, \"recurring_window\", \u0026dynatrace.MaintenanceWindowsArgs{\n\t\t\tName:        pulumi.String(\"Example recurring #name#\"),\n\t\t\tDescription: pulumi.String(\"Example description\"),\n\t\t\tFilter:      pulumi.String(\"matchesValue(result.state, \\\"FAIL\\\")\"),\n\t\t\tAutoDelete:  pulumi.Bool(true),\n\t\t\tEnabled:     pulumi.Bool(true),\n\t\t\tObjectScopes: \u0026dynatrace.MaintenanceWindowsObjectScopesArgs{\n\t\t\t\tSyntheticMonitors: \u0026dynatrace.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs{\n\t\t\t\t\tDisableSyntheticMonitorFilter: pulumi.String(\"name == \\\"my-name\\\"\"),\n\t\t\t\t\tDisableSyntheticMonitors:      pulumi.Bool(true),\n\t\t\t\t},\n\t\t\t},\n\t\t\tSchedule: \u0026dynatrace.MaintenanceWindowsScheduleArgs{\n\t\t\t\tDuration: pulumi.Int(60),\n\t\t\t\tTimezone: pulumi.String(\"UTC\"),\n\t\t\t\tTrigger: \u0026dynatrace.MaintenanceWindowsScheduleTriggerArgs{\n\t\t\t\t\tType: pulumi.String(\"time\"),\n\t\t\t\t\tRecurring: \u0026dynatrace.MaintenanceWindowsScheduleTriggerRecurringArgs{\n\t\t\t\t\t\tTime:          pulumi.String(\"12:00:00\"),\n\t\t\t\t\t\tEarliestStart: pulumi.String(\"2100-01-01\"),\n\t\t\t\t\t\tUntil:         pulumi.String(\"2100-01-01\"),\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\t_, err = dynatrace.NewMaintenanceWindows(ctx, \"once_window\", \u0026dynatrace.MaintenanceWindowsArgs{\n\t\t\tName:        pulumi.String(\"Example once #name#\"),\n\t\t\tDescription: pulumi.String(\"Example description\"),\n\t\t\tFilter:      pulumi.String(\"matchesValue(result.state, \\\"FAIL\\\")\"),\n\t\t\tAutoDelete:  pulumi.Bool(true),\n\t\t\tEnabled:     pulumi.Bool(true),\n\t\t\tSchedule: \u0026dynatrace.MaintenanceWindowsScheduleArgs{\n\t\t\t\tDuration: pulumi.Int(60),\n\t\t\t\tTimezone: pulumi.String(\"UTC\"),\n\t\t\t\tTrigger: \u0026dynatrace.MaintenanceWindowsScheduleTriggerArgs{\n\t\t\t\t\tType: pulumi.String(\"once\"),\n\t\t\t\t\tOnce: \u0026dynatrace.MaintenanceWindowsScheduleTriggerOnceArgs{\n\t\t\t\t\t\tDate: pulumi.String(\"2100-01-01T00:00:00\"),\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\nresource \"dynatrace_maintenance_windows\" \"recurring_window\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  name        = \"Example recurring #name#\"\n  description = \"Example description\"\n  filter      = \"matchesValue(result.state, \\\"FAIL\\\")\"\n  auto_delete = true\n  enabled     = true\n  object_scopes {\n    synthetic_monitors {\n      disable_synthetic_monitor_filter = \"name == \\\"my-name\\\"\"\n      disable_synthetic_monitors       = true\n    }\n  }\n  schedule {\n    duration = 60\n    timezone = \"UTC\"\n    trigger {\n      type = \"time\"\n      recurring {\n        time           = \"12:00:00\"\n        earliest_start = \"2100-01-01\"\n        until          = \"2100-01-01\"\n      }\n    }\n  }\n}\nresource \"dynatrace_maintenance_windows\" \"once_window\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  name        = \"Example once #name#\"\n  description = \"Example description\"\n  filter      = \"matchesValue(result.state, \\\"FAIL\\\")\"\n  auto_delete = true\n  enabled     = true\n  schedule {\n    duration = 60\n    timezone = \"UTC\"\n    trigger {\n      type = \"once\"\n      once {\n        date = \"2100-01-01T00:00:00\"\n      }\n    }\n  }\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.MaintenanceWindows;\nimport com.pulumi.dynatrace.MaintenanceWindowsArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsObjectScopesArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleTriggerArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleTriggerRecurringArgs;\nimport com.pulumi.dynatrace.inputs.MaintenanceWindowsScheduleTriggerOnceArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        var recurringWindow = new MaintenanceWindows(\"recurringWindow\", MaintenanceWindowsArgs.builder()\n            .name(\"Example recurring #name#\")\n            .description(\"Example description\")\n            .filter(\"matchesValue(result.state, \\\"FAIL\\\")\")\n            .autoDelete(true)\n            .enabled(true)\n            .objectScopes(MaintenanceWindowsObjectScopesArgs.builder()\n                .syntheticMonitors(MaintenanceWindowsObjectScopesSyntheticMonitorsArgs.builder()\n                    .disableSyntheticMonitorFilter(\"name == \\\"my-name\\\"\")\n                    .disableSyntheticMonitors(true)\n                    .build())\n                .build())\n            .schedule(MaintenanceWindowsScheduleArgs.builder()\n                .duration(60)\n                .timezone(\"UTC\")\n                .trigger(MaintenanceWindowsScheduleTriggerArgs.builder()\n                    .type(\"time\")\n                    .recurring(MaintenanceWindowsScheduleTriggerRecurringArgs.builder()\n                        .time(\"12:00:00\")\n                        .earliestStart(\"2100-01-01\")\n                        .until(\"2100-01-01\")\n                        .build())\n                    .build())\n                .build())\n            .build());\n\n        var onceWindow = new MaintenanceWindows(\"onceWindow\", MaintenanceWindowsArgs.builder()\n            .name(\"Example once #name#\")\n            .description(\"Example description\")\n            .filter(\"matchesValue(result.state, \\\"FAIL\\\")\")\n            .autoDelete(true)\n            .enabled(true)\n            .schedule(MaintenanceWindowsScheduleArgs.builder()\n                .duration(60)\n                .timezone(\"UTC\")\n                .trigger(MaintenanceWindowsScheduleTriggerArgs.builder()\n                    .type(\"once\")\n                    .once(MaintenanceWindowsScheduleTriggerOnceArgs.builder()\n                        .date(\"2100-01-01T00:00:00\")\n                        .build())\n                    .build())\n                .build())\n            .build());\n\n    }\n}\n```\n```yaml\nresources:\n  recurringWindow:\n    type: dynatrace:MaintenanceWindows\n    name: recurring_window\n    properties:\n      name: 'Example recurring #name#'\n      description: Example description\n      filter: matchesValue(result.state, \"FAIL\")\n      autoDelete: true\n      enabled: true\n      objectScopes:\n        syntheticMonitors:\n          disableSyntheticMonitorFilter: name == \"my-name\"\n          disableSyntheticMonitors: true\n      schedule:\n        duration: 60\n        timezone: UTC\n        trigger:\n          type: time\n          recurring:\n            time: 12:00:00\n            earliestStart: 2100-01-01\n            until: 2100-01-01\n  onceWindow:\n    type: dynatrace:MaintenanceWindows\n    name: once_window\n    properties:\n      name: 'Example once #name#'\n      description: Example description\n      filter: matchesValue(result.state, \"FAIL\")\n      autoDelete: true\n      enabled: true\n      schedule:\n        duration: 60\n        timezone: UTC\n        trigger:\n          type: once\n          once:\n            date: 2100-01-01T00:00:00\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
             "properties": {
                 "autoDelete": {
                     "type": "boolean",
@@ -856233,7 +856165,7 @@
             }
         },
         "dynatrace:index/networkMonitor:NetworkMonitor": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Network availability monitors - https://docs.dynatrace.com/docs/platform-modules/digital-experience/synthetic-monitoring/general-information/network-availability-monitors\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.NetworkMonitor`\" pulumi-lang-dotnet=\" dynatrace.NetworkMonitor`\" pulumi-lang-go=\" NetworkMonitor`\" pulumi-lang-python=\" NetworkMonitor`\" pulumi-lang-yaml=\" dynatrace.NetworkMonitor`\" pulumi-lang-java=\" dynatrace.NetworkMonitor`\" pulumi-lang-hcl=\" dynatrace_network_monitor`\"\u003e dynatrace.NetworkMonitor`\u003c/span\u003e downloads all existing network monitor configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n## Resource Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst location = dynatrace.getSyntheticLocation({\n    name: \"Location\",\n});\nconst dNSTest = new dynatrace.NetworkMonitor(\"DNS_Test\", {\n    name: \"DNS Test\",\n    description: \"This is an example DNS test\",\n    type: \"MULTI_PROTOCOL\",\n    enabled: false,\n    frequencyMin: 15,\n    locations: [location.then(location =\u003e location.id)],\n    outageHandling: {\n        globalConsecutiveOutageCountThreshold: 1,\n        globalOutages: true,\n    },\n    performanceThresholds: {\n        enabled: true,\n        thresholds: {\n            thresholds: [{\n                aggregation: \"AVG\",\n                dealertingSamples: 5,\n                samples: 5,\n                stepIndex: 0,\n                threshold: 100,\n                violatingSamples: 3,\n            }],\n        },\n    },\n    steps: [{\n        steps: [{\n            name: \"DNS Test\",\n            requestType: \"DNS\",\n            targetLists: [\n                \"google.com\",\n                \"yahoo.com\",\n            ],\n            properties: {\n                DNS_RECORD_TYPES: \"A\",\n                EXECUTION_TIMEOUT: \"PT2S\",\n            },\n            constraints: [{\n                constraints: [{\n                    type: \"SUCCESS_RATE_PERCENT\",\n                    properties: {\n                        value: \"90\",\n                        operator: \"\u003e=\",\n                    },\n                }],\n            }],\n            requestConfigurations: [{\n                requestConfigurations: [{\n                    constraints: [{\n                        constraints: [{\n                            type: \"DNS_STATUS_CODE\",\n                            properties: {\n                                operator: \"=\",\n                                statusCode: \"0\",\n                            },\n                        }],\n                    }],\n                }],\n            }],\n        }],\n    }],\n    tags: [{\n        tags: [{\n            context: \"CONTEXTLESS\",\n            key: \"Key1\",\n            source: \"USER\",\n            value: \"Value1\",\n        }],\n    }],\n});\n```\n```python\nimport pulumi\nimport pulumi_dynatrace as dynatrace\nimport pulumiverse_dynatrace as dynatrace\n\nlocation = dynatrace.get_synthetic_location(name=\"Location\")\nd_ns_test = dynatrace.NetworkMonitor(\"DNS_Test\",\n    name=\"DNS Test\",\n    description=\"This is an example DNS test\",\n    type=\"MULTI_PROTOCOL\",\n    enabled=False,\n    frequency_min=15,\n    locations=[location.id],\n    outage_handling={\n        \"global_consecutive_outage_count_threshold\": 1,\n        \"global_outages\": True,\n    },\n    performance_thresholds={\n        \"enabled\": True,\n        \"thresholds\": {\n            \"thresholds\": [{\n                \"aggregation\": \"AVG\",\n                \"dealerting_samples\": 5,\n                \"samples\": 5,\n                \"step_index\": 0,\n                \"threshold\": float(100),\n                \"violating_samples\": 3,\n            }],\n        },\n    },\n    steps=[{\n        \"steps\": [{\n            \"name\": \"DNS Test\",\n            \"request_type\": \"DNS\",\n            \"target_lists\": [\n                \"google.com\",\n                \"yahoo.com\",\n            ],\n            \"properties\": {\n                \"DNS_RECORD_TYPES\": \"A\",\n                \"EXECUTION_TIMEOUT\": \"PT2S\",\n            },\n            \"constraints\": [{\n                \"constraints\": [{\n                    \"type\": \"SUCCESS_RATE_PERCENT\",\n                    \"properties\": {\n                        \"value\": \"90\",\n                        \"operator\": \"\u003e=\",\n                    },\n                }],\n            }],\n            \"request_configurations\": [{\n                \"request_configurations\": [{\n                    \"constraints\": [{\n                        \"constraints\": [{\n                            \"type\": \"DNS_STATUS_CODE\",\n                            \"properties\": {\n                                \"operator\": \"=\",\n                                \"statusCode\": \"0\",\n                            },\n                        }],\n                    }],\n                }],\n            }],\n        }],\n    }],\n    tags=[{\n        \"tags\": [{\n            \"context\": \"CONTEXTLESS\",\n            \"key\": \"Key1\",\n            \"source\": \"USER\",\n            \"value\": \"Value1\",\n        }],\n    }])\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var location = Dynatrace.GetSyntheticLocation.Invoke(new()\n    {\n        Name = \"Location\",\n    });\n\n    var dNSTest = new Dynatrace.NetworkMonitor(\"DNS_Test\", new()\n    {\n        Name = \"DNS Test\",\n        Description = \"This is an example DNS test\",\n        Type = \"MULTI_PROTOCOL\",\n        Enabled = false,\n        FrequencyMin = 15,\n        Locations = new[]\n        {\n            location.Apply(getSyntheticLocationResult =\u003e getSyntheticLocationResult.Id),\n        },\n        OutageHandling = new Dynatrace.Inputs.NetworkMonitorOutageHandlingArgs\n        {\n            GlobalConsecutiveOutageCountThreshold = 1,\n            GlobalOutages = true,\n        },\n        PerformanceThresholds = new Dynatrace.Inputs.NetworkMonitorPerformanceThresholdsArgs\n        {\n            Enabled = true,\n            Thresholds = new Dynatrace.Inputs.NetworkMonitorPerformanceThresholdsThresholdsArgs\n            {\n                Thresholds = new[]\n                {\n                    new Dynatrace.Inputs.NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs\n                    {\n                        Aggregation = \"AVG\",\n                        DealertingSamples = 5,\n                        Samples = 5,\n                        StepIndex = 0,\n                        Threshold = 100.0,\n                        ViolatingSamples = 3,\n                    },\n                },\n            },\n        },\n        Steps = new[]\n        {\n            new Dynatrace.Inputs.NetworkMonitorStepArgs\n            {\n                Steps = new[]\n                {\n                    new Dynatrace.Inputs.NetworkMonitorStepStepArgs\n                    {\n                        Name = \"DNS Test\",\n                        RequestType = \"DNS\",\n                        TargetLists = new[]\n                        {\n                            \"google.com\",\n                            \"yahoo.com\",\n                        },\n                        Properties = \n                        {\n                            { \"DNS_RECORD_TYPES\", \"A\" },\n                            { \"EXECUTION_TIMEOUT\", \"PT2S\" },\n                        },\n                        Constraints = new[]\n                        {\n                            new Dynatrace.Inputs.NetworkMonitorStepStepConstraintArgs\n                            {\n                                Constraints = new[]\n                                {\n                                    new Dynatrace.Inputs.NetworkMonitorStepStepConstraintConstraintArgs\n                                    {\n                                        Type = \"SUCCESS_RATE_PERCENT\",\n                                        Properties = \n                                        {\n                                            { \"value\", \"90\" },\n                                            { \"operator\", \"\u003e=\" },\n                                        },\n                                    },\n                                },\n                            },\n                        },\n                        RequestConfigurations = new[]\n                        {\n                            new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationArgs\n                            {\n                                RequestConfigurations = new[]\n                                {\n                                    new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs\n                                    {\n                                        Constraints = new[]\n                                        {\n                                            new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs\n                                            {\n                                                Constraints = new[]\n                                                {\n                                                    new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs\n                                                    {\n                                                        Type = \"DNS_STATUS_CODE\",\n                                                        Properties = \n                                                        {\n                                                            { \"operator\", \"=\" },\n                                                            { \"statusCode\", \"0\" },\n                                                        },\n                                                    },\n                                                },\n                                            },\n                                        },\n                                    },\n                                },\n                            },\n                        },\n                    },\n                },\n            },\n        },\n        Tags = new[]\n        {\n            new Dynatrace.Inputs.NetworkMonitorTagArgs\n            {\n                Tags = new[]\n                {\n                    new Dynatrace.Inputs.NetworkMonitorTagTagArgs\n                    {\n                        Context = \"CONTEXTLESS\",\n                        Key = \"Key1\",\n                        Source = \"USER\",\n                        Value = \"Value1\",\n                    },\n                },\n            },\n        },\n    });\n\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\tlocation, err := dynatrace.GetSyntheticLocation(ctx, \u0026dynatrace.LookupSyntheticLocationArgs{\n\t\t\tName: pulumi.StringRef(\"Location\"),\n\t\t}, nil)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\t_, err = dynatrace.NewNetworkMonitor(ctx, \"DNS_Test\", \u0026dynatrace.NetworkMonitorArgs{\n\t\t\tName:         pulumi.String(\"DNS Test\"),\n\t\t\tDescription:  pulumi.String(\"This is an example DNS test\"),\n\t\t\tType:         pulumi.String(\"MULTI_PROTOCOL\"),\n\t\t\tEnabled:      pulumi.Bool(false),\n\t\t\tFrequencyMin: pulumi.Int(15),\n\t\t\tLocations: pulumi.StringArray{\n\t\t\t\tpulumi.String(location.Id),\n\t\t\t},\n\t\t\tOutageHandling: \u0026dynatrace.NetworkMonitorOutageHandlingArgs{\n\t\t\t\tGlobalConsecutiveOutageCountThreshold: pulumi.Int(1),\n\t\t\t\tGlobalOutages:                         pulumi.Bool(true),\n\t\t\t},\n\t\t\tPerformanceThresholds: \u0026dynatrace.NetworkMonitorPerformanceThresholdsArgs{\n\t\t\t\tEnabled: pulumi.Bool(true),\n\t\t\t\tThresholds: \u0026dynatrace.NetworkMonitorPerformanceThresholdsThresholdsArgs{\n\t\t\t\t\tThresholds: dynatrace.NetworkMonitorPerformanceThresholdsThresholdsThresholdArray{\n\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs{\n\t\t\t\t\t\t\tAggregation:       pulumi.String(\"AVG\"),\n\t\t\t\t\t\t\tDealertingSamples: pulumi.Int(5),\n\t\t\t\t\t\t\tSamples:           pulumi.Int(5),\n\t\t\t\t\t\t\tStepIndex:         pulumi.Int(0),\n\t\t\t\t\t\t\tThreshold:         pulumi.Float64(100),\n\t\t\t\t\t\t\tViolatingSamples:  pulumi.Int(3),\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t\tSteps: dynatrace.NetworkMonitorStepArray{\n\t\t\t\t\u0026dynatrace.NetworkMonitorStepArgs{\n\t\t\t\t\tSteps: dynatrace.NetworkMonitorStepStepArray{\n\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepArgs{\n\t\t\t\t\t\t\tName:        pulumi.String(\"DNS Test\"),\n\t\t\t\t\t\t\tRequestType: pulumi.String(\"DNS\"),\n\t\t\t\t\t\t\tTargetLists: pulumi.StringArray{\n\t\t\t\t\t\t\t\tpulumi.String(\"google.com\"),\n\t\t\t\t\t\t\t\tpulumi.String(\"yahoo.com\"),\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tProperties: pulumi.StringMap{\n\t\t\t\t\t\t\t\t\"DNS_RECORD_TYPES\":  pulumi.String(\"A\"),\n\t\t\t\t\t\t\t\t\"EXECUTION_TIMEOUT\": pulumi.String(\"PT2S\"),\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepConstraintArray{\n\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepConstraintArgs{\n\t\t\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepConstraintConstraintArray{\n\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepConstraintConstraintArgs{\n\t\t\t\t\t\t\t\t\t\t\tType: pulumi.String(\"SUCCESS_RATE_PERCENT\"),\n\t\t\t\t\t\t\t\t\t\t\tProperties: pulumi.StringMap{\n\t\t\t\t\t\t\t\t\t\t\t\t\"value\":    pulumi.String(\"90\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\"operator\": pulumi.String(\"\u003e=\"),\n\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tRequestConfigurations: dynatrace.NetworkMonitorStepStepRequestConfigurationArray{\n\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationArgs{\n\t\t\t\t\t\t\t\t\tRequestConfigurations: dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArray{\n\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs{\n\t\t\t\t\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArray{\n\t\t\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs{\n\t\t\t\t\t\t\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArray{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tType: pulumi.String(\"DNS_STATUS_CODE\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tProperties: pulumi.StringMap{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"operator\":   pulumi.String(\"=\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"statusCode\": pulumi.String(\"0\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t\tTags: dynatrace.NetworkMonitorTagArray{\n\t\t\t\t\u0026dynatrace.NetworkMonitorTagArgs{\n\t\t\t\t\tTags: dynatrace.NetworkMonitorTagTagArray{\n\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorTagTagArgs{\n\t\t\t\t\t\t\tContext: pulumi.String(\"CONTEXTLESS\"),\n\t\t\t\t\t\t\tKey:     pulumi.String(\"Key1\"),\n\t\t\t\t\t\t\tSource:  pulumi.String(\"USER\"),\n\t\t\t\t\t\t\tValue:   pulumi.String(\"Value1\"),\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\ndata \"dynatrace_synthetic_location\" \"location\" {\n  name = \"Location\"\n}\n\nresource \"dynatrace_network_monitor\" \"DNS_Test\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  name          = \"DNS Test\"\n  description   = \"This is an example DNS test\"\n  type          = \"MULTI_PROTOCOL\"\n  enabled       = false\n  frequency_min = 15\n  locations     = [data.dynatrace_synthetic_location.location.id]\n  outage_handling {\n    global_consecutive_outage_count_threshold = 1\n    global_outages                            = true\n  }\n  performance_thresholds {\n    enabled = true\n    thresholds {\n      threshold {\n        aggregation        = \"AVG\"\n        dealerting_samples = 5\n        samples            = 5\n        step_index         = 0\n        threshold          = 100\n        violating_samples  = 3\n      }\n    }\n  }\n  steps {\n    step {\n      name         = \"DNS Test\"\n      request_type = \"DNS\"\n      target_list  = [\"google.com\", \"yahoo.com\"]\n      properties = {\n        \"DNS_RECORD_TYPES\"  = \"A\"\n        \"EXECUTION_TIMEOUT\" = \"PT2S\"\n      }\n      constraints {\n        constraint {\n          type = \"SUCCESS_RATE_PERCENT\"\n          properties = {\n            \"value\"    = \"90\"\n            \"operator\" = \"\u003e=\"\n          }\n        }\n      }\n      request_configurations {\n        request_configuration {\n          constraints {\n            constraint {\n              type = \"DNS_STATUS_CODE\"\n              properties = {\n                \"operator\"   = \"=\"\n                \"statusCode\" = \"0\"\n              }\n            }\n          }\n        }\n      }\n    }\n  }\n  tags {\n    tag {\n      context = \"CONTEXTLESS\"\n      key     = \"Key1\"\n      source  = \"USER\"\n      value   = \"Value1\"\n    }\n  }\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.DynatraceFunctions;\nimport com.pulumi.dynatrace.inputs.GetSyntheticLocationArgs;\nimport com.pulumi.dynatrace.NetworkMonitor;\nimport com.pulumi.dynatrace.NetworkMonitorArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorOutageHandlingArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorPerformanceThresholdsArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorPerformanceThresholdsThresholdsArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepConstraintConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorTagArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorTagTagArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        final var location = DynatraceFunctions.getSyntheticLocation(GetSyntheticLocationArgs.builder()\n            .name(\"Location\")\n            .build());\n\n        var dNSTest = new NetworkMonitor(\"dNSTest\", NetworkMonitorArgs.builder()\n            .name(\"DNS Test\")\n            .description(\"This is an example DNS test\")\n            .type(\"MULTI_PROTOCOL\")\n            .enabled(false)\n            .frequencyMin(15)\n            .locations(location.id())\n            .outageHandling(NetworkMonitorOutageHandlingArgs.builder()\n                .globalConsecutiveOutageCountThreshold(1)\n                .globalOutages(true)\n                .build())\n            .performanceThresholds(NetworkMonitorPerformanceThresholdsArgs.builder()\n                .enabled(true)\n                .thresholds(NetworkMonitorPerformanceThresholdsThresholdsArgs.builder()\n                    .thresholds(NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs.builder()\n                        .aggregation(\"AVG\")\n                        .dealertingSamples(5)\n                        .samples(5)\n                        .stepIndex(0)\n                        .threshold(100.0)\n                        .violatingSamples(3)\n                        .build())\n                    .build())\n                .build())\n            .steps(NetworkMonitorStepArgs.builder()\n                .steps(NetworkMonitorStepStepArgs.builder()\n                    .name(\"DNS Test\")\n                    .requestType(\"DNS\")\n                    .targetLists(                    \n                        \"google.com\",\n                        \"yahoo.com\")\n                    .properties(Map.ofEntries(\n                        Map.entry(\"DNS_RECORD_TYPES\", \"A\"),\n                        Map.entry(\"EXECUTION_TIMEOUT\", \"PT2S\")\n                    ))\n                    .constraints(NetworkMonitorStepStepConstraintArgs.builder()\n                        .constraints(NetworkMonitorStepStepConstraintConstraintArgs.builder()\n                            .type(\"SUCCESS_RATE_PERCENT\")\n                            .properties(Map.ofEntries(\n                                Map.entry(\"value\", \"90\"),\n                                Map.entry(\"operator\", \"\u003e=\")\n                            ))\n                            .build())\n                        .build())\n                    .requestConfigurations(NetworkMonitorStepStepRequestConfigurationArgs.builder()\n                        .requestConfigurations(NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs.builder()\n                            .constraints(NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs.builder()\n                                .constraints(NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs.builder()\n                                    .type(\"DNS_STATUS_CODE\")\n                                    .properties(Map.ofEntries(\n                                        Map.entry(\"operator\", \"=\"),\n                                        Map.entry(\"statusCode\", \"0\")\n                                    ))\n                                    .build())\n                                .build())\n                            .build())\n                        .build())\n                    .build())\n                .build())\n            .tags(NetworkMonitorTagArgs.builder()\n                .tags(NetworkMonitorTagTagArgs.builder()\n                    .context(\"CONTEXTLESS\")\n                    .key(\"Key1\")\n                    .source(\"USER\")\n                    .value(\"Value1\")\n                    .build())\n                .build())\n            .build());\n\n    }\n}\n```\n```yaml\nresources:\n  dNSTest:\n    type: dynatrace:NetworkMonitor\n    name: DNS_Test\n    properties:\n      name: DNS Test\n      description: This is an example DNS test\n      type: MULTI_PROTOCOL\n      enabled: false\n      frequencyMin: 15\n      locations:\n        - ${location.id}\n      outageHandling:\n        globalConsecutiveOutageCountThreshold: 1\n        globalOutages: true\n      performanceThresholds:\n        enabled: true\n        thresholds:\n          thresholds:\n            - aggregation: AVG\n              dealertingSamples: 5\n              samples: 5\n              stepIndex: 0\n              threshold: 100\n              violatingSamples: 3\n      steps:\n        - steps:\n            - name: DNS Test\n              requestType: DNS\n              targetLists:\n                - google.com\n                - yahoo.com\n              properties:\n                DNS_RECORD_TYPES: A\n                EXECUTION_TIMEOUT: PT2S\n              constraints:\n                - constraints:\n                    - type: SUCCESS_RATE_PERCENT\n                      properties:\n                        value: '90'\n                        operator: '\u003e='\n              requestConfigurations:\n                - requestConfigurations:\n                    - constraints:\n                        - constraints:\n                            - type: DNS_STATUS_CODE\n                              properties:\n                                operator: =\n                                statusCode: '0'\n      tags:\n        - tags:\n            - context: CONTEXTLESS\n              key: Key1\n              source: USER\n              value: Value1\nvariables:\n  location:\n    fn::invoke:\n      function: dynatrace:getSyntheticLocation\n      arguments:\n        name: Location\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
+            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n\u003e The network availability monitor API is eventually consistent. For a short time after `pulumi up` (typically less than a minute), the API may still return the previous values. A `pulumi preview` executed within that timeframe can therefore show a diff, which disappears once the changes have propagated.\n\n## Dynatrace Documentation\n\n- Network availability monitors - https://docs.dynatrace.com/docs/platform-modules/digital-experience/synthetic-monitoring/general-information/network-availability-monitors\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.NetworkMonitor`\" pulumi-lang-dotnet=\" dynatrace.NetworkMonitor`\" pulumi-lang-go=\" NetworkMonitor`\" pulumi-lang-python=\" NetworkMonitor`\" pulumi-lang-yaml=\" dynatrace.NetworkMonitor`\" pulumi-lang-java=\" dynatrace.NetworkMonitor`\" pulumi-lang-hcl=\" dynatrace_network_monitor`\"\u003e dynatrace.NetworkMonitor`\u003c/span\u003e downloads all existing network monitor configuration\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n## Resource Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst location = dynatrace.getSyntheticLocation({\n    name: \"Location\",\n});\nconst dNSTest = new dynatrace.NetworkMonitor(\"DNS_Test\", {\n    name: \"DNS Test\",\n    description: \"This is an example DNS test\",\n    type: \"MULTI_PROTOCOL\",\n    enabled: false,\n    frequencyMin: 15,\n    locations: [location.then(location =\u003e location.id)],\n    outageHandling: {\n        globalConsecutiveOutageCountThreshold: 1,\n        globalOutages: true,\n    },\n    performanceThresholds: {\n        enabled: true,\n        thresholds: {\n            thresholds: [{\n                aggregation: \"AVG\",\n                dealertingSamples: 5,\n                samples: 5,\n                stepIndex: 0,\n                threshold: 100,\n                violatingSamples: 3,\n            }],\n        },\n    },\n    steps: [{\n        steps: [{\n            name: \"DNS Test\",\n            requestType: \"DNS\",\n            targetLists: [\n                \"google.com\",\n                \"yahoo.com\",\n            ],\n            properties: {\n                DNS_RECORD_TYPES: \"A\",\n                EXECUTION_TIMEOUT: \"PT2S\",\n            },\n            constraints: [{\n                constraints: [{\n                    type: \"SUCCESS_RATE_PERCENT\",\n                    properties: {\n                        value: \"90\",\n                        operator: \"\u003e=\",\n                    },\n                }],\n            }],\n            requestConfigurations: [{\n                requestConfigurations: [{\n                    constraints: [{\n                        constraints: [{\n                            type: \"DNS_STATUS_CODE\",\n                            properties: {\n                                operator: \"=\",\n                                statusCode: \"0\",\n                            },\n                        }],\n                    }],\n                }],\n            }],\n        }],\n    }],\n    tags: [{\n        tags: [{\n            context: \"CONTEXTLESS\",\n            key: \"Key1\",\n            source: \"USER\",\n            value: \"Value1\",\n        }],\n    }],\n});\n```\n```python\nimport pulumi\nimport pulumi_dynatrace as dynatrace\nimport pulumiverse_dynatrace as dynatrace\n\nlocation = dynatrace.get_synthetic_location(name=\"Location\")\nd_ns_test = dynatrace.NetworkMonitor(\"DNS_Test\",\n    name=\"DNS Test\",\n    description=\"This is an example DNS test\",\n    type=\"MULTI_PROTOCOL\",\n    enabled=False,\n    frequency_min=15,\n    locations=[location.id],\n    outage_handling={\n        \"global_consecutive_outage_count_threshold\": 1,\n        \"global_outages\": True,\n    },\n    performance_thresholds={\n        \"enabled\": True,\n        \"thresholds\": {\n            \"thresholds\": [{\n                \"aggregation\": \"AVG\",\n                \"dealerting_samples\": 5,\n                \"samples\": 5,\n                \"step_index\": 0,\n                \"threshold\": float(100),\n                \"violating_samples\": 3,\n            }],\n        },\n    },\n    steps=[{\n        \"steps\": [{\n            \"name\": \"DNS Test\",\n            \"request_type\": \"DNS\",\n            \"target_lists\": [\n                \"google.com\",\n                \"yahoo.com\",\n            ],\n            \"properties\": {\n                \"DNS_RECORD_TYPES\": \"A\",\n                \"EXECUTION_TIMEOUT\": \"PT2S\",\n            },\n            \"constraints\": [{\n                \"constraints\": [{\n                    \"type\": \"SUCCESS_RATE_PERCENT\",\n                    \"properties\": {\n                        \"value\": \"90\",\n                        \"operator\": \"\u003e=\",\n                    },\n                }],\n            }],\n            \"request_configurations\": [{\n                \"request_configurations\": [{\n                    \"constraints\": [{\n                        \"constraints\": [{\n                            \"type\": \"DNS_STATUS_CODE\",\n                            \"properties\": {\n                                \"operator\": \"=\",\n                                \"statusCode\": \"0\",\n                            },\n                        }],\n                    }],\n                }],\n            }],\n        }],\n    }],\n    tags=[{\n        \"tags\": [{\n            \"context\": \"CONTEXTLESS\",\n            \"key\": \"Key1\",\n            \"source\": \"USER\",\n            \"value\": \"Value1\",\n        }],\n    }])\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var location = Dynatrace.GetSyntheticLocation.Invoke(new()\n    {\n        Name = \"Location\",\n    });\n\n    var dNSTest = new Dynatrace.NetworkMonitor(\"DNS_Test\", new()\n    {\n        Name = \"DNS Test\",\n        Description = \"This is an example DNS test\",\n        Type = \"MULTI_PROTOCOL\",\n        Enabled = false,\n        FrequencyMin = 15,\n        Locations = new[]\n        {\n            location.Apply(getSyntheticLocationResult =\u003e getSyntheticLocationResult.Id),\n        },\n        OutageHandling = new Dynatrace.Inputs.NetworkMonitorOutageHandlingArgs\n        {\n            GlobalConsecutiveOutageCountThreshold = 1,\n            GlobalOutages = true,\n        },\n        PerformanceThresholds = new Dynatrace.Inputs.NetworkMonitorPerformanceThresholdsArgs\n        {\n            Enabled = true,\n            Thresholds = new Dynatrace.Inputs.NetworkMonitorPerformanceThresholdsThresholdsArgs\n            {\n                Thresholds = new[]\n                {\n                    new Dynatrace.Inputs.NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs\n                    {\n                        Aggregation = \"AVG\",\n                        DealertingSamples = 5,\n                        Samples = 5,\n                        StepIndex = 0,\n                        Threshold = 100.0,\n                        ViolatingSamples = 3,\n                    },\n                },\n            },\n        },\n        Steps = new[]\n        {\n            new Dynatrace.Inputs.NetworkMonitorStepArgs\n            {\n                Steps = new[]\n                {\n                    new Dynatrace.Inputs.NetworkMonitorStepStepArgs\n                    {\n                        Name = \"DNS Test\",\n                        RequestType = \"DNS\",\n                        TargetLists = new[]\n                        {\n                            \"google.com\",\n                            \"yahoo.com\",\n                        },\n                        Properties = \n                        {\n                            { \"DNS_RECORD_TYPES\", \"A\" },\n                            { \"EXECUTION_TIMEOUT\", \"PT2S\" },\n                        },\n                        Constraints = new[]\n                        {\n                            new Dynatrace.Inputs.NetworkMonitorStepStepConstraintArgs\n                            {\n                                Constraints = new[]\n                                {\n                                    new Dynatrace.Inputs.NetworkMonitorStepStepConstraintConstraintArgs\n                                    {\n                                        Type = \"SUCCESS_RATE_PERCENT\",\n                                        Properties = \n                                        {\n                                            { \"value\", \"90\" },\n                                            { \"operator\", \"\u003e=\" },\n                                        },\n                                    },\n                                },\n                            },\n                        },\n                        RequestConfigurations = new[]\n                        {\n                            new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationArgs\n                            {\n                                RequestConfigurations = new[]\n                                {\n                                    new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs\n                                    {\n                                        Constraints = new[]\n                                        {\n                                            new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs\n                                            {\n                                                Constraints = new[]\n                                                {\n                                                    new Dynatrace.Inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs\n                                                    {\n                                                        Type = \"DNS_STATUS_CODE\",\n                                                        Properties = \n                                                        {\n                                                            { \"operator\", \"=\" },\n                                                            { \"statusCode\", \"0\" },\n                                                        },\n                                                    },\n                                                },\n                                            },\n                                        },\n                                    },\n                                },\n                            },\n                        },\n                    },\n                },\n            },\n        },\n        Tags = new[]\n        {\n            new Dynatrace.Inputs.NetworkMonitorTagArgs\n            {\n                Tags = new[]\n                {\n                    new Dynatrace.Inputs.NetworkMonitorTagTagArgs\n                    {\n                        Context = \"CONTEXTLESS\",\n                        Key = \"Key1\",\n                        Source = \"USER\",\n                        Value = \"Value1\",\n                    },\n                },\n            },\n        },\n    });\n\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\tlocation, err := dynatrace.GetSyntheticLocation(ctx, \u0026dynatrace.LookupSyntheticLocationArgs{\n\t\t\tName: pulumi.StringRef(\"Location\"),\n\t\t}, nil)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\t_, err = dynatrace.NewNetworkMonitor(ctx, \"DNS_Test\", \u0026dynatrace.NetworkMonitorArgs{\n\t\t\tName:         pulumi.String(\"DNS Test\"),\n\t\t\tDescription:  pulumi.String(\"This is an example DNS test\"),\n\t\t\tType:         pulumi.String(\"MULTI_PROTOCOL\"),\n\t\t\tEnabled:      pulumi.Bool(false),\n\t\t\tFrequencyMin: pulumi.Int(15),\n\t\t\tLocations: pulumi.StringArray{\n\t\t\t\tpulumi.String(location.Id),\n\t\t\t},\n\t\t\tOutageHandling: \u0026dynatrace.NetworkMonitorOutageHandlingArgs{\n\t\t\t\tGlobalConsecutiveOutageCountThreshold: pulumi.Int(1),\n\t\t\t\tGlobalOutages:                         pulumi.Bool(true),\n\t\t\t},\n\t\t\tPerformanceThresholds: \u0026dynatrace.NetworkMonitorPerformanceThresholdsArgs{\n\t\t\t\tEnabled: pulumi.Bool(true),\n\t\t\t\tThresholds: \u0026dynatrace.NetworkMonitorPerformanceThresholdsThresholdsArgs{\n\t\t\t\t\tThresholds: dynatrace.NetworkMonitorPerformanceThresholdsThresholdsThresholdArray{\n\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs{\n\t\t\t\t\t\t\tAggregation:       pulumi.String(\"AVG\"),\n\t\t\t\t\t\t\tDealertingSamples: pulumi.Int(5),\n\t\t\t\t\t\t\tSamples:           pulumi.Int(5),\n\t\t\t\t\t\t\tStepIndex:         pulumi.Int(0),\n\t\t\t\t\t\t\tThreshold:         pulumi.Float64(100),\n\t\t\t\t\t\t\tViolatingSamples:  pulumi.Int(3),\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t\tSteps: dynatrace.NetworkMonitorStepArray{\n\t\t\t\t\u0026dynatrace.NetworkMonitorStepArgs{\n\t\t\t\t\tSteps: dynatrace.NetworkMonitorStepStepArray{\n\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepArgs{\n\t\t\t\t\t\t\tName:        pulumi.String(\"DNS Test\"),\n\t\t\t\t\t\t\tRequestType: pulumi.String(\"DNS\"),\n\t\t\t\t\t\t\tTargetLists: pulumi.StringArray{\n\t\t\t\t\t\t\t\tpulumi.String(\"google.com\"),\n\t\t\t\t\t\t\t\tpulumi.String(\"yahoo.com\"),\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tProperties: pulumi.StringMap{\n\t\t\t\t\t\t\t\t\"DNS_RECORD_TYPES\":  pulumi.String(\"A\"),\n\t\t\t\t\t\t\t\t\"EXECUTION_TIMEOUT\": pulumi.String(\"PT2S\"),\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepConstraintArray{\n\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepConstraintArgs{\n\t\t\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepConstraintConstraintArray{\n\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepConstraintConstraintArgs{\n\t\t\t\t\t\t\t\t\t\t\tType: pulumi.String(\"SUCCESS_RATE_PERCENT\"),\n\t\t\t\t\t\t\t\t\t\t\tProperties: pulumi.StringMap{\n\t\t\t\t\t\t\t\t\t\t\t\t\"value\":    pulumi.String(\"90\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\"operator\": pulumi.String(\"\u003e=\"),\n\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tRequestConfigurations: dynatrace.NetworkMonitorStepStepRequestConfigurationArray{\n\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationArgs{\n\t\t\t\t\t\t\t\t\tRequestConfigurations: dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArray{\n\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs{\n\t\t\t\t\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArray{\n\t\t\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs{\n\t\t\t\t\t\t\t\t\t\t\t\t\tConstraints: dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArray{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tType: pulumi.String(\"DNS_STATUS_CODE\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tProperties: pulumi.StringMap{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"operator\":   pulumi.String(\"=\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"statusCode\": pulumi.String(\"0\"),\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t\tTags: dynatrace.NetworkMonitorTagArray{\n\t\t\t\t\u0026dynatrace.NetworkMonitorTagArgs{\n\t\t\t\t\tTags: dynatrace.NetworkMonitorTagTagArray{\n\t\t\t\t\t\t\u0026dynatrace.NetworkMonitorTagTagArgs{\n\t\t\t\t\t\t\tContext: pulumi.String(\"CONTEXTLESS\"),\n\t\t\t\t\t\t\tKey:     pulumi.String(\"Key1\"),\n\t\t\t\t\t\t\tSource:  pulumi.String(\"USER\"),\n\t\t\t\t\t\t\tValue:   pulumi.String(\"Value1\"),\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t},\n\t\t})\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\ndata \"dynatrace_synthetic_location\" \"location\" {\n  name = \"Location\"\n}\n\nresource \"dynatrace_network_monitor\" \"DNS_Test\" {\n  lifecycle {\n    create_before_destroy = true\n  }\n  name          = \"DNS Test\"\n  description   = \"This is an example DNS test\"\n  type          = \"MULTI_PROTOCOL\"\n  enabled       = false\n  frequency_min = 15\n  locations     = [data.dynatrace_synthetic_location.location.id]\n  outage_handling {\n    global_consecutive_outage_count_threshold = 1\n    global_outages                            = true\n  }\n  performance_thresholds {\n    enabled = true\n    thresholds {\n      threshold {\n        aggregation        = \"AVG\"\n        dealerting_samples = 5\n        samples            = 5\n        step_index         = 0\n        threshold          = 100\n        violating_samples  = 3\n      }\n    }\n  }\n  steps {\n    step {\n      name         = \"DNS Test\"\n      request_type = \"DNS\"\n      target_list  = [\"google.com\", \"yahoo.com\"]\n      properties = {\n        \"DNS_RECORD_TYPES\"  = \"A\"\n        \"EXECUTION_TIMEOUT\" = \"PT2S\"\n      }\n      constraints {\n        constraint {\n          type = \"SUCCESS_RATE_PERCENT\"\n          properties = {\n            \"value\"    = \"90\"\n            \"operator\" = \"\u003e=\"\n          }\n        }\n      }\n      request_configurations {\n        request_configuration {\n          constraints {\n            constraint {\n              type = \"DNS_STATUS_CODE\"\n              properties = {\n                \"operator\"   = \"=\"\n                \"statusCode\" = \"0\"\n              }\n            }\n          }\n        }\n      }\n    }\n  }\n  tags {\n    tag {\n      context = \"CONTEXTLESS\"\n      key     = \"Key1\"\n      source  = \"USER\"\n      value   = \"Value1\"\n    }\n  }\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.DynatraceFunctions;\nimport com.pulumi.dynatrace.inputs.GetSyntheticLocationArgs;\nimport com.pulumi.dynatrace.NetworkMonitor;\nimport com.pulumi.dynatrace.NetworkMonitorArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorOutageHandlingArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorPerformanceThresholdsArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorPerformanceThresholdsThresholdsArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepConstraintConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorTagArgs;\nimport com.pulumi.dynatrace.inputs.NetworkMonitorTagTagArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        final var location = DynatraceFunctions.getSyntheticLocation(GetSyntheticLocationArgs.builder()\n            .name(\"Location\")\n            .build());\n\n        var dNSTest = new NetworkMonitor(\"dNSTest\", NetworkMonitorArgs.builder()\n            .name(\"DNS Test\")\n            .description(\"This is an example DNS test\")\n            .type(\"MULTI_PROTOCOL\")\n            .enabled(false)\n            .frequencyMin(15)\n            .locations(location.id())\n            .outageHandling(NetworkMonitorOutageHandlingArgs.builder()\n                .globalConsecutiveOutageCountThreshold(1)\n                .globalOutages(true)\n                .build())\n            .performanceThresholds(NetworkMonitorPerformanceThresholdsArgs.builder()\n                .enabled(true)\n                .thresholds(NetworkMonitorPerformanceThresholdsThresholdsArgs.builder()\n                    .thresholds(NetworkMonitorPerformanceThresholdsThresholdsThresholdArgs.builder()\n                        .aggregation(\"AVG\")\n                        .dealertingSamples(5)\n                        .samples(5)\n                        .stepIndex(0)\n                        .threshold(100.0)\n                        .violatingSamples(3)\n                        .build())\n                    .build())\n                .build())\n            .steps(NetworkMonitorStepArgs.builder()\n                .steps(NetworkMonitorStepStepArgs.builder()\n                    .name(\"DNS Test\")\n                    .requestType(\"DNS\")\n                    .targetLists(                    \n                        \"google.com\",\n                        \"yahoo.com\")\n                    .properties(Map.ofEntries(\n                        Map.entry(\"DNS_RECORD_TYPES\", \"A\"),\n                        Map.entry(\"EXECUTION_TIMEOUT\", \"PT2S\")\n                    ))\n                    .constraints(NetworkMonitorStepStepConstraintArgs.builder()\n                        .constraints(NetworkMonitorStepStepConstraintConstraintArgs.builder()\n                            .type(\"SUCCESS_RATE_PERCENT\")\n                            .properties(Map.ofEntries(\n                                Map.entry(\"value\", \"90\"),\n                                Map.entry(\"operator\", \"\u003e=\")\n                            ))\n                            .build())\n                        .build())\n                    .requestConfigurations(NetworkMonitorStepStepRequestConfigurationArgs.builder()\n                        .requestConfigurations(NetworkMonitorStepStepRequestConfigurationRequestConfigurationArgs.builder()\n                            .constraints(NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintArgs.builder()\n                                .constraints(NetworkMonitorStepStepRequestConfigurationRequestConfigurationConstraintConstraintArgs.builder()\n                                    .type(\"DNS_STATUS_CODE\")\n                                    .properties(Map.ofEntries(\n                                        Map.entry(\"operator\", \"=\"),\n                                        Map.entry(\"statusCode\", \"0\")\n                                    ))\n                                    .build())\n                                .build())\n                            .build())\n                        .build())\n                    .build())\n                .build())\n            .tags(NetworkMonitorTagArgs.builder()\n                .tags(NetworkMonitorTagTagArgs.builder()\n                    .context(\"CONTEXTLESS\")\n                    .key(\"Key1\")\n                    .source(\"USER\")\n                    .value(\"Value1\")\n                    .build())\n                .build())\n            .build());\n\n    }\n}\n```\n```yaml\nresources:\n  dNSTest:\n    type: dynatrace:NetworkMonitor\n    name: DNS_Test\n    properties:\n      name: DNS Test\n      description: This is an example DNS test\n      type: MULTI_PROTOCOL\n      enabled: false\n      frequencyMin: 15\n      locations:\n        - ${location.id}\n      outageHandling:\n        globalConsecutiveOutageCountThreshold: 1\n        globalOutages: true\n      performanceThresholds:\n        enabled: true\n        thresholds:\n          thresholds:\n            - aggregation: AVG\n              dealertingSamples: 5\n              samples: 5\n              stepIndex: 0\n              threshold: 100\n              violatingSamples: 3\n      steps:\n        - steps:\n            - name: DNS Test\n              requestType: DNS\n              targetLists:\n                - google.com\n                - yahoo.com\n              properties:\n                DNS_RECORD_TYPES: A\n                EXECUTION_TIMEOUT: PT2S\n              constraints:\n                - constraints:\n                    - type: SUCCESS_RATE_PERCENT\n                      properties:\n                        value: '90'\n                        operator: '\u003e='\n              requestConfigurations:\n                - requestConfigurations:\n                    - constraints:\n                        - constraints:\n                            - type: DNS_STATUS_CODE\n                              properties:\n                                operator: =\n                                statusCode: '0'\n      tags:\n        - tags:\n            - context: CONTEXTLESS\n              key: Key1\n              source: USER\n              value: Value1\nvariables:\n  location:\n    fn::invoke:\n      function: dynatrace:getSyntheticLocation\n      arguments:\n        name: Location\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
             "properties": {
                 "description": {
                     "type": "string",
@@ -867918,65 +867850,6 @@
                     "problemField": {
                         "type": "string",
                         "description": "Field under which the extracted event data will be stored on the problem.\n"
-                    }
-                },
-                "type": "object"
-            }
-        },
-        "dynatrace:index/problemRecordPropagationRules:ProblemRecordPropagationRules": {
-            "description": "\u003e This resource requires the API token scopes **Read settings** (`settings.read`) and **Write settings** (`settings.write`)\n\n## Dynatrace Documentation\n\n- Grail - https://docs.dynatrace.com/docs/platform/grail\n\n- Settings API - https://www.dynatrace.com/support/help/dynatrace-api/environment-api/settings (schemaId: `builtin:problem.record.propagation.rules`)\n\n## Export Example Usage\n\n- `terraform-provider-dynatrace -export\u003cspan pulumi-lang-nodejs=\" dynatrace.ProblemRecordPropagationRules`\" pulumi-lang-dotnet=\" dynatrace.ProblemRecordPropagationRules`\" pulumi-lang-go=\" ProblemRecordPropagationRules`\" pulumi-lang-python=\" ProblemRecordPropagationRules`\" pulumi-lang-yaml=\" dynatrace.ProblemRecordPropagationRules`\" pulumi-lang-java=\" dynatrace.ProblemRecordPropagationRules`\" pulumi-lang-hcl=\" dynatrace_problem_record_propagation_rules`\"\u003e dynatrace.ProblemRecordPropagationRules`\u003c/span\u003e downloads existing problem record propagation rules\n\nThe full documentation of the export feature is available [here](https://dt-url.net/h203qmc).\n\n",
-            "properties": {
-                "enabled": {
-                    "type": "boolean",
-                    "description": "This setting is enabled (\u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e) or disabled (\u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e)\n"
-                },
-                "sourceAttributeKey": {
-                    "type": "string",
-                    "description": "Attribute key from the event that will be propagated.\n"
-                },
-                "targetAttributeKey": {
-                    "type": "string",
-                    "description": "Attribute key under which the propagated event data will be stored on the problem.\n"
-                }
-            },
-            "required": [
-                "enabled",
-                "sourceAttributeKey",
-                "targetAttributeKey"
-            ],
-            "inputProperties": {
-                "enabled": {
-                    "type": "boolean",
-                    "description": "This setting is enabled (\u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e) or disabled (\u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e)\n"
-                },
-                "sourceAttributeKey": {
-                    "type": "string",
-                    "description": "Attribute key from the event that will be propagated.\n"
-                },
-                "targetAttributeKey": {
-                    "type": "string",
-                    "description": "Attribute key under which the propagated event data will be stored on the problem.\n"
-                }
-            },
-            "requiredInputs": [
-                "enabled",
-                "sourceAttributeKey",
-                "targetAttributeKey"
-            ],
-            "stateInputs": {
-                "description": "Input properties used for looking up and filtering ProblemRecordPropagationRules resources.\n",
-                "properties": {
-                    "enabled": {
-                        "type": "boolean",
-                        "description": "This setting is enabled (\u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e) or disabled (\u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e)\n"
-                    },
-                    "sourceAttributeKey": {
-                        "type": "string",
-                        "description": "Attribute key from the event that will be propagated.\n"
-                    },
-                    "targetAttributeKey": {
-                        "type": "string",
-                        "description": "Attribute key under which the propagated event data will be stored on the problem.\n"
                     }
                 },
                 "type": "object"
@@ -880981,6 +880854,121 @@
                 },
                 "required": [
                     "name",
+                    "id"
+                ],
+                "type": "object"
+            }
+        },
+        "dynatrace:index/getSegment:getSegment": {
+            "description": "\u003e **Dynatrace SaaS only**\n\n\u003e This data source requires the OAuth permission **View Filter-Segments** (`storage:filter-segments:read`). With the additional permission **Maintain all Filter-Segments on the environment** (`storage:filter-segments:admin`), unlisted segments are found as well.\n\nThe \u003cspan pulumi-lang-nodejs=\"`dynatrace.Segment`\" pulumi-lang-dotnet=\"`dynatrace.Segment`\" pulumi-lang-go=\"`Segment`\" pulumi-lang-python=\"`Segment`\" pulumi-lang-yaml=\"`dynatrace.Segment`\" pulumi-lang-java=\"`dynatrace.Segment`\" pulumi-lang-hcl=\"`dynatrace_segment`\"\u003e`dynatrace.Segment`\u003c/span\u003e data source allows to get a segment and all its data by its name or by its ID (the \u003cspan pulumi-lang-nodejs=\"`uid`\" pulumi-lang-dotnet=\"`Uid`\" pulumi-lang-go=\"`uid`\" pulumi-lang-python=\"`uid`\" pulumi-lang-yaml=\"`uid`\" pulumi-lang-java=\"`uid`\" pulumi-lang-hcl=\"`uid`\"\u003e`uid`\u003c/span\u003e generated by Dynatrace on creation). Exactly one of \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e or \u003cspan pulumi-lang-nodejs=\"`id`\" pulumi-lang-dotnet=\"`Id`\" pulumi-lang-go=\"`id`\" pulumi-lang-python=\"`id`\" pulumi-lang-yaml=\"`id`\" pulumi-lang-java=\"`id`\" pulumi-lang-hcl=\"`id`\"\u003e`id`\u003c/span\u003e must be set. Ready-made segments are not found by \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e unless \u003cspan pulumi-lang-nodejs=\"`includeReadyMade`\" pulumi-lang-dotnet=\"`IncludeReadyMade`\" pulumi-lang-go=\"`includeReadyMade`\" pulumi-lang-python=\"`include_ready_made`\" pulumi-lang-yaml=\"`includeReadyMade`\" pulumi-lang-java=\"`includeReadyMade`\" pulumi-lang-hcl=\"`include_ready_made`\"\u003e`includeReadyMade`\u003c/span\u003e is set to \u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e. Because the \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e of a segment isn't unique, the first match is returned if the segment is looked up by \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e.\n\n## Dynatrace Documentation\n\n- Segments - https://docs.dynatrace.com/docs/manage/segments\n\n## Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst example = dynatrace.getSegment({\n    name: \"Terraform\",\n});\nexport const id = example.then(example =\u003e example.id);\nconst byId = dynatrace.getSegment({\n    id: \"GQ7NqJGPV1N\",\n});\n```\n```python\nimport pulumi\nimport pulumi_dynatrace as dynatrace\n\nexample = dynatrace.get_segment(name=\"Terraform\")\npulumi.export(\"id\", example.id)\nby_id = dynatrace.get_segment(id=\"GQ7NqJGPV1N\")\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var example = Dynatrace.GetSegment.Invoke(new()\n    {\n        Name = \"Terraform\",\n    });\n\n    var byId = Dynatrace.GetSegment.Invoke(new()\n    {\n        Id = \"GQ7NqJGPV1N\",\n    });\n\n    return new Dictionary\u003cstring, object?\u003e\n    {\n        [\"id\"] = example.Apply(getSegmentResult =\u003e getSegmentResult.Id),\n    };\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\n\nfunc main() {\n\tpulumi.Run(func(ctx *pulumi.Context) error {\n\t\texample, err := dynatrace.GetSegment(ctx, \u0026dynatrace.LookupSegmentArgs{\n\t\t\tName: pulumi.StringRef(\"Terraform\"),\n\t\t}, nil)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\tctx.Export(\"id\", example.Id)\n\t\t_, err = dynatrace.GetSegment(ctx, \u0026dynatrace.LookupSegmentArgs{\n\t\t\tId: pulumi.StringRef(\"GQ7NqJGPV1N\"),\n\t\t}, nil)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\treturn nil\n\t})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\ndata \"dynatrace_segment\" \"example\" {\n  name = \"Terraform\"\n}\ndata \"dynatrace_segment\" \"byId\" {\n  id = \"GQ7NqJGPV1N\"\n}\n\noutput \"id\" {\n  value = data.dynatrace_segment.example.id\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.DynatraceFunctions;\nimport com.pulumi.dynatrace.inputs.GetSegmentArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        final var example = DynatraceFunctions.getSegment(GetSegmentArgs.builder()\n            .name(\"Terraform\")\n            .build());\n\n        ctx.export(\"id\", example.id());\n        final var byId = DynatraceFunctions.getSegment(GetSegmentArgs.builder()\n            .id(\"GQ7NqJGPV1N\")\n            .build());\n\n    }\n}\n```\n```yaml\nvariables:\n  example:\n    fn::invoke:\n      function: dynatrace:getSegment\n      arguments:\n        name: Terraform\n  byId:\n    fn::invoke:\n      function: dynatrace:getSegment\n      arguments:\n        id: GQ7NqJGPV1N\noutputs:\n  id: ${example.id}\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
+            "inputs": {
+                "description": "A collection of arguments for invoking getSegment.\n",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "description": "ID (uid) of the segment, generated by Dynatrace on creation. Exactly one of \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e or \u003cspan pulumi-lang-nodejs=\"`id`\" pulumi-lang-dotnet=\"`Id`\" pulumi-lang-go=\"`id`\" pulumi-lang-python=\"`id`\" pulumi-lang-yaml=\"`id`\" pulumi-lang-java=\"`id`\" pulumi-lang-hcl=\"`id`\"\u003e`id`\u003c/span\u003e must be set\n"
+                    },
+                    "includeReadyMade": {
+                        "type": "boolean",
+                        "description": "If \u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e, ready-made segments are also found when looking up by \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e. Defaults to \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e\n"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Name of the segment. Exactly one of \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e or \u003cspan pulumi-lang-nodejs=\"`id`\" pulumi-lang-dotnet=\"`Id`\" pulumi-lang-go=\"`id`\" pulumi-lang-python=\"`id`\" pulumi-lang-yaml=\"`id`\" pulumi-lang-java=\"`id`\" pulumi-lang-hcl=\"`id`\"\u003e`id`\u003c/span\u003e must be set\n"
+                    }
+                },
+                "type": "object"
+            },
+            "outputs": {
+                "description": "A collection of values returned by getSegment.\n",
+                "properties": {
+                    "description": {
+                        "description": "Description of the filter-segment\n",
+                        "type": "string"
+                    },
+                    "id": {
+                        "description": "ID (uid) of the segment, generated by Dynatrace on creation. Exactly one of \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e or \u003cspan pulumi-lang-nodejs=\"`id`\" pulumi-lang-dotnet=\"`Id`\" pulumi-lang-go=\"`id`\" pulumi-lang-python=\"`id`\" pulumi-lang-yaml=\"`id`\" pulumi-lang-java=\"`id`\" pulumi-lang-hcl=\"`id`\"\u003e`id`\u003c/span\u003e must be set\n",
+                        "type": "string"
+                    },
+                    "includeReadyMade": {
+                        "description": "If \u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e, ready-made segments are also found when looking up by \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e. Defaults to \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e\n",
+                        "type": "boolean"
+                    },
+                    "includes": {
+                        "description": "List of includes of the filter-segment\n",
+                        "items": {
+                            "$ref": "#/types/dynatrace:index/getSegmentInclude:getSegmentInclude"
+                        },
+                        "type": "array"
+                    },
+                    "isPublic": {
+                        "description": "Indicates if the filter-segment is publicly accessible within the tenant\n",
+                        "type": "boolean"
+                    },
+                    "name": {
+                        "description": "Name of the segment. Exactly one of \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e or \u003cspan pulumi-lang-nodejs=\"`id`\" pulumi-lang-dotnet=\"`Id`\" pulumi-lang-go=\"`id`\" pulumi-lang-python=\"`id`\" pulumi-lang-yaml=\"`id`\" pulumi-lang-java=\"`id`\" pulumi-lang-hcl=\"`id`\"\u003e`id`\u003c/span\u003e must be set\n",
+                        "type": "string"
+                    },
+                    "variables": {
+                        "description": "Variables of the filter-segment\n",
+                        "items": {
+                            "$ref": "#/types/dynatrace:index/getSegmentVariable:getSegmentVariable"
+                        },
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "description",
+                    "id",
+                    "includes",
+                    "isPublic",
+                    "name",
+                    "variables"
+                ],
+                "type": "object"
+            }
+        },
+        "dynatrace:index/getSegments:getSegments": {
+            "description": "\u003e **Dynatrace SaaS only**\n\n\u003e This data source requires the OAuth permission **View Filter-Segments** (`storage:filter-segments:read`). With the additional permission **Maintain all Filter-Segments on the environment** (`storage:filter-segments:admin`), unlisted segments are listed as well.\n\nThe \u003cspan pulumi-lang-nodejs=\"`dynatrace.getSegments`\" pulumi-lang-dotnet=\"`dynatrace.getSegments`\" pulumi-lang-go=\"`getSegments`\" pulumi-lang-python=\"`get_segments`\" pulumi-lang-yaml=\"`dynatrace.getSegments`\" pulumi-lang-java=\"`dynatrace.getSegments`\" pulumi-lang-hcl=\"`data.dynatrace_segments`\"\u003e`dynatrace.getSegments`\u003c/span\u003e data source lists all segments with their whole configuration. Ready-made segments are only returned if \u003cspan pulumi-lang-nodejs=\"`includeReadyMade`\" pulumi-lang-dotnet=\"`IncludeReadyMade`\" pulumi-lang-go=\"`includeReadyMade`\" pulumi-lang-python=\"`include_ready_made`\" pulumi-lang-yaml=\"`includeReadyMade`\" pulumi-lang-java=\"`includeReadyMade`\" pulumi-lang-hcl=\"`include_ready_made`\"\u003e`includeReadyMade`\u003c/span\u003e is set to \u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e. The segments can optionally be filtered by \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e. As the \u003cspan pulumi-lang-nodejs=\"`name`\" pulumi-lang-dotnet=\"`Name`\" pulumi-lang-go=\"`name`\" pulumi-lang-python=\"`name`\" pulumi-lang-yaml=\"`name`\" pulumi-lang-java=\"`name`\" pulumi-lang-hcl=\"`name`\"\u003e`name`\u003c/span\u003e of a segment isn't unique, multiple segments can be returned.\n\n## Dynatrace Documentation\n\n- Segments - https://docs.dynatrace.com/docs/manage/segments\n\n## Example Usage\n\n\u003c!--Start PulumiCodeChooser --\u003e\n```typescript\nimport * as pulumi from \"@pulumi/pulumi\";\nimport * as dynatrace from \"@pulumiverse/dynatrace\";\n\nconst all = dynatrace.getSegments({});\nexport const segmentNames = all.then(all =\u003e all.items.map(__item =\u003e __item.name));\nconst byName = dynatrace.getSegments({\n    name: \"Terraform\",\n});\n```\n```python\nimport pulumi\nimport pulumi_dynatrace as dynatrace\n\nall = dynatrace.get_segments()\npulumi.export(\"segmentNames\", [__item.name for __item in all.items])\nby_name = dynatrace.get_segments(name=\"Terraform\")\n```\n```csharp\nusing System.Collections.Generic;\nusing System.Linq;\nusing Pulumi;\nusing Dynatrace = Pulumiverse.Dynatrace;\n\nreturn await Deployment.RunAsync(() =\u003e \n{\n    var all = Dynatrace.GetSegments.Invoke();\n\n    var byName = Dynatrace.GetSegments.Invoke(new()\n    {\n        Name = \"Terraform\",\n    });\n\n    return new Dictionary\u003cstring, object?\u003e\n    {\n        [\"segmentNames\"] = all.Apply(getSegmentsResult =\u003e getSegmentsResult.Items).Select(__item =\u003e __item.Name).ToList(),\n    };\n});\n```\n```go\npackage main\n\nimport (\n\t\"github.com/pulumi/pulumi/sdk/v3/go/pulumi\"\n\t\"github.com/pulumiverse/pulumi-dynatrace/sdk/go/dynatrace\"\n)\nfunc main() {\npulumi.Run(func(ctx *pulumi.Context) error {\nall, err := dynatrace.GetSegments(ctx, \u0026dynatrace.GetSegmentsArgs{\n}, nil);\nif err != nil {\nreturn err\n}\nctx.Export(\"segmentNames\", pulumi.StringArray(%!v(PANIC=Format method: fatal: A failure has occurred: unlowered splat expression @ example.pp:3,11-28)))\n_, err = dynatrace.GetSegments(ctx, \u0026dynatrace.GetSegmentsArgs{\nName: pulumi.StringRef(\"Terraform\"),\n}, nil);\nif err != nil {\nreturn err\n}\nreturn nil\n})\n}\n```\n```hcl\nterraform {\n  required_providers {\n    dynatrace = {\n      source = \"pulumi/dynatrace\"\n    }\n  }\n}\n\ndata \"dynatrace_segments\" \"all\" {\n}\ndata \"dynatrace_segments\" \"byName\" {\n  name = \"Terraform\"\n}\n\noutput \"segmentNames\" {\n  value = data.dynatrace_segments.all.items[*].name\n}\n```\n```java\npackage generated_program;\n\nimport com.pulumi.Context;\nimport com.pulumi.Pulumi;\nimport com.pulumi.core.Output;\nimport com.pulumi.dynatrace.DynatraceFunctions;\nimport com.pulumi.dynatrace.inputs.GetSegmentsArgs;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Map;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.nio.file.Paths;\n\npublic class App {\n    public static void main(String[] args) {\n        Pulumi.run(App::stack);\n    }\n\n    public static void stack(Context ctx) {\n        final var all = DynatraceFunctions.getSegments(GetSegmentsArgs.builder()\n            .build());\n\n        ctx.export(\"segmentNames\", all.items().stream().map(element -\u003e element.name()).collect(toList()));\n        final var byName = DynatraceFunctions.getSegments(GetSegmentsArgs.builder()\n            .name(\"Terraform\")\n            .build());\n\n    }\n}\n```\n\u003c!--End PulumiCodeChooser --\u003e\n",
+            "inputs": {
+                "description": "A collection of arguments for invoking getSegments.\n",
+                "properties": {
+                    "includeReadyMade": {
+                        "type": "boolean",
+                        "description": "If \u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e, ready-made segments are also returned. Defaults to \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e\n"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Only return segments with exactly this name\n"
+                    }
+                },
+                "type": "object"
+            },
+            "outputs": {
+                "description": "A collection of values returned by getSegments.\n",
+                "properties": {
+                    "id": {
+                        "description": "The provider-assigned unique ID for this managed resource.",
+                        "type": "string"
+                    },
+                    "includeReadyMade": {
+                        "description": "If \u003cspan pulumi-lang-nodejs=\"`true`\" pulumi-lang-dotnet=\"`True`\" pulumi-lang-go=\"`true`\" pulumi-lang-python=\"`true`\" pulumi-lang-yaml=\"`true`\" pulumi-lang-java=\"`true`\" pulumi-lang-hcl=\"`true`\"\u003e`true`\u003c/span\u003e, ready-made segments are also returned. Defaults to \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e\n",
+                        "type": "boolean"
+                    },
+                    "items": {
+                        "description": "An array of the found segments\n",
+                        "items": {
+                            "$ref": "#/types/dynatrace:index/getSegmentsItem:getSegmentsItem"
+                        },
+                        "type": "array"
+                    },
+                    "name": {
+                        "description": "Only return segments with exactly this name\n",
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "items",
                     "id"
                 ],
                 "type": "object"

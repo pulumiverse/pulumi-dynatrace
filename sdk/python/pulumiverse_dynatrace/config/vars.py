@@ -139,3 +139,10 @@ class _ExportableConfig(types.ModuleType):
         """
         return __config__.get('platformToken')
 
+    @_builtins.property
+    def wif_audience(self) -> Optional[str]:
+        """
+        The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platform_token` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+        """
+        return __config__.get('wifAudience')
+

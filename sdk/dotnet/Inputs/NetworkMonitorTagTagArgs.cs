@@ -26,7 +26,7 @@ namespace Pulumiverse.Dynatrace.Inputs
         public Input<string> Key { get; set; } = null!;
 
         /// <summary>
-        /// The source of the tag, possible values: `AUTO`, `RULE_BASED` or `USER`
+        /// The source of the tag, possible values: `USER`
         /// </summary>
         [Input("source")]
         public Input<string>? Source { get; set; }

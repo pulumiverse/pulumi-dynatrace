@@ -48,7 +48,7 @@ import (
 //				Enabled:     pulumi.Bool(true),
 //				ObjectScopes: &dynatrace.MaintenanceWindowsObjectScopesArgs{
 //					SyntheticMonitors: &dynatrace.MaintenanceWindowsObjectScopesSyntheticMonitorsArgs{
-//						DisableSyntheticMonitorFilter: pulumi.String("monitor.name == \"my-monitor\""),
+//						DisableSyntheticMonitorFilter: pulumi.String("name == \"my-name\""),
 //						DisableSyntheticMonitors:      pulumi.Bool(true),
 //					},
 //				},

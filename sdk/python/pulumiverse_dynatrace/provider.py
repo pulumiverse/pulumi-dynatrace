@@ -35,7 +35,8 @@ class ProviderArgs:
                  iam_client_secret: pulumi.Input[Optional[_builtins.str]] = None,
                  iam_endpoint_url: pulumi.Input[Optional[_builtins.str]] = None,
                  iam_token_url: pulumi.Input[Optional[_builtins.str]] = None,
-                 platform_token: pulumi.Input[Optional[_builtins.str]] = None):
+                 platform_token: pulumi.Input[Optional[_builtins.str]] = None,
+                 wif_audience: pulumi.Input[Optional[_builtins.str]] = None):
         """
         The set of arguments for constructing a Provider resource.
 
@@ -56,6 +57,7 @@ class ProviderArgs:
         :param pulumi.Input[_builtins.str] iam_endpoint_url: The endpoint URL for the IAM (Account Management) API. Default: `https://api.dynatrace.com`.
         :param pulumi.Input[_builtins.str] iam_token_url: The token URL for obtaining access tokens via OAuth for the IAM (Account Management) API. Default: `https://sso.dynatrace.com/sso/oauth2/token`.
         :param pulumi.Input[_builtins.str] platform_token: The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `client_id`, `client_secret`, `automation_client_id`, `automation_client_secret`, `automation_token_url`, and `automation_env_url` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
+        :param pulumi.Input[_builtins.str] wif_audience: The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platform_token` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
         """
         if account_id is not None:
             pulumi.set(__self__, "account_id", account_id)
@@ -99,6 +101,8 @@ class ProviderArgs:
             pulumi.set(__self__, "iam_token_url", iam_token_url)
         if platform_token is not None:
             pulumi.set(__self__, "platform_token", platform_token)
+        if wif_audience is not None:
+            pulumi.set(__self__, "wif_audience", wif_audience)
 
     @_builtins.property
     @pulumi.getter(name="accountId")
@@ -304,6 +308,18 @@ class ProviderArgs:
     def platform_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "platform_token", value)
 
+    @_builtins.property
+    @pulumi.getter(name="wifAudience")
+    def wif_audience(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platform_token` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+        """
+        return pulumi.get(self, "wif_audience")
+
+    @wif_audience.setter
+    def wif_audience(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "wif_audience", value)
+
 
 @pulumi.type_token("pulumi:providers:dynatrace")
 class Provider(pulumi.ProviderResource):
@@ -328,6 +344,7 @@ class Provider(pulumi.ProviderResource):
                  iam_endpoint_url: pulumi.Input[Optional[_builtins.str]] = None,
                  iam_token_url: pulumi.Input[Optional[_builtins.str]] = None,
                  platform_token: pulumi.Input[Optional[_builtins.str]] = None,
+                 wif_audience: pulumi.Input[Optional[_builtins.str]] = None,
                  __props__=None):
         """
         The provider type for the dynatrace package. By default, resources use package-wide configuration
@@ -355,6 +372,7 @@ class Provider(pulumi.ProviderResource):
         :param pulumi.Input[_builtins.str] iam_endpoint_url: The endpoint URL for the IAM (Account Management) API. Default: `https://api.dynatrace.com`.
         :param pulumi.Input[_builtins.str] iam_token_url: The token URL for obtaining access tokens via OAuth for the IAM (Account Management) API. Default: `https://sso.dynatrace.com/sso/oauth2/token`.
         :param pulumi.Input[_builtins.str] platform_token: The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `client_id`, `client_secret`, `automation_client_id`, `automation_client_secret`, `automation_token_url`, and `automation_env_url` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
+        :param pulumi.Input[_builtins.str] wif_audience: The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platform_token` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
         """
         ...
     @overload
@@ -401,6 +419,7 @@ class Provider(pulumi.ProviderResource):
                  iam_endpoint_url: pulumi.Input[Optional[_builtins.str]] = None,
                  iam_token_url: pulumi.Input[Optional[_builtins.str]] = None,
                  platform_token: pulumi.Input[Optional[_builtins.str]] = None,
+                 wif_audience: pulumi.Input[Optional[_builtins.str]] = None,
                  __props__=None):
         opts = pulumi.ResourceOptions.merge(_utilities.get_resource_opts_defaults(), opts)
         if not isinstance(opts, pulumi.ResourceOptions):
@@ -435,6 +454,7 @@ class Provider(pulumi.ProviderResource):
             __props__.__dict__["iam_endpoint_url"] = None if iam_endpoint_url is None else pulumi.Output.secret(iam_endpoint_url)
             __props__.__dict__["iam_token_url"] = None if iam_token_url is None else pulumi.Output.secret(iam_token_url)
             __props__.__dict__["platform_token"] = None if platform_token is None else pulumi.Output.secret(platform_token)
+            __props__.__dict__["wif_audience"] = wif_audience
         secret_opts = pulumi.ResourceOptions(additional_secret_outputs=["accountId", "automationClientId", "automationClientSecret", "clientId", "clientSecret", "dtApiToken", "dtClusterApiToken", "dtClusterUrl", "iamAccountId", "iamClientId", "iamClientSecret", "iamEndpointUrl", "iamTokenUrl", "platformToken"])
         opts = pulumi.ResourceOptions.merge(opts, secret_opts)
         super(Provider, __self__).__init__(
@@ -578,6 +598,14 @@ class Provider(pulumi.ProviderResource):
         The Dynatrace platform token used for platform APIs. When specified, it is used in preference to `client_id`, `client_secret`, `automation_client_id`, `automation_client_secret`, `automation_token_url`, and `automation_env_url` for platform requests. Platform tokens can't be used for IAM (Account Management) or classic resources.
         """
         return pulumi.get(self, "platform_token")
+
+    @_builtins.property
+    @pulumi.getter(name="wifAudience")
+    def wif_audience(self) -> pulumi.Output[Optional[_builtins.str]]:
+        """
+        The audience (`aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `platform_token` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+        """
+        return pulumi.get(self, "wif_audience")
 
     @pulumi.output_type
     class TerraformConfigResult:

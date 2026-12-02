@@ -13,362 +13,6 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
-type OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages struct {
-	// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Excludes []string `pulumi:"excludes"`
-	// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Includes []string `pulumi:"includes"`
-	// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-	Type string `pulumi:"type"`
-}
-
-// OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesInput is an input type that accepts OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs and OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput values.
-// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesInput` via:
-//
-//	OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs{...}
-type OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput
-	ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs struct {
-	// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Excludes pulumi.StringArrayInput `pulumi:"excludes"`
-	// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Includes pulumi.StringArrayInput `pulumi:"includes"`
-	// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-	Type pulumi.StringInput `pulumi:"type"`
-}
-
-func (OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages)(nil)).Elem()
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput {
-	return i.ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput)
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return i.ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput).ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrInput is an input type that accepts OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs, OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtr and OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrInput` via:
-//
-//	        OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput
-	ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput
-}
-
-type openpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrType OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs
-
-func OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtr(v *OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrInput {
-	return (*openpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrType)(v)
-}
-
-func (*openpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages)(nil)).Elem()
-}
-
-func (i *openpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrType) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return i.ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrType) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput)
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages)(nil)).Elem()
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return o.ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) *OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages {
-		return &v
-	}).(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput)
-}
-
-// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) Excludes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) []string {
-		return v.Excludes
-	}).(pulumi.StringArrayOutput)
-}
-
-// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) Includes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) []string {
-		return v.Includes
-	}).(pulumi.StringArrayOutput)
-}
-
-// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput) Type() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) string {
-		return v.Type
-	}).(pulumi.StringOutput)
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages)(nil)).Elem()
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) ToOpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) Elem() OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages
-		return ret
-	}).(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput)
-}
-
-// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) Excludes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) []string {
-		if v == nil {
-			return nil
-		}
-		return v.Excludes
-	}).(pulumi.StringArrayOutput)
-}
-
-// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) Includes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) []string {
-		if v == nil {
-			return nil
-		}
-		return v.Includes
-	}).(pulumi.StringArrayOutput)
-}
-
-// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-func (o OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput) Type() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStages) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.Type
-	}).(pulumi.StringPtrOutput)
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsMemberStages struct {
-	// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Excludes []string `pulumi:"excludes"`
-	// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Includes []string `pulumi:"includes"`
-	// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-	Type string `pulumi:"type"`
-}
-
-// OpenpipelineV2DavisEventsPipelinegroupsMemberStagesInput is an input type that accepts OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs and OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput values.
-// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinegroupsMemberStagesInput` via:
-//
-//	OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs{...}
-type OpenpipelineV2DavisEventsPipelinegroupsMemberStagesInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput
-	ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs struct {
-	// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Excludes pulumi.StringArrayInput `pulumi:"excludes"`
-	// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-	Includes pulumi.StringArrayInput `pulumi:"includes"`
-	// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-	Type pulumi.StringInput `pulumi:"type"`
-}
-
-func (OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsMemberStages)(nil)).Elem()
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput {
-	return i.ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput)
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return i.ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(context.Background())
-}
-
-func (i OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput).ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(ctx)
-}
-
-// OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrInput is an input type that accepts OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs, OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtr and OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput values.
-// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrInput` via:
-//
-//	        OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs{...}
-//
-//	or:
-//
-//	        nil
-type OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrInput interface {
-	pulumi.Input
-
-	ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput
-	ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput
-}
-
-type openpipelineV2DavisEventsPipelinegroupsMemberStagesPtrType OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs
-
-func OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtr(v *OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrInput {
-	return (*openpipelineV2DavisEventsPipelinegroupsMemberStagesPtrType)(v)
-}
-
-func (*openpipelineV2DavisEventsPipelinegroupsMemberStagesPtrType) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinegroupsMemberStages)(nil)).Elem()
-}
-
-func (i *openpipelineV2DavisEventsPipelinegroupsMemberStagesPtrType) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return i.ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(context.Background())
-}
-
-func (i *openpipelineV2DavisEventsPipelinegroupsMemberStagesPtrType) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput)
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsMemberStages)(nil)).Elem()
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return o.ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(context.Background())
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2DavisEventsPipelinegroupsMemberStages) *OpenpipelineV2DavisEventsPipelinegroupsMemberStages {
-		return &v
-	}).(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput)
-}
-
-// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) Excludes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinegroupsMemberStages) []string { return v.Excludes }).(pulumi.StringArrayOutput)
-}
-
-// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) Includes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinegroupsMemberStages) []string { return v.Includes }).(pulumi.StringArrayOutput)
-}
-
-// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput) Type() pulumi.StringOutput {
-	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinegroupsMemberStages) string { return v.Type }).(pulumi.StringOutput)
-}
-
-type OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput struct{ *pulumi.OutputState }
-
-func (OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinegroupsMemberStages)(nil)).Elem()
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) ToOpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput {
-	return o
-}
-
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) Elem() OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsMemberStages) OpenpipelineV2DavisEventsPipelinegroupsMemberStages {
-		if v != nil {
-			return *v
-		}
-		var ret OpenpipelineV2DavisEventsPipelinegroupsMemberStages
-		return ret
-	}).(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput)
-}
-
-// exclude stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) Excludes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsMemberStages) []string {
-		if v == nil {
-			return nil
-		}
-		return v.Excludes
-	}).(pulumi.StringArrayOutput)
-}
-
-// include stages. Possible values: `costAllocation`, `dataExtraction`, `davis`, `metricExtraction`, `processing`, `productAllocation`, `security`, `securityContext`, `smartscapeEdgeExtraction`, `smartscapeNodeExtraction`, `storage`
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) Includes() pulumi.StringArrayOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsMemberStages) []string {
-		if v == nil {
-			return nil
-		}
-		return v.Includes
-	}).(pulumi.StringArrayOutput)
-}
-
-// Stage configuration type. Possible values: `exclude`, `include`, `includeAll`
-func (o OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput) Type() pulumi.StringPtrOutput {
-	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinegroupsMemberStages) *string {
-		if v == nil {
-			return nil
-		}
-		return &v.Type
-	}).(pulumi.StringPtrOutput)
-}
-
 type OpenpipelineV2DavisEventsPipelinesCostAllocation struct {
 	// Processors of stage
 	Processors *OpenpipelineV2DavisEventsPipelinesCostAllocationProcessors `pulumi:"processors"`
@@ -82427,11 +82071,348 @@ func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorIn
 	}).(pulumi.StringPtrOutput)
 }
 
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation struct {
+	// The strategy to set product allocation field
+	Value OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue `pulumi:"value"`
+}
+
+// OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationInput is an input type that accepts OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs and OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput values.
+// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationInput` via:
+//
+//	OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs{...}
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs struct {
+	// The strategy to set product allocation field
+	Value OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueInput `pulumi:"value"`
+}
+
+func (OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation)(nil)).Elem()
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput {
+	return i.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput)
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return i.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput).ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrInput is an input type that accepts OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs, OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtr and OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrInput` via:
+//
+//	        OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput
+}
+
+type openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrType OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs
+
+func OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtr(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrInput {
+	return (*openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrType)(v)
+}
+
+func (*openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation)(nil)).Elem()
+}
+
+func (i *openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrType) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return i.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrType) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput)
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation)(nil)).Elem()
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return o.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation) *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation {
+		return &v
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput)
+}
+
+// The strategy to set product allocation field
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput) Value() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput {
+	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue {
+		return v.Value
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput)
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation)(nil)).Elem()
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput) Elem() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation
+		return ret
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput)
+}
+
+// The strategy to set product allocation field
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput) Value() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocation) *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue {
+		if v == nil {
+			return nil
+		}
+		return &v.Value
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput)
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue struct {
+	// Constant value
+	Constant *string `pulumi:"constant"`
+	// Value from field
+	Field *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueField `pulumi:"field"`
+	// Constant multi value
+	MultiValueConstants []string `pulumi:"multiValueConstants"`
+	// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
+	Type string `pulumi:"type"`
+}
+
+// OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueInput is an input type that accepts OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs and OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput values.
+// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueInput` via:
+//
+//	OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs{...}
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs struct {
+	// Constant value
+	Constant pulumi.StringPtrInput `pulumi:"constant"`
+	// Value from field
+	Field OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueFieldPtrInput `pulumi:"field"`
+	// Constant multi value
+	MultiValueConstants pulumi.StringArrayInput `pulumi:"multiValueConstants"`
+	// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue)(nil)).Elem()
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput {
+	return i.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput)
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return i.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(context.Background())
+}
+
+func (i OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput).ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(ctx)
+}
+
+// OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrInput is an input type that accepts OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs, OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtr and OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput values.
+// You can construct a concrete instance of `OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrInput` via:
+//
+//	        OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs{...}
+//
+//	or:
+//
+//	        nil
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrInput interface {
+	pulumi.Input
+
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput
+	ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput
+}
+
+type openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrType OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs
+
+func OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtr(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrInput {
+	return (*openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrType)(v)
+}
+
+func (*openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue)(nil)).Elem()
+}
+
+func (i *openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrType) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return i.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(context.Background())
+}
+
+func (i *openpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrType) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput)
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue)(nil)).Elem()
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return o.ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(context.Background())
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue {
+		return &v
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput)
+}
+
+// Constant value
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) Constant() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) *string {
+		return v.Constant
+	}).(pulumi.StringPtrOutput)
+}
+
+// Value from field
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) Field() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueFieldPtrOutput {
+	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueField {
+		return v.Field
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueFieldPtrOutput)
+}
+
+// Constant multi value
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) MultiValueConstants() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) []string {
+		return v.MultiValueConstants
+	}).(pulumi.StringArrayOutput)
+}
+
+// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) string {
+		return v.Type
+	}).(pulumi.StringOutput)
+}
+
+type OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput struct{ *pulumi.OutputState }
+
+func (OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue)(nil)).Elem()
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) ToOpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutputWithContext(ctx context.Context) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput {
+	return o
+}
+
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) Elem() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue {
+		if v != nil {
+			return *v
+		}
+		var ret OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue
+		return ret
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput)
+}
+
+// Constant value
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) Constant() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Constant
+	}).(pulumi.StringPtrOutput)
+}
+
+// Value from field
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) Field() OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueFieldPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueField {
+		if v == nil {
+			return nil
+		}
+		return v.Field
+	}).(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueFieldPtrOutput)
+}
+
+// Constant multi value
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) MultiValueConstants() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) []string {
+		if v == nil {
+			return nil
+		}
+		return v.MultiValueConstants
+	}).(pulumi.StringArrayOutput)
+}
+
+// Type of value assignment. Possible values: `constant`, `field`, `multiValueConstant`
+func (o OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValue) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
 func init() {
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsMemberStagesInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinegroupsMemberStagesArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesCostAllocationInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesCostAllocationArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesCostAllocationPtrInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesCostAllocationArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesCostAllocationProcessorsInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesCostAllocationProcessorsArgs{})
@@ -83428,10 +83409,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorHistogramMetricDimensionsDimensionArrayInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorHistogramMetricDimensionsDimensionArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorInlineLookupInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorInlineLookupArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorInlineLookupPtrInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorInlineLookupArgs{})
-	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinegroupsCompositionPipelineGroupCompositionStagesPtrOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesOutput{})
-	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinegroupsMemberStagesPtrOutput{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrInput)(nil)).Elem(), OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueArgs{})
 	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesCostAllocationOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesCostAllocationPtrOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesCostAllocationProcessorsOutput{})
@@ -84428,4 +84409,8 @@ func init() {
 	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorHistogramMetricDimensionsDimensionArrayOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorInlineLookupOutput{})
 	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorInlineLookupPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationPtrOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValueOutput{})
+	pulumi.RegisterOutputType(OpenpipelineV2DavisEventsPipelinesProductAllocationProcessorsProcessorProductAllocationValuePtrOutput{})
 }

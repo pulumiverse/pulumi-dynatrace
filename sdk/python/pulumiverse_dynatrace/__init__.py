@@ -97,7 +97,6 @@ from .database_anomalies import *
 from .database_anomalies_v2 import *
 from .davis_anomaly_detectors import *
 from .davis_copilot import *
-from .db_app_feature_flags import *
 from .ddu_pool import *
 from .declarative_grouping import *
 from .default_launchpad import *
@@ -106,7 +105,6 @@ from .devobs_data_masking import *
 from .devobs_git_onprem import *
 from .direct_shares import *
 from .discovery_default_rules import *
-from .discovery_feature_flags import *
 from .disk_analytics import *
 from .disk_anomalies import *
 from .disk_anomalies_v2 import *
@@ -211,6 +209,8 @@ from .get_process_group import *
 from .get_remote_environments import *
 from .get_request_attribute import *
 from .get_request_naming import *
+from .get_segment import *
+from .get_segments import *
 from .get_service import *
 from .get_slo import *
 from .get_synthetic_location import *
@@ -221,8 +221,6 @@ from .get_update_windows import *
 from .get_vulnerability_alerting import *
 from .github_connection import *
 from .gitlab_connection import *
-from .grail_metrics_allowall import *
-from .grail_metrics_allowlist import *
 from .grail_security_context import *
 from .histogram_metrics import *
 from .host_anomalies import *
@@ -253,7 +251,6 @@ from .iam_service_user import *
 from .iam_user import *
 from .ibm_mq_filters import *
 from .ims_bridges import *
-from .infraops_app_feature_flags import *
 from .infraops_app_settings import *
 from .ip_address_masking import *
 from .issue_tracking import *
@@ -421,7 +418,6 @@ from .platform_slo import *
 from .policy import *
 from .policy_bindings import *
 from .problem_fields import *
-from .problem_record_propagation_rules import *
 from .process_availability import *
 from .process_group_detection import *
 from .process_group_detection_flags import *
@@ -1272,14 +1268,6 @@ _utilities.register(
  },
  {
   "pkg": "dynatrace",
-  "mod": "index/dbAppFeatureFlags",
-  "fqn": "pulumiverse_dynatrace",
-  "classes": {
-   "dynatrace:index/dbAppFeatureFlags:DbAppFeatureFlags": "DbAppFeatureFlags"
-  }
- },
- {
-  "pkg": "dynatrace",
   "mod": "index/dduPool",
   "fqn": "pulumiverse_dynatrace",
   "classes": {
@@ -1340,14 +1328,6 @@ _utilities.register(
   "fqn": "pulumiverse_dynatrace",
   "classes": {
    "dynatrace:index/discoveryDefaultRules:DiscoveryDefaultRules": "DiscoveryDefaultRules"
-  }
- },
- {
-  "pkg": "dynatrace",
-  "mod": "index/discoveryFeatureFlags",
-  "fqn": "pulumiverse_dynatrace",
-  "classes": {
-   "dynatrace:index/discoveryFeatureFlags:DiscoveryFeatureFlags": "DiscoveryFeatureFlags"
   }
  },
  {
@@ -1580,22 +1560,6 @@ _utilities.register(
   "fqn": "pulumiverse_dynatrace",
   "classes": {
    "dynatrace:index/gitlabConnection:GitlabConnection": "GitlabConnection"
-  }
- },
- {
-  "pkg": "dynatrace",
-  "mod": "index/grailMetricsAllowall",
-  "fqn": "pulumiverse_dynatrace",
-  "classes": {
-   "dynatrace:index/grailMetricsAllowall:GrailMetricsAllowall": "GrailMetricsAllowall"
-  }
- },
- {
-  "pkg": "dynatrace",
-  "mod": "index/grailMetricsAllowlist",
-  "fqn": "pulumiverse_dynatrace",
-  "classes": {
-   "dynatrace:index/grailMetricsAllowlist:GrailMetricsAllowlist": "GrailMetricsAllowlist"
   }
  },
  {
@@ -1836,14 +1800,6 @@ _utilities.register(
   "fqn": "pulumiverse_dynatrace",
   "classes": {
    "dynatrace:index/imsBridges:ImsBridges": "ImsBridges"
-  }
- },
- {
-  "pkg": "dynatrace",
-  "mod": "index/infraopsAppFeatureFlags",
-  "fqn": "pulumiverse_dynatrace",
-  "classes": {
-   "dynatrace:index/infraopsAppFeatureFlags:InfraopsAppFeatureFlags": "InfraopsAppFeatureFlags"
   }
  },
  {
@@ -3180,14 +3136,6 @@ _utilities.register(
   "fqn": "pulumiverse_dynatrace",
   "classes": {
    "dynatrace:index/problemFields:ProblemFields": "ProblemFields"
-  }
- },
- {
-  "pkg": "dynatrace",
-  "mod": "index/problemRecordPropagationRules",
-  "fqn": "pulumiverse_dynatrace",
-  "classes": {
-   "dynatrace:index/problemRecordPropagationRules:ProblemRecordPropagationRules": "ProblemRecordPropagationRules"
   }
  },
  {

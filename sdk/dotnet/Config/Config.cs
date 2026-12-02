@@ -202,5 +202,15 @@ namespace Pulumiverse.Dynatrace
             set => _platformToken.Set(value);
         }
 
+        private static readonly __Value<string?> _wifAudience = new __Value<string?>(() => __config.Get("wifAudience"));
+        /// <summary>
+        /// The audience (`Aud` claim) to request for the OIDC token. Must match what the Dynatrace environment expects. Specifying it selects Workload Identity Federation as the authentication method for platform APIs, which takes precedence over `PlatformToken` and OAuth credentials. The workload identity provider issuing the token is inferred from the environment; GitHub Actions is the only supported one. Cannot be used for IAM (Account Management) or classic resources.
+        /// </summary>
+        public static string? WifAudience
+        {
+            get => _wifAudience.Get();
+            set => _wifAudience.Set(value);
+        }
+
     }
 }

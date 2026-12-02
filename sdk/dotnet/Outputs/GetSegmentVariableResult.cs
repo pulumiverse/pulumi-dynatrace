@@ -12,14 +12,25 @@ namespace Pulumiverse.Dynatrace.Outputs
 {
 
     [OutputType]
-    public sealed class GrailMetricsAllowlistAllowRules
+    public sealed class GetSegmentVariableResult
     {
-        public readonly ImmutableArray<Outputs.GrailMetricsAllowlistAllowRulesAllowRule> AllowRules;
+        /// <summary>
+        /// Type of the variable
+        /// </summary>
+        public readonly string Type;
+        /// <summary>
+        /// Value of the variable
+        /// </summary>
+        public readonly string Value;
 
         [OutputConstructor]
-        private GrailMetricsAllowlistAllowRules(ImmutableArray<Outputs.GrailMetricsAllowlistAllowRulesAllowRule> allowRules)
+        private GetSegmentVariableResult(
+            string type,
+
+            string value)
         {
-            AllowRules = allowRules;
+            Type = type;
+            Value = value;
         }
     }
 }
