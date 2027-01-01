@@ -286,7 +286,7 @@ jobs:
           packages-dir: ${{github.workspace}}/sdk/python/bin/dist
       - if: ${{ matrix.language == 'nodejs' && env.PUBLISH_NPM == 'true' }}
         name: Publish NPM package
-        uses: JS-DevTools/npm-publish@v4.1.5
+        uses: JS-DevTools/npm-publish@v4.1.6
         with:
           access: "public"
           token: ${{ env.NPM_TOKEN }}
